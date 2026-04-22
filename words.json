@@ -1,0 +1,4831 @@
+{
+  "words": [
+    {
+      "id": 1776698727655,
+      "fr": "Dans / En",
+      "darija": "F",
+      "score": 0
+    },
+    {
+      "id": 1776698727656,
+      "fr": "En compagnie de",
+      "darija": "M3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727657,
+      "fr": "Au moyen de",
+      "darija": "B",
+      "score": 0
+    },
+    {
+      "id": 1776698727658,
+      "fr": "Sur / Contre",
+      "darija": "3lâ",
+      "score": 0
+    },
+    {
+      "id": 1776698727659,
+      "fr": "De / Par",
+      "darija": "Men",
+      "score": 0
+    },
+    {
+      "id": 1776698727660,
+      "fr": "A / Pour",
+      "darija": "L",
+      "score": 0
+    },
+    {
+      "id": 1776698727661,
+      "fr": "Chez",
+      "darija": "3end",
+      "score": 0
+    },
+    {
+      "id": 1776698727662,
+      "fr": "De",
+      "darija": "Dyal",
+      "score": 0
+    },
+    {
+      "id": 1776698727663,
+      "fr": "Entre",
+      "darija": "Bîn",
+      "score": 0
+    },
+    {
+      "id": 1776698727664,
+      "fr": "Derrière",
+      "darija": "Mura",
+      "score": 0
+    },
+    {
+      "id": 1776698727665,
+      "fr": "Devant",
+      "darija": "Qeddam",
+      "score": 0
+    },
+    {
+      "id": 1776698727666,
+      "fr": "Au milieu",
+      "darija": "F wessat",
+      "score": 0
+    },
+    {
+      "id": 1776698727667,
+      "fr": "Près de / A coté de",
+      "darija": "7da",
+      "score": 0
+    },
+    {
+      "id": 1776698727668,
+      "fr": "au-dessus",
+      "darija": "Fuq",
+      "score": 0
+    },
+    {
+      "id": 1776698727669,
+      "fr": "Au-dessous",
+      "darija": "Te7t",
+      "score": 0
+    },
+    {
+      "id": 1776698727670,
+      "fr": "En face de",
+      "darija": "9bâlt / Mqâbel m3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727671,
+      "fr": "Au lieu de",
+      "darija": "F 3ewd / F blâst",
+      "score": 0
+    },
+    {
+      "id": 1776698727672,
+      "fr": "Sans",
+      "darija": "Blâ",
+      "score": 0
+    },
+    {
+      "id": 1776698727673,
+      "fr": "Gare",
+      "darija": "Lma7etta",
+      "score": 0
+    },
+    {
+      "id": 1776698727674,
+      "fr": "Poser",
+      "darija": "7tt",
+      "score": 0
+    },
+    {
+      "id": 1776698727675,
+      "fr": "Mur",
+      "darija": "l7it",
+      "score": 0
+    },
+    {
+      "id": 1776698727676,
+      "fr": "Expérience",
+      "darija": "ttajriba",
+      "score": 0
+    },
+    {
+      "id": 1776698727677,
+      "fr": "Ustensiles",
+      "darija": "lmmâ3n",
+      "score": 0
+    },
+    {
+      "id": 1776698727678,
+      "fr": "Matelas",
+      "darija": "lfrash",
+      "score": 0
+    },
+    {
+      "id": 1776698727679,
+      "fr": "Pieds",
+      "darija": "rjel",
+      "score": 0
+    },
+    {
+      "id": 1776698727680,
+      "fr": "Mer",
+      "darija": "lb7ar",
+      "score": 0
+    },
+    {
+      "id": 1776698727681,
+      "fr": "Sortie",
+      "darija": "kherja",
+      "score": 0
+    },
+    {
+      "id": 1776698727682,
+      "fr": "Lit",
+      "darija": "nnamousia",
+      "score": 0
+    },
+    {
+      "id": 1776698727683,
+      "fr": "sac (grand)",
+      "darija": "shshkâra",
+      "score": 0
+    },
+    {
+      "id": 1776698727684,
+      "fr": "énerver /s'énerver",
+      "darija": "3esseb / T3esseb",
+      "score": 0
+    },
+    {
+      "id": 1776698727685,
+      "fr": "tapis",
+      "darija": "zzerbia",
+      "score": 0
+    },
+    {
+      "id": 1776698727686,
+      "fr": "ailleurs",
+      "darija": "F blâsa ukhrâ",
+      "score": 0
+    },
+    {
+      "id": 1776698727687,
+      "fr": "Là",
+      "darija": "Temmâ-k",
+      "score": 0
+    },
+    {
+      "id": 1776698727688,
+      "fr": "Là-bas",
+      "darija": "l7î7",
+      "score": 0
+    },
+    {
+      "id": 1776698727689,
+      "fr": "N'importe où",
+      "darija": "Fîn mma",
+      "score": 0
+    },
+    {
+      "id": 1776698727690,
+      "fr": "Partout",
+      "darija": "F kulla blâsa",
+      "score": 0
+    },
+    {
+      "id": 1776698727691,
+      "fr": "Plus (+)",
+      "darija": "Kter",
+      "score": 0
+    },
+    {
+      "id": 1776698727692,
+      "fr": "Moins",
+      "darija": "Qell",
+      "score": 0
+    },
+    {
+      "id": 1776698727693,
+      "fr": "à peu près",
+      "darija": "Taqrîban",
+      "score": 0
+    },
+    {
+      "id": 1776698727695,
+      "fr": "(tu as changé) complétement",
+      "darija": "(ma fhemtch) belmerra",
+      "score": 0
+    },
+    {
+      "id": 1776698727698,
+      "fr": "(Je suis d'accord) entièrement",
+      "darija": "(Nsit lmochkil) belkull",
+      "score": 0
+    },
+    {
+      "id": 1776698727700,
+      "fr": "Comme ceci",
+      "darija": "Hakka / Hakda",
+      "score": 0
+    },
+    {
+      "id": 1776698727701,
+      "fr": "Comme cela",
+      "darija": "hakkak /hakdak",
+      "score": 0
+    },
+    {
+      "id": 1776698727702,
+      "fr": "Ensemble",
+      "darija": "Kullnâ / Jmî3 / Mejmou3nin",
+      "score": 0
+    },
+    {
+      "id": 1776698727703,
+      "fr": "Exprès",
+      "darija": "Bel3âni",
+      "score": 0
+    },
+    {
+      "id": 1776698727704,
+      "fr": "Doucement",
+      "darija": "Beshwiyya",
+      "score": 0
+    },
+    {
+      "id": 1776698727705,
+      "fr": "Vite / Rapidement",
+      "darija": "Bezzerba / Fisa3",
+      "score": 0
+    },
+    {
+      "id": 1776698727706,
+      "fr": "Sérieusement",
+      "darija": "Bennîyya",
+      "score": 0
+    },
+    {
+      "id": 1776698727707,
+      "fr": "en vérité",
+      "darija": "Bel7eqq",
+      "score": 0
+    },
+    {
+      "id": 1776698727708,
+      "fr": "à l'envers",
+      "darija": "Belmeqlub",
+      "score": 0
+    },
+    {
+      "id": 1776698727709,
+      "fr": "Surtout",
+      "darija": "Belkhusus",
+      "score": 0
+    },
+    {
+      "id": 1776698727710,
+      "fr": "De force / forcément",
+      "darija": "Bessif",
+      "score": 0
+    },
+    {
+      "id": 1776698727711,
+      "fr": "Politesse / bon comportement",
+      "darija": "l2âdâb",
+      "score": 0
+    },
+    {
+      "id": 1776698727712,
+      "fr": "Joie / plaisir",
+      "darija": "lfer7a",
+      "score": 0
+    },
+    {
+      "id": 1776698727713,
+      "fr": "La loi",
+      "darija": "lqânun",
+      "score": 0
+    },
+    {
+      "id": 1776698727714,
+      "fr": "Infirmière",
+      "darija": "firmia",
+      "score": 0
+    },
+    {
+      "id": 1776698727715,
+      "fr": "avocat",
+      "darija": "mo7ami",
+      "score": 0
+    },
+    {
+      "id": 1776698727716,
+      "fr": "mécanicien",
+      "darija": "mikaniciene",
+      "score": 0
+    },
+    {
+      "id": 1776698727717,
+      "fr": "coiffeur / coiffeuse",
+      "darija": "Halaq / coifoura",
+      "score": 0
+    },
+    {
+      "id": 1776698727718,
+      "fr": "etudiant",
+      "darija": "tilmid",
+      "score": 0
+    },
+    {
+      "id": 1776698727719,
+      "fr": "artiste",
+      "darija": "fenan",
+      "score": 0
+    },
+    {
+      "id": 1776698727720,
+      "fr": "chanteuse",
+      "darija": "moghniya",
+      "score": 0
+    },
+    {
+      "id": 1776698727721,
+      "fr": "acteur",
+      "darija": "momtil(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727722,
+      "fr": "conducteur",
+      "darija": "chifor",
+      "score": 0
+    },
+    {
+      "id": 1776698727723,
+      "fr": "policier",
+      "darija": "bolici",
+      "score": 0
+    },
+    {
+      "id": 1776698727724,
+      "fr": "pompier",
+      "darija": "bombi",
+      "score": 0
+    },
+    {
+      "id": 1776698727725,
+      "fr": "professeur(e)",
+      "darija": "mo3alim(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727726,
+      "fr": "secretaire",
+      "darija": "sokritir(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727727,
+      "fr": "boucher",
+      "darija": "gezar(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727728,
+      "fr": "directeur",
+      "darija": "modir",
+      "score": 0
+    },
+    {
+      "id": 1776698727729,
+      "fr": "ingénieur",
+      "darija": "mohindiz",
+      "score": 0
+    },
+    {
+      "id": 1776698727730,
+      "fr": "paysan",
+      "darija": "fla7",
+      "score": 0
+    },
+    {
+      "id": 1776698727731,
+      "fr": "journaliste",
+      "darija": "sa7afi",
+      "score": 0
+    },
+    {
+      "id": 1776698727732,
+      "fr": "juge",
+      "darija": "9adi",
+      "score": 0
+    },
+    {
+      "id": 1776698727733,
+      "fr": "ambassadeur",
+      "darija": "safir",
+      "score": 0
+    },
+    {
+      "id": 1776698727734,
+      "fr": "procureur",
+      "darija": "wakil",
+      "score": 0
+    },
+    {
+      "id": 1776698727735,
+      "fr": "peintre",
+      "darija": "sebagh",
+      "score": 0
+    },
+    {
+      "id": 1776698727736,
+      "fr": "dessinateur",
+      "darija": "rssam",
+      "score": 0
+    },
+    {
+      "id": 1776698727737,
+      "fr": "couturier",
+      "darija": "khiyat",
+      "score": 0
+    },
+    {
+      "id": 1776698727738,
+      "fr": "plombier",
+      "darija": "plombi",
+      "score": 0
+    },
+    {
+      "id": 1776698727739,
+      "fr": "employé",
+      "darija": "mowdaf",
+      "score": 0
+    },
+    {
+      "id": 1776698727740,
+      "fr": "artisan",
+      "darija": "7rayfi",
+      "score": 0
+    },
+    {
+      "id": 1776698727741,
+      "fr": "poissonier",
+      "darija": "moul 7out",
+      "score": 0
+    },
+    {
+      "id": 1776698727742,
+      "fr": "conducteur taxi",
+      "darija": "moul taxi",
+      "score": 0
+    },
+    {
+      "id": 1776698727743,
+      "fr": "carreleur",
+      "darija": "jlayji",
+      "score": 0
+    },
+    {
+      "id": 1776698727744,
+      "fr": "vendeur poulet",
+      "darija": "moul djaj",
+      "score": 0
+    },
+    {
+      "id": 1776698727745,
+      "fr": "marchand de legume",
+      "darija": "khedar",
+      "score": 0
+    },
+    {
+      "id": 1776698727746,
+      "fr": "étudiant / étudiants",
+      "darija": "tilmid / talamide",
+      "score": 0
+    },
+    {
+      "id": 1776698727747,
+      "fr": "les études",
+      "darija": "9raya",
+      "score": 0
+    },
+    {
+      "id": 1776698727748,
+      "fr": "cartable / cartables",
+      "darija": "chekara /ckayar",
+      "score": 0
+    },
+    {
+      "id": 1776698727749,
+      "fr": "craie",
+      "darija": "tabachir",
+      "score": 0
+    },
+    {
+      "id": 1776698727750,
+      "fr": "mathématiques",
+      "darija": "ryadiat",
+      "score": 0
+    },
+    {
+      "id": 1776698727751,
+      "fr": "cours",
+      "darija": "dars",
+      "score": 0
+    },
+    {
+      "id": 1776698727752,
+      "fr": "examen",
+      "darija": "mti7an",
+      "score": 0
+    },
+    {
+      "id": 1776698727753,
+      "fr": "science",
+      "darija": "l3ilm",
+      "score": 0
+    },
+    {
+      "id": 1776698727754,
+      "fr": "livre / livres",
+      "darija": "kitab / ktouba",
+      "score": 0
+    },
+    {
+      "id": 1776698727755,
+      "fr": "classe / classes",
+      "darija": "9issem / A9ssem",
+      "score": 0
+    },
+    {
+      "id": 1776698727756,
+      "fr": "lycée",
+      "darija": "tanawi",
+      "score": 0
+    },
+    {
+      "id": 1776698727757,
+      "fr": "université",
+      "darija": "jami3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727758,
+      "fr": "diplome",
+      "darija": "diplome",
+      "score": 0
+    },
+    {
+      "id": 1776698727759,
+      "fr": "compter",
+      "darija": "7ssab / 3edd",
+      "score": 0
+    },
+    {
+      "id": 1776698727760,
+      "fr": "crayon / crayons",
+      "darija": "9alam / A9lam",
+      "score": 0
+    },
+    {
+      "id": 1776698727761,
+      "fr": "stylo",
+      "darija": "stilo",
+      "score": 0
+    },
+    {
+      "id": 1776698727762,
+      "fr": "règle",
+      "darija": "misstara",
+      "score": 0
+    },
+    {
+      "id": 1776698727763,
+      "fr": "gomme",
+      "darija": "mim7at / gouma",
+      "score": 0
+    },
+    {
+      "id": 1776698727764,
+      "fr": "vacances",
+      "darija": "3otla",
+      "score": 0
+    },
+    {
+      "id": 1776698727765,
+      "fr": "question",
+      "darija": "soual",
+      "score": 0
+    },
+    {
+      "id": 1776698727766,
+      "fr": "réponse",
+      "darija": "jawab",
+      "score": 0
+    },
+    {
+      "id": 1776698727767,
+      "fr": "longueur",
+      "darija": "tola",
+      "score": 0
+    },
+    {
+      "id": 1776698727768,
+      "fr": "largeur",
+      "darija": "3ard",
+      "score": 0
+    },
+    {
+      "id": 1776698727769,
+      "fr": "ciseaux",
+      "darija": "m9ass",
+      "score": 0
+    },
+    {
+      "id": 1776698727770,
+      "fr": "absence",
+      "darija": "lghayb",
+      "score": 0
+    },
+    {
+      "id": 1776698727771,
+      "fr": "bac",
+      "darija": "lbac",
+      "score": 0
+    },
+    {
+      "id": 1776698727772,
+      "fr": "cahier",
+      "darija": "daftr / dfatr",
+      "score": 0
+    },
+    {
+      "id": 1776698727773,
+      "fr": "devoirs / exercices",
+      "darija": "tamarin",
+      "score": 0
+    },
+    {
+      "id": 1776698727774,
+      "fr": "école primaire",
+      "darija": "ibtida2i",
+      "score": 0
+    },
+    {
+      "id": 1776698727775,
+      "fr": "collège",
+      "darija": "i3dadi",
+      "score": 0
+    },
+    {
+      "id": 1776698727776,
+      "fr": "directeur",
+      "darija": "moudir",
+      "score": 0
+    },
+    {
+      "id": 1776698727777,
+      "fr": "sale",
+      "darija": "mosskh / mosskha",
+      "score": 0
+    },
+    {
+      "id": 1776698727778,
+      "fr": "je ne supporte pas (expression)",
+      "darija": "makan7malch",
+      "score": 0
+    },
+    {
+      "id": 1776698727779,
+      "fr": "feuille / feuilles",
+      "darija": "war9a / wara9",
+      "score": 0
+    },
+    {
+      "id": 1776698727780,
+      "fr": "groupe / groupes",
+      "darija": "fawj / afwaj",
+      "score": 0
+    },
+    {
+      "id": 1776698727781,
+      "fr": "les professeurs",
+      "darija": "assasside",
+      "score": 0
+    },
+    {
+      "id": 1776698727782,
+      "fr": "crayons de couleurs",
+      "darija": "moulawanat / a9lem moulawana",
+      "score": 0
+    },
+    {
+      "id": 1776698727783,
+      "fr": "Arbre",
+      "darija": "chajra",
+      "score": 0
+    },
+    {
+      "id": 1776698727784,
+      "fr": "herbes",
+      "darija": "rbi3",
+      "score": 0
+    },
+    {
+      "id": 1776698727785,
+      "fr": "fleur",
+      "darija": "lward",
+      "score": 0
+    },
+    {
+      "id": 1776698727786,
+      "fr": "ciel",
+      "darija": "ssma",
+      "score": 0
+    },
+    {
+      "id": 1776698727787,
+      "fr": "soleil",
+      "darija": "chamch",
+      "score": 0
+    },
+    {
+      "id": 1776698727788,
+      "fr": "vent",
+      "darija": "ri7",
+      "score": 0
+    },
+    {
+      "id": 1776698727789,
+      "fr": "beau temps",
+      "darija": "lwa9t zwin",
+      "score": 0
+    },
+    {
+      "id": 1776698727790,
+      "fr": "pluie",
+      "darija": "chta",
+      "score": 0
+    },
+    {
+      "id": 1776698727791,
+      "fr": "le temps",
+      "darija": "ljouw",
+      "score": 0
+    },
+    {
+      "id": 1776698727792,
+      "fr": "nuage",
+      "darija": "lghyoum",
+      "score": 0
+    },
+    {
+      "id": 1776698727793,
+      "fr": "campagne",
+      "darija": "3robiya",
+      "score": 0
+    },
+    {
+      "id": 1776698727794,
+      "fr": "montagne",
+      "darija": "jbel",
+      "score": 0
+    },
+    {
+      "id": 1776698727795,
+      "fr": "fleuve",
+      "darija": "oued",
+      "score": 0
+    },
+    {
+      "id": 1776698727796,
+      "fr": "pierres",
+      "darija": "7jar",
+      "score": 0
+    },
+    {
+      "id": 1776698727797,
+      "fr": "champignons",
+      "darija": "fougi3",
+      "score": 0
+    },
+    {
+      "id": 1776698727798,
+      "fr": "terre",
+      "darija": "trab",
+      "score": 0
+    },
+    {
+      "id": 1776698727799,
+      "fr": "sable",
+      "darija": "remla",
+      "score": 0
+    },
+    {
+      "id": 1776698727800,
+      "fr": "lune",
+      "darija": "9amar",
+      "score": 0
+    },
+    {
+      "id": 1776698727801,
+      "fr": "étoile / étoiles",
+      "darija": "nejma / noujoum",
+      "score": 0
+    },
+    {
+      "id": 1776698727802,
+      "fr": "vagues",
+      "darija": "mouja",
+      "score": 0
+    },
+    {
+      "id": 1776698727803,
+      "fr": "neige",
+      "darija": "telj",
+      "score": 0
+    },
+    {
+      "id": 1776698727804,
+      "fr": "cailloux",
+      "darija": "la7jar",
+      "score": 0
+    },
+    {
+      "id": 1776698727805,
+      "fr": "serviette",
+      "darija": "fota",
+      "score": 0
+    },
+    {
+      "id": 1776698727806,
+      "fr": "j'ai chaud",
+      "darija": "fiya sahd",
+      "score": 0
+    },
+    {
+      "id": 1776698727807,
+      "fr": "canicule",
+      "darija": "7arara",
+      "score": 0
+    },
+    {
+      "id": 1776698727808,
+      "fr": "été",
+      "darija": "sseff",
+      "score": 0
+    },
+    {
+      "id": 1776698727809,
+      "fr": "Appartement",
+      "darija": "bartma",
+      "score": 0
+    },
+    {
+      "id": 1776698727810,
+      "fr": "fauteuil",
+      "darija": "foteuil",
+      "score": 0
+    },
+    {
+      "id": 1776698727811,
+      "fr": "miroir",
+      "darija": "mraya",
+      "score": 0
+    },
+    {
+      "id": 1776698727812,
+      "fr": "cuisine",
+      "darija": "kouzina",
+      "score": 0
+    },
+    {
+      "id": 1776698727813,
+      "fr": "salle de bain",
+      "darija": "doch",
+      "score": 0
+    },
+    {
+      "id": 1776698727814,
+      "fr": "chambre",
+      "darija": "bit dial n3ass",
+      "score": 0
+    },
+    {
+      "id": 1776698727815,
+      "fr": "toilette",
+      "darija": "toilet / lcabina",
+      "score": 0
+    },
+    {
+      "id": 1776698727816,
+      "fr": "papier toilette",
+      "darija": "papier hygiénique",
+      "score": 0
+    },
+    {
+      "id": 1776698727817,
+      "fr": "armoire(s)",
+      "darija": "mariyo / mariyowat",
+      "score": 0
+    },
+    {
+      "id": 1776698727818,
+      "fr": "lumière",
+      "darija": "do",
+      "score": 0
+    },
+    {
+      "id": 1776698727819,
+      "fr": "lavabo",
+      "darija": "lavabo",
+      "score": 0
+    },
+    {
+      "id": 1776698727820,
+      "fr": "lave linge",
+      "darija": "makina dsabone",
+      "score": 0
+    },
+    {
+      "id": 1776698727821,
+      "fr": "frigo",
+      "darija": "telaja",
+      "score": 0
+    },
+    {
+      "id": 1776698727822,
+      "fr": "robinet",
+      "darija": "robini",
+      "score": 0
+    },
+    {
+      "id": 1776698727823,
+      "fr": "balcon",
+      "darija": "lbalco",
+      "score": 0
+    },
+    {
+      "id": 1776698727824,
+      "fr": "fenetre",
+      "darija": "charjem",
+      "score": 0
+    },
+    {
+      "id": 1776698727825,
+      "fr": "batiment",
+      "darija": "3imara",
+      "score": 0
+    },
+    {
+      "id": 1776698727826,
+      "fr": "poubelle",
+      "darija": "taro dzbel",
+      "score": 0
+    },
+    {
+      "id": 1776698727827,
+      "fr": "oreiller(s)",
+      "darija": "mkhadda / mkhedd",
+      "score": 0
+    },
+    {
+      "id": 1776698727828,
+      "fr": "lampe",
+      "darija": "bola",
+      "score": 0
+    },
+    {
+      "id": 1776698727829,
+      "fr": "drap(s)",
+      "darija": "izar / izor",
+      "score": 0
+    },
+    {
+      "id": 1776698727830,
+      "fr": "rideau(x)",
+      "darija": "khamia / khamiat",
+      "score": 0
+    },
+    {
+      "id": 1776698727831,
+      "fr": "clé(s)",
+      "darija": "sarout / swert",
+      "score": 0
+    },
+    {
+      "id": 1776698727832,
+      "fr": "table(s)",
+      "darija": "tabla / twabel",
+      "score": 0
+    },
+    {
+      "id": 1776698727833,
+      "fr": "chaise(s)",
+      "darija": "koursi / krasa",
+      "score": 0
+    },
+    {
+      "id": 1776698727834,
+      "fr": "tiroir",
+      "darija": "manjar",
+      "score": 0
+    },
+    {
+      "id": 1776698727835,
+      "fr": "escalier",
+      "darija": "droj",
+      "score": 0
+    },
+    {
+      "id": 1776698727836,
+      "fr": "femme / pluriel",
+      "darija": "mra / 3yalat",
+      "score": 0
+    },
+    {
+      "id": 1776698727837,
+      "fr": "homme / pluriel",
+      "darija": "rajel / rjal",
+      "score": 0
+    },
+    {
+      "id": 1776698727838,
+      "fr": "visage / mon visage",
+      "darija": "ouwjeh / woujhi",
+      "score": 0
+    },
+    {
+      "id": 1776698727839,
+      "fr": "oreille / pluriel",
+      "darija": "wden / oudnine",
+      "score": 0
+    },
+    {
+      "id": 1776698727840,
+      "fr": "bouche",
+      "darija": "fom",
+      "score": 0
+    },
+    {
+      "id": 1776698727841,
+      "fr": "lèvre / pluriel",
+      "darija": "chwareb / chwarbek",
+      "score": 0
+    },
+    {
+      "id": 1776698727842,
+      "fr": "nez",
+      "darija": "nif",
+      "score": 0
+    },
+    {
+      "id": 1776698727843,
+      "fr": "oeil / yeux",
+      "darija": "3ain / 3inine",
+      "score": 0
+    },
+    {
+      "id": 1776698727844,
+      "fr": "front",
+      "darija": "jebha",
+      "score": 0
+    },
+    {
+      "id": 1776698727845,
+      "fr": "cou",
+      "darija": "3ank",
+      "score": 0
+    },
+    {
+      "id": 1776698727846,
+      "fr": "corps",
+      "darija": "lidat",
+      "score": 0
+    },
+    {
+      "id": 1776698727847,
+      "fr": "jambe",
+      "darija": "rjel",
+      "score": 0
+    },
+    {
+      "id": 1776698727848,
+      "fr": "pied / pieds",
+      "darija": "rjeline / rjel",
+      "score": 0
+    },
+    {
+      "id": 1776698727849,
+      "fr": "bras",
+      "darija": "dre3",
+      "score": 0
+    },
+    {
+      "id": 1776698727850,
+      "fr": "mains",
+      "darija": "yedd / yeedine",
+      "score": 0
+    },
+    {
+      "id": 1776698727851,
+      "fr": "cuisses",
+      "darija": "fkhad",
+      "score": 0
+    },
+    {
+      "id": 1776698727852,
+      "fr": "genoux",
+      "darija": "rokba",
+      "score": 0
+    },
+    {
+      "id": 1776698727853,
+      "fr": "ventre",
+      "darija": "kerch",
+      "score": 0
+    },
+    {
+      "id": 1776698727854,
+      "fr": "estomac",
+      "darija": "ma3ida",
+      "score": 0
+    },
+    {
+      "id": 1776698727855,
+      "fr": "foie",
+      "darija": "kebda",
+      "score": 0
+    },
+    {
+      "id": 1776698727856,
+      "fr": "poumon",
+      "darija": "riya",
+      "score": 0
+    },
+    {
+      "id": 1776698727857,
+      "fr": "rein",
+      "darija": "klawi",
+      "score": 0
+    },
+    {
+      "id": 1776698727858,
+      "fr": "os",
+      "darija": "3dam",
+      "score": 0
+    },
+    {
+      "id": 1776698727859,
+      "fr": "peau",
+      "darija": "jeld",
+      "score": 0
+    },
+    {
+      "id": 1776698727860,
+      "fr": "barbe",
+      "darija": "la7ya",
+      "score": 0
+    },
+    {
+      "id": 1776698727861,
+      "fr": "sourcil / sourcils",
+      "darija": "7ajab / 7ajban",
+      "score": 0
+    },
+    {
+      "id": 1776698727862,
+      "fr": "joue",
+      "darija": "7enk",
+      "score": 0
+    },
+    {
+      "id": 1776698727863,
+      "fr": "ongle",
+      "darija": "dfar",
+      "score": 0
+    },
+    {
+      "id": 1776698727864,
+      "fr": "doigt",
+      "darija": "sba3",
+      "score": 0
+    },
+    {
+      "id": 1776698727865,
+      "fr": "langue",
+      "darija": "lssan",
+      "score": 0
+    },
+    {
+      "id": 1776698727866,
+      "fr": "dent",
+      "darija": "snane",
+      "score": 0
+    },
+    {
+      "id": 1776698727867,
+      "fr": "epaule",
+      "darija": "ktaf",
+      "score": 0
+    },
+    {
+      "id": 1776698727868,
+      "fr": "dos",
+      "darija": "dhar",
+      "score": 0
+    },
+    {
+      "id": 1776698727869,
+      "fr": "cerveau",
+      "darija": "lmokh",
+      "score": 0
+    },
+    {
+      "id": 1776698727870,
+      "fr": "veine / veines",
+      "darija": "3arq / 3roq",
+      "score": 0
+    },
+    {
+      "id": 1776698727871,
+      "fr": "roter",
+      "darija": "tgara3",
+      "score": 0
+    },
+    {
+      "id": 1776698727872,
+      "fr": "ronfler",
+      "darija": "chkhor",
+      "score": 0
+    },
+    {
+      "id": 1776698727873,
+      "fr": "côte",
+      "darija": "dal3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727874,
+      "fr": "coude",
+      "darija": "marfa9",
+      "score": 0
+    },
+    {
+      "id": 1776698727875,
+      "fr": "poitrine",
+      "darija": "seder",
+      "score": 0
+    },
+    {
+      "id": 1776698727876,
+      "fr": "cils",
+      "darija": "chfar",
+      "score": 0
+    },
+    {
+      "id": 1776698727877,
+      "fr": "aisselle",
+      "darija": "lbat",
+      "score": 0
+    },
+    {
+      "id": 1776698727878,
+      "fr": "amygdale",
+      "darija": "7laqem",
+      "score": 0
+    },
+    {
+      "id": 1776698727879,
+      "fr": "gorge",
+      "darija": "7elq",
+      "score": 0
+    },
+    {
+      "id": 1776698727880,
+      "fr": "menton",
+      "darija": "d9an",
+      "score": 0
+    },
+    {
+      "id": 1776698727881,
+      "fr": "fruits",
+      "darija": "lfawaki / dissir",
+      "score": 0
+    },
+    {
+      "id": 1776698727882,
+      "fr": "oignon",
+      "darija": "bessla",
+      "score": 0
+    },
+    {
+      "id": 1776698727883,
+      "fr": "tomate",
+      "darija": "matecha",
+      "score": 0
+    },
+    {
+      "id": 1776698727884,
+      "fr": "petit poids",
+      "darija": "jelbana",
+      "score": 0
+    },
+    {
+      "id": 1776698727885,
+      "fr": "carotte",
+      "darija": "khizo",
+      "score": 0
+    },
+    {
+      "id": 1776698727886,
+      "fr": "ail",
+      "darija": "touma",
+      "score": 0
+    },
+    {
+      "id": 1776698727887,
+      "fr": "poivrons",
+      "darija": "felfla",
+      "score": 0
+    },
+    {
+      "id": 1776698727888,
+      "fr": "haricot",
+      "darija": "loubia",
+      "score": 0
+    },
+    {
+      "id": 1776698727889,
+      "fr": "pois chiche",
+      "darija": "7amos",
+      "score": 0
+    },
+    {
+      "id": 1776698727890,
+      "fr": "maïs",
+      "darija": "dra / lkbal",
+      "score": 0
+    },
+    {
+      "id": 1776698727891,
+      "fr": "courgette / courge",
+      "darija": "gar3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727892,
+      "fr": "betterave",
+      "darija": "barba",
+      "score": 0
+    },
+    {
+      "id": 1776698727893,
+      "fr": "pomme",
+      "darija": "tefa7",
+      "score": 0
+    },
+    {
+      "id": 1776698727894,
+      "fr": "poire",
+      "darija": "bou3wid",
+      "score": 0
+    },
+    {
+      "id": 1776698727895,
+      "fr": "figue",
+      "darija": "kermoss",
+      "score": 0
+    },
+    {
+      "id": 1776698727896,
+      "fr": "orange",
+      "darija": "litchin / limoun",
+      "score": 0
+    },
+    {
+      "id": 1776698727897,
+      "fr": "citron",
+      "darija": "7amed / limoun",
+      "score": 0
+    },
+    {
+      "id": 1776698727898,
+      "fr": "melon",
+      "darija": "batekh / swihela",
+      "score": 0
+    },
+    {
+      "id": 1776698727899,
+      "fr": "abricot",
+      "darija": "mechmech",
+      "score": 0
+    },
+    {
+      "id": 1776698727900,
+      "fr": "peche",
+      "darija": "khokh",
+      "score": 0
+    },
+    {
+      "id": 1776698727901,
+      "fr": "banane",
+      "darija": "banana",
+      "score": 0
+    },
+    {
+      "id": 1776698727902,
+      "fr": "date",
+      "darija": "tmar",
+      "score": 0
+    },
+    {
+      "id": 1776698727903,
+      "fr": "lentille",
+      "darija": "3dess",
+      "score": 0
+    },
+    {
+      "id": 1776698727904,
+      "fr": "amande",
+      "darija": "louz",
+      "score": 0
+    },
+    {
+      "id": 1776698727905,
+      "fr": "fraise",
+      "darija": "friz",
+      "score": 0
+    },
+    {
+      "id": 1776698727906,
+      "fr": "pruneaux",
+      "darija": "barqoq",
+      "score": 0
+    },
+    {
+      "id": 1776698727907,
+      "fr": "raisin",
+      "darija": "3neb",
+      "score": 0
+    },
+    {
+      "id": 1776698727908,
+      "fr": "ouvert",
+      "darija": "me7loul",
+      "score": 0
+    },
+    {
+      "id": 1776698727909,
+      "fr": "la peur",
+      "darija": "lkhel3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727910,
+      "fr": "assoiffé(e)",
+      "darija": "3atachan(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727911,
+      "fr": "calme",
+      "darija": "mhadn(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727912,
+      "fr": "cassé(e)",
+      "darija": "meheress(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727913,
+      "fr": "court(e)",
+      "darija": "9ssir(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727914,
+      "fr": "habitué(e)",
+      "darija": "mwoulef / mwoulfa",
+      "score": 0
+    },
+    {
+      "id": 1776698727915,
+      "fr": "clair (propos clair)",
+      "darija": "Wade7",
+      "score": 0
+    },
+    {
+      "id": 1776698727916,
+      "fr": "large",
+      "darija": "3rid(a) / wass3a",
+      "score": 0
+    },
+    {
+      "id": 1776698727917,
+      "fr": "léger (rapide)",
+      "darija": "khfif(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727918,
+      "fr": "éducation",
+      "darija": "tarbia",
+      "score": 0
+    },
+    {
+      "id": 1776698727919,
+      "fr": "affaires (vêtements)",
+      "darija": "7wayej",
+      "score": 0
+    },
+    {
+      "id": 1776698727920,
+      "fr": "misère / galère",
+      "darija": "l3adab",
+      "score": 0
+    },
+    {
+      "id": 1776698727921,
+      "fr": "dur",
+      "darija": "9asse7",
+      "score": 0
+    },
+    {
+      "id": 1776698727922,
+      "fr": "difficile / qlq de dur",
+      "darija": "s3ib(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727923,
+      "fr": "vrai / faux",
+      "darija": "bssa7 / machi bssa7",
+      "score": 0
+    },
+    {
+      "id": 1776698727924,
+      "fr": "facile",
+      "darija": "sahel",
+      "score": 0
+    },
+    {
+      "id": 1776698727925,
+      "fr": "fermé(e)",
+      "darija": "sed(a) / mssdoud(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727926,
+      "fr": "gentill(e)",
+      "darija": "driyf(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727927,
+      "fr": "gross(e)",
+      "darija": "ghled(a) / batoz(a) / s7i7(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727928,
+      "fr": "apeuré(e)",
+      "darija": "khayfen(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727929,
+      "fr": "lourd(e)",
+      "darija": "t9il(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727930,
+      "fr": "mouillé",
+      "darija": "fazeg",
+      "score": 0
+    },
+    {
+      "id": 1776698727931,
+      "fr": "sec(che)",
+      "darija": "nachef(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727932,
+      "fr": "moyen",
+      "darija": "metwesett(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727933,
+      "fr": "sûr et certain(e)",
+      "darija": "met2aked(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727934,
+      "fr": "quelque chose de cher",
+      "darija": "ghali(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727935,
+      "fr": "etroit",
+      "darija": "Mdiyyeq",
+      "score": 0
+    },
+    {
+      "id": 1776698727936,
+      "fr": "tranchant",
+      "darija": "maDii",
+      "score": 0
+    },
+    {
+      "id": 1776698727937,
+      "fr": "Moche",
+      "darija": "khayeb(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727938,
+      "fr": "barbu",
+      "darija": "bou la7ya",
+      "score": 0
+    },
+    {
+      "id": 1776698727939,
+      "fr": "voilée",
+      "darija": "m7ajba",
+      "score": 0
+    },
+    {
+      "id": 1776698727940,
+      "fr": "magnifique",
+      "darija": "fen(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727941,
+      "fr": "sublime",
+      "darija": "ghzala",
+      "score": 0
+    },
+    {
+      "id": 1776698727942,
+      "fr": "heureux",
+      "darija": "sa3id(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727943,
+      "fr": "âgé(e)",
+      "darija": "charef(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727944,
+      "fr": "feignant(e)",
+      "darija": "ma3gaz(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727945,
+      "fr": "intelligent(e)",
+      "darija": "dki(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727946,
+      "fr": "célèbre",
+      "darija": "msshrou3(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727947,
+      "fr": "dangereux(se)",
+      "darija": "khatir(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727948,
+      "fr": "haut(e) / élevé",
+      "darija": "3ali(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727949,
+      "fr": "envieux(se)",
+      "darija": "me7ssad(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727950,
+      "fr": "jaloux(se)",
+      "darija": "ki / kat ghir",
+      "score": 0
+    },
+    {
+      "id": 1776698727951,
+      "fr": "étourdi / confus / paumé",
+      "darija": "dayekh(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727952,
+      "fr": "fou",
+      "darija": "7ma9 / hbil(a) / msseti(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727953,
+      "fr": "énervé(e)",
+      "darija": "m3asseb(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727954,
+      "fr": "doué / habile / compétent",
+      "darija": "7adeg(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727955,
+      "fr": "maigre",
+      "darija": "rqiq(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727956,
+      "fr": "mauvais / méchant",
+      "darija": "qbi7(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727957,
+      "fr": "muet(e)",
+      "darija": "zizon(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727958,
+      "fr": "occupé(e)",
+      "darija": "mechghoul(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727959,
+      "fr": "propre",
+      "darija": "nqi(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727960,
+      "fr": "puant(e)",
+      "darija": "khanez(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727961,
+      "fr": "respectable",
+      "darija": "mo7tarrem(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727962,
+      "fr": "silencieux",
+      "darija": "saket(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727963,
+      "fr": "bête / stupide",
+      "darija": "mkelakh(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727964,
+      "fr": "timide",
+      "darija": "7sshman(a) / 7sshoumi(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727965,
+      "fr": "triste",
+      "darija": "m9ella9(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727966,
+      "fr": "commère",
+      "darija": "bergag(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727967,
+      "fr": "bonne humeur / joyeux",
+      "darija": "nashet(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727968,
+      "fr": "profiteur",
+      "darija": "temma3",
+      "score": 0
+    },
+    {
+      "id": 1776698727969,
+      "fr": "qlq de classe",
+      "darija": "aniq(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727970,
+      "fr": "tête dure",
+      "darija": "m3aqqed",
+      "score": 0
+    },
+    {
+      "id": 1776698727971,
+      "fr": "désordonné",
+      "darija": "mrewwen(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727972,
+      "fr": "réveillé",
+      "darija": "fayeq(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727973,
+      "fr": "endormi",
+      "darija": "na3ess(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727974,
+      "fr": "vieille fille (pas marié)",
+      "darija": "bayra",
+      "score": 0
+    },
+    {
+      "id": 1776698727975,
+      "fr": "poli",
+      "darija": "m'adab",
+      "score": 0
+    },
+    {
+      "id": 1776698727976,
+      "fr": "insolent",
+      "darija": "tssori(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698727977,
+      "fr": "chat",
+      "darija": "9eta / mech",
+      "score": 0
+    },
+    {
+      "id": 1776698727978,
+      "fr": "lion",
+      "darija": "sba3",
+      "score": 0
+    },
+    {
+      "id": 1776698727979,
+      "fr": "lapin",
+      "darija": "99niya",
+      "score": 0
+    },
+    {
+      "id": 1776698727980,
+      "fr": "tortue",
+      "darija": "fkrone",
+      "score": 0
+    },
+    {
+      "id": 1776698727981,
+      "fr": "girafe",
+      "darija": "zarafa",
+      "score": 0
+    },
+    {
+      "id": 1776698727982,
+      "fr": "pigeon",
+      "darija": "7mama",
+      "score": 0
+    },
+    {
+      "id": 1776698727983,
+      "fr": "poule",
+      "darija": "djej",
+      "score": 0
+    },
+    {
+      "id": 1776698727984,
+      "fr": "coq",
+      "darija": "feroj",
+      "score": 0
+    },
+    {
+      "id": 1776698727985,
+      "fr": "mouton",
+      "darija": "7awli",
+      "score": 0
+    },
+    {
+      "id": 1776698727986,
+      "fr": "brebis",
+      "darija": "me3zz",
+      "score": 0
+    },
+    {
+      "id": 1776698727987,
+      "fr": "oiseau(x)",
+      "darija": "Tiyer / Tiyour",
+      "score": 0
+    },
+    {
+      "id": 1776698727988,
+      "fr": "gazelle",
+      "darija": "ghzala",
+      "score": 0
+    },
+    {
+      "id": 1776698727989,
+      "fr": "boeuf",
+      "darija": "lbegri",
+      "score": 0
+    },
+    {
+      "id": 1776698727990,
+      "fr": "mule",
+      "darija": "bghal",
+      "score": 0
+    },
+    {
+      "id": 1776698727991,
+      "fr": "éléphant",
+      "darija": "fil",
+      "score": 0
+    },
+    {
+      "id": 1776698727992,
+      "fr": "grenouille",
+      "darija": "jrana",
+      "score": 0
+    },
+    {
+      "id": 1776698727993,
+      "fr": "papillon",
+      "darija": "faracha",
+      "score": 0
+    },
+    {
+      "id": 1776698727994,
+      "fr": "araignée",
+      "darija": "rtila",
+      "score": 0
+    },
+    {
+      "id": 1776698727995,
+      "fr": "lezard",
+      "darija": "boboris",
+      "score": 0
+    },
+    {
+      "id": 1776698727996,
+      "fr": "singe",
+      "darija": "9ard",
+      "score": 0
+    },
+    {
+      "id": 1776698727997,
+      "fr": "chameau",
+      "darija": "jmel",
+      "score": 0
+    },
+    {
+      "id": 1776698727998,
+      "fr": "souris",
+      "darija": "far",
+      "score": 0
+    },
+    {
+      "id": 1776698727999,
+      "fr": "canard",
+      "darija": "bata",
+      "score": 0
+    },
+    {
+      "id": 1776698728000,
+      "fr": "dinde",
+      "darija": "bibi",
+      "score": 0
+    },
+    {
+      "id": 1776698728001,
+      "fr": "crevette",
+      "darija": "crovette",
+      "score": 0
+    },
+    {
+      "id": 1776698728002,
+      "fr": "abeille",
+      "darija": "na7la",
+      "score": 0
+    },
+    {
+      "id": 1776698728003,
+      "fr": "serepent",
+      "darija": "7ench",
+      "score": 0
+    },
+    {
+      "id": 1776698728004,
+      "fr": "moustique",
+      "darija": "namouss",
+      "score": 0
+    },
+    {
+      "id": 1776698728005,
+      "fr": "mouche",
+      "darija": "debbana",
+      "score": 0
+    },
+    {
+      "id": 1776698728006,
+      "fr": "escargot",
+      "darija": "babouch",
+      "score": 0
+    },
+    {
+      "id": 1776698728007,
+      "fr": "Trouver",
+      "darija": "Lqâ",
+      "score": 0
+    },
+    {
+      "id": 1776698728008,
+      "fr": "Être en retard",
+      "darija": "t3ettal",
+      "score": 0
+    },
+    {
+      "id": 1776698728009,
+      "fr": "Avoir besoin",
+      "darija": "7tej",
+      "score": 0
+    },
+    {
+      "id": 1776698728010,
+      "fr": "Faire confiance",
+      "darija": "Taq",
+      "score": 0
+    },
+    {
+      "id": 1776698728011,
+      "fr": "Croire",
+      "darija": "Amn",
+      "score": 0
+    },
+    {
+      "id": 1776698728012,
+      "fr": "Tenir",
+      "darija": "Shdd",
+      "score": 0
+    },
+    {
+      "id": 1776698728013,
+      "fr": "Porter",
+      "darija": "7mel",
+      "score": 0
+    },
+    {
+      "id": 1776698728014,
+      "fr": "Arriver",
+      "darija": "Wsel",
+      "score": 0
+    },
+    {
+      "id": 1776698728015,
+      "fr": "Suivre",
+      "darija": "Tbe3",
+      "score": 0
+    },
+    {
+      "id": 1776698728016,
+      "fr": "Perdre",
+      "darija": "Khser",
+      "score": 0
+    },
+    {
+      "id": 1776698728017,
+      "fr": "Ouvrir",
+      "darija": "7ell",
+      "score": 0
+    },
+    {
+      "id": 1776698728018,
+      "fr": "Tomber",
+      "darija": "tâ7",
+      "score": 0
+    },
+    {
+      "id": 1776698728019,
+      "fr": "Montrer",
+      "darija": "Werra",
+      "score": 0
+    },
+    {
+      "id": 1776698728020,
+      "fr": "Essayer",
+      "darija": "7awel",
+      "score": 0
+    },
+    {
+      "id": 1776698728021,
+      "fr": "Changer",
+      "darija": "Beddel",
+      "score": 0
+    },
+    {
+      "id": 1776698728022,
+      "fr": "Expliquer",
+      "darija": "Shre7",
+      "score": 0
+    },
+    {
+      "id": 1776698728023,
+      "fr": "Vendre",
+      "darija": "Be3",
+      "score": 0
+    },
+    {
+      "id": 1776698728024,
+      "fr": "Enseigner",
+      "darija": "Qerra",
+      "score": 0
+    },
+    {
+      "id": 1776698728025,
+      "fr": "Se réveiller",
+      "darija": "Feq",
+      "score": 0
+    },
+    {
+      "id": 1776698728026,
+      "fr": "Se rappeler",
+      "darija": "3qel",
+      "score": 0
+    },
+    {
+      "id": 1776698728027,
+      "fr": "S'habiller / porter des vêtements",
+      "darija": "Lbes",
+      "score": 0
+    },
+    {
+      "id": 1776698728028,
+      "fr": "Nettoyer",
+      "darija": "Neqqa",
+      "score": 0
+    },
+    {
+      "id": 1776698728029,
+      "fr": "Réflechir",
+      "darija": "Fekker",
+      "score": 0
+    },
+    {
+      "id": 1776698728030,
+      "fr": "Se concentrer",
+      "darija": "Rekkez",
+      "score": 0
+    },
+    {
+      "id": 1776698728031,
+      "fr": "Réussir",
+      "darija": "Nje7",
+      "score": 0
+    },
+    {
+      "id": 1776698728032,
+      "fr": "Préparer",
+      "darija": "Wejjed",
+      "score": 0
+    },
+    {
+      "id": 1776698728033,
+      "fr": "Inviter",
+      "darija": "3red",
+      "score": 0
+    },
+    {
+      "id": 1776698728034,
+      "fr": "Tuer",
+      "darija": "9tl",
+      "score": 0
+    },
+    {
+      "id": 1776698728035,
+      "fr": "Vaincre",
+      "darija": "Ghleb",
+      "score": 0
+    },
+    {
+      "id": 1776698728036,
+      "fr": "Voler",
+      "darija": "Târ",
+      "score": 0
+    },
+    {
+      "id": 1776698728037,
+      "fr": "Vomir",
+      "darija": "Tqiyya",
+      "score": 0
+    },
+    {
+      "id": 1776698728038,
+      "fr": "Voter",
+      "darija": "Sewwet",
+      "score": 0
+    },
+    {
+      "id": 1776698728039,
+      "fr": "Sentir",
+      "darija": "7ss (sensation) / chmm (nez)",
+      "score": 0
+    },
+    {
+      "id": 1776698728040,
+      "fr": "prévoir / s'attendre à",
+      "darija": "tw9a3",
+      "score": 0
+    },
+    {
+      "id": 1776698728041,
+      "fr": "Perdre (quelque chose...)",
+      "darija": "weDDr",
+      "score": 0
+    },
+    {
+      "id": 1776698728042,
+      "fr": "gaspiller (perdre)",
+      "darija": "Diya3",
+      "score": 0
+    },
+    {
+      "id": 1776698728043,
+      "fr": "libérer / laisser couler",
+      "darija": "tl9",
+      "score": 0
+    },
+    {
+      "id": 1776698728044,
+      "fr": "imaginer",
+      "darija": "tkhayel",
+      "score": 0
+    },
+    {
+      "id": 1776698728045,
+      "fr": "porter",
+      "darija": "hazz",
+      "score": 0
+    },
+    {
+      "id": 1776698728046,
+      "fr": "faire vite",
+      "darija": "zerbi",
+      "score": 0
+    },
+    {
+      "id": 1776698728047,
+      "fr": "guérir",
+      "darija": "bra",
+      "score": 0
+    },
+    {
+      "id": 1776698728048,
+      "fr": "jeûner",
+      "darija": "ssam (ssom)",
+      "score": 0
+    },
+    {
+      "id": 1776698728049,
+      "fr": "prendre la tête",
+      "darija": "sada3",
+      "score": 0
+    },
+    {
+      "id": 1776698728050,
+      "fr": "traduire",
+      "darija": "terjem (l)",
+      "score": 0
+    },
+    {
+      "id": 1776698728051,
+      "fr": "visiter",
+      "darija": "zar (zor)",
+      "score": 0
+    },
+    {
+      "id": 1776698728052,
+      "fr": "raser",
+      "darija": "7assen",
+      "score": 0
+    },
+    {
+      "id": 1776698728053,
+      "fr": "répéter / recommencer",
+      "darija": "3awed",
+      "score": 0
+    },
+    {
+      "id": 1776698728054,
+      "fr": "devenir",
+      "darija": "wouli",
+      "score": 0
+    },
+    {
+      "id": 1776698728055,
+      "fr": "choisir",
+      "darija": "khtar",
+      "score": 0
+    },
+    {
+      "id": 1776698728056,
+      "fr": "tirer bénéfice (profiter)",
+      "darija": "stafed",
+      "score": 0
+    },
+    {
+      "id": 1776698728057,
+      "fr": "apprendre par cœur",
+      "darija": "7fed",
+      "score": 0
+    },
+    {
+      "id": 1776698728058,
+      "fr": "essayer un vêtement",
+      "darija": "9iyess",
+      "score": 0
+    },
+    {
+      "id": 1776698728059,
+      "fr": "découvrir",
+      "darija": "ktaachef",
+      "score": 0
+    },
+    {
+      "id": 1776698728060,
+      "fr": "abîmer",
+      "darija": "tlef",
+      "score": 0
+    },
+    {
+      "id": 1776698728061,
+      "fr": "s'adapter",
+      "darija": "twalem",
+      "score": 0
+    },
+    {
+      "id": 1776698728062,
+      "fr": "tromper quelqu'un",
+      "darija": "khoun",
+      "score": 0
+    },
+    {
+      "id": 1776698728063,
+      "fr": "se disputer",
+      "darija": "tkhassem",
+      "score": 0
+    },
+    {
+      "id": 1776698728064,
+      "fr": "partager",
+      "darija": "chark (m3a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728065,
+      "fr": "s'enfuir",
+      "darija": "hrb",
+      "score": 0
+    },
+    {
+      "id": 1776698728066,
+      "fr": "monter dans / monter sur",
+      "darija": "rkeb f / rkeb 3la",
+      "score": 0
+    },
+    {
+      "id": 1776698728067,
+      "fr": "arranger",
+      "darija": "Sawb",
+      "score": 0
+    },
+    {
+      "id": 1776698728068,
+      "fr": "prendre",
+      "darija": "hzz",
+      "score": 0
+    },
+    {
+      "id": 1776698728069,
+      "fr": "s'habituer",
+      "darija": "wllf / t3ouwed",
+      "score": 0
+    },
+    {
+      "id": 1776698728070,
+      "fr": "se balader",
+      "darija": "tsara",
+      "score": 0
+    },
+    {
+      "id": 1776698728071,
+      "fr": "louer",
+      "darija": "kraa",
+      "score": 0
+    },
+    {
+      "id": 1776698728072,
+      "fr": "se reposer",
+      "darija": "stara7",
+      "score": 0
+    },
+    {
+      "id": 1776698728073,
+      "fr": "se détendre",
+      "darija": "rta7",
+      "score": 0
+    },
+    {
+      "id": 1776698728074,
+      "fr": "s'allonger",
+      "darija": "tekka",
+      "score": 0
+    },
+    {
+      "id": 1776698728075,
+      "fr": "brûler",
+      "darija": "7raq",
+      "score": 0
+    },
+    {
+      "id": 1776698728076,
+      "fr": "défendre",
+      "darija": "daaf3 (3la)",
+      "score": 0
+    },
+    {
+      "id": 1776698728077,
+      "fr": "effacer",
+      "darija": "msse7",
+      "score": 0
+    },
+    {
+      "id": 1776698728078,
+      "fr": "enregistrer",
+      "darija": "sejjel",
+      "score": 0
+    },
+    {
+      "id": 1776698728079,
+      "fr": "réparer",
+      "darija": "Saweb",
+      "score": 0
+    },
+    {
+      "id": 1776698728080,
+      "fr": "supporter (encourager)",
+      "darija": "chaja3",
+      "score": 0
+    },
+    {
+      "id": 1776698728081,
+      "fr": "descendre",
+      "darija": "hbet",
+      "score": 0
+    },
+    {
+      "id": 1776698728082,
+      "fr": "répondre à",
+      "darija": "rdd (3la)",
+      "score": 0
+    },
+    {
+      "id": 1776698728083,
+      "fr": "Jeter",
+      "darija": "La7",
+      "score": 0
+    },
+    {
+      "id": 1776698728084,
+      "fr": "Décider",
+      "darija": "Qerrer",
+      "score": 0
+    },
+    {
+      "id": 1776698728085,
+      "fr": "Blesser",
+      "darija": "Jre7",
+      "score": 0
+    },
+    {
+      "id": 1776698728086,
+      "fr": "Bouger",
+      "darija": "T7errek",
+      "score": 0
+    },
+    {
+      "id": 1776698728087,
+      "fr": "Pleurer",
+      "darija": "Bka",
+      "score": 0
+    },
+    {
+      "id": 1776698728088,
+      "fr": "Appeler",
+      "darija": "3ayet (L)",
+      "score": 0
+    },
+    {
+      "id": 1776698728089,
+      "fr": "Courir",
+      "darija": "Jra",
+      "score": 0
+    },
+    {
+      "id": 1776698728090,
+      "fr": "Accepter",
+      "darija": "Qbel",
+      "score": 0
+    },
+    {
+      "id": 1776698728091,
+      "fr": "Regretter",
+      "darija": "Ndem",
+      "score": 0
+    },
+    {
+      "id": 1776698728092,
+      "fr": "S'éloigner",
+      "darija": "Be33ed",
+      "score": 0
+    },
+    {
+      "id": 1776698728093,
+      "fr": "Remercier",
+      "darija": "Shker",
+      "score": 0
+    },
+    {
+      "id": 1776698728094,
+      "fr": "Résister",
+      "darija": "Qawem",
+      "score": 0
+    },
+    {
+      "id": 1776698728095,
+      "fr": "Préférer",
+      "darija": "Feddel",
+      "score": 0
+    },
+    {
+      "id": 1776698728096,
+      "fr": "Insulter",
+      "darija": "Sebb",
+      "score": 0
+    },
+    {
+      "id": 1776698728097,
+      "fr": "Gagner",
+      "darija": "rbe7",
+      "score": 0
+    },
+    {
+      "id": 1776698728098,
+      "fr": "Casser",
+      "darija": "Herres",
+      "score": 0
+    },
+    {
+      "id": 1776698728099,
+      "fr": "Proposer",
+      "darija": "Qtare7",
+      "score": 0
+    },
+    {
+      "id": 1776698728100,
+      "fr": "Hésiter",
+      "darija": "Tredded",
+      "score": 0
+    },
+    {
+      "id": 1776698728101,
+      "fr": "Conseiller",
+      "darija": "Nse7",
+      "score": 0
+    },
+    {
+      "id": 1776698728102,
+      "fr": "Fumer",
+      "darija": "kma",
+      "score": 0
+    },
+    {
+      "id": 1776698728103,
+      "fr": "Nager",
+      "darija": "3am",
+      "score": 0
+    },
+    {
+      "id": 1776698728104,
+      "fr": "Emmener",
+      "darija": "di",
+      "score": 0
+    },
+    {
+      "id": 1776698728105,
+      "fr": "Espérer",
+      "darija": "Tmenna (3la)",
+      "score": 0
+    },
+    {
+      "id": 1776698728106,
+      "fr": "Imaginer",
+      "darija": "Tkhayel",
+      "score": 0
+    },
+    {
+      "id": 1776698728107,
+      "fr": "S'occuper",
+      "darija": "tkelf (b)",
+      "score": 0
+    },
+    {
+      "id": 1776698728108,
+      "fr": "Se battre",
+      "darija": "Dabz",
+      "score": 0
+    },
+    {
+      "id": 1776698728109,
+      "fr": "Présenter",
+      "darija": "9addem",
+      "score": 0
+    },
+    {
+      "id": 1776698728110,
+      "fr": "Conseiller",
+      "darija": "Nse7",
+      "score": 0
+    },
+    {
+      "id": 1776698728111,
+      "fr": "Crier",
+      "darija": "Ghewwet",
+      "score": 0
+    },
+    {
+      "id": 1776698728112,
+      "fr": "Promettre",
+      "darija": "Wa3ed",
+      "score": 0
+    },
+    {
+      "id": 1776698728113,
+      "fr": "Terminer",
+      "darija": "Kemmel",
+      "score": 0
+    },
+    {
+      "id": 1776698728114,
+      "fr": "trop fort (son)",
+      "darija": "mjehed",
+      "score": 0
+    },
+    {
+      "id": 1776698728115,
+      "fr": "force",
+      "darija": "9owwa",
+      "score": 0
+    },
+    {
+      "id": 1776698728116,
+      "fr": "vite fais",
+      "darija": "chen ten",
+      "score": 0
+    },
+    {
+      "id": 1776698728117,
+      "fr": "bénédiction",
+      "darija": "ni3ma",
+      "score": 0
+    },
+    {
+      "id": 1776698728118,
+      "fr": "photo",
+      "darija": "tswira",
+      "score": 0
+    },
+    {
+      "id": 1776698728119,
+      "fr": "vérité",
+      "darija": "7a9i9a",
+      "score": 0
+    },
+    {
+      "id": 1776698728120,
+      "fr": "enterprise",
+      "darija": "charika",
+      "score": 0
+    },
+    {
+      "id": 1776698728121,
+      "fr": "programmation",
+      "darija": "barrmaja",
+      "score": 0
+    },
+    {
+      "id": 1776698728122,
+      "fr": "parfois",
+      "darija": "sa3at / b3d lmrat",
+      "score": 0
+    },
+    {
+      "id": 1776698728123,
+      "fr": "parc",
+      "darija": "7adi9a",
+      "score": 0
+    },
+    {
+      "id": 1776698728124,
+      "fr": "restaurant",
+      "darija": "mat3am",
+      "score": 0
+    },
+    {
+      "id": 1776698728125,
+      "fr": "rendez-vous",
+      "darija": "ma3wid",
+      "score": 0
+    },
+    {
+      "id": 1776698728126,
+      "fr": "phrase(s)",
+      "darija": "jomla / jomal",
+      "score": 0
+    },
+    {
+      "id": 1776698728127,
+      "fr": "mot(s)",
+      "darija": "klma / kalimat",
+      "score": 0
+    },
+    {
+      "id": 1776698728128,
+      "fr": "lequel",
+      "darija": "ashmen",
+      "score": 0
+    },
+    {
+      "id": 1776698728129,
+      "fr": "c'est un honneur / plaisir",
+      "darija": "charaf liya",
+      "score": 0
+    },
+    {
+      "id": 1776698728130,
+      "fr": "vitesse",
+      "darija": "sor3a",
+      "score": 0
+    },
+    {
+      "id": 1776698728131,
+      "fr": "le goût",
+      "darija": "lbenna",
+      "score": 0
+    },
+    {
+      "id": 1776698728132,
+      "fr": "repos",
+      "darija": "rra7a",
+      "score": 0
+    },
+    {
+      "id": 1776698728133,
+      "fr": "avec plaisir",
+      "darija": "3la rass w l3in",
+      "score": 0
+    },
+    {
+      "id": 1776698728134,
+      "fr": "je m'en fou",
+      "darija": "bez3at",
+      "score": 0
+    },
+    {
+      "id": 1776698728135,
+      "fr": "disponible",
+      "darija": "moujoud(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728136,
+      "fr": "petite ruelle",
+      "darija": "zen9a",
+      "score": 0
+    },
+    {
+      "id": 1776698728137,
+      "fr": "allongé, posé",
+      "darija": "mtky(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728138,
+      "fr": "vent (mistral)",
+      "darija": "gharbi",
+      "score": 0
+    },
+    {
+      "id": 1776698728139,
+      "fr": "vrai, réel",
+      "darija": "ha9i9i",
+      "score": 0
+    },
+    {
+      "id": 1776698728140,
+      "fr": "faible",
+      "darija": "d3if(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728141,
+      "fr": "poids",
+      "darija": "wazen",
+      "score": 0
+    },
+    {
+      "id": 1776698728142,
+      "fr": "ça fait longtemps que...",
+      "darija": "hadi moda twila",
+      "score": 0
+    },
+    {
+      "id": 1776698728143,
+      "fr": "jamais",
+      "darija": "ge3ma",
+      "score": 0
+    },
+    {
+      "id": 1776698728144,
+      "fr": "différence",
+      "darija": "far9",
+      "score": 0
+    },
+    {
+      "id": 1776698728145,
+      "fr": "sceau",
+      "darija": "stola / stal",
+      "score": 0
+    },
+    {
+      "id": 1776698728146,
+      "fr": "mariage",
+      "darija": "3rs",
+      "score": 0
+    },
+    {
+      "id": 1776698728147,
+      "fr": "inondation",
+      "darija": "fayadane",
+      "score": 0
+    },
+    {
+      "id": 1776698728148,
+      "fr": "le suivant",
+      "darija": "li tab3o",
+      "score": 0
+    },
+    {
+      "id": 1776698728149,
+      "fr": "empoisonné / toxique",
+      "darija": "mesmoum(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728150,
+      "fr": "acide",
+      "darija": "7amed(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728151,
+      "fr": "d'abord",
+      "darija": "b3da",
+      "score": 0
+    },
+    {
+      "id": 1776698728152,
+      "fr": "assoiffé",
+      "darija": "3atchan(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728153,
+      "fr": "encore (de nouveau)",
+      "darija": "3aweteni",
+      "score": 0
+    },
+    {
+      "id": 1776698728154,
+      "fr": "villes",
+      "darija": "modon",
+      "score": 0
+    },
+    {
+      "id": 1776698728155,
+      "fr": "anniversaire",
+      "darija": "3id milad",
+      "score": 0
+    },
+    {
+      "id": 1776698728156,
+      "fr": "à condition que",
+      "darija": "bi chart",
+      "score": 0
+    },
+    {
+      "id": 1776698728157,
+      "fr": "tristesse",
+      "darija": "7ozn",
+      "score": 0
+    },
+    {
+      "id": 1776698728158,
+      "fr": "triste",
+      "darija": "7azin(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728159,
+      "fr": "colère",
+      "darija": "ghabab",
+      "score": 0
+    },
+    {
+      "id": 1776698728160,
+      "fr": "en colère",
+      "darija": "ghedban(a) / m3assab(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728161,
+      "fr": "une surprise",
+      "darija": "mofaja2a",
+      "score": 0
+    },
+    {
+      "id": 1776698728162,
+      "fr": "surpris / surprise",
+      "darija": "mtfaje2e / mtfaje2a",
+      "score": 0
+    },
+    {
+      "id": 1776698728163,
+      "fr": "amour",
+      "darija": "7ob",
+      "score": 0
+    },
+    {
+      "id": 1776698728164,
+      "fr": "haine",
+      "darija": "korh",
+      "score": 0
+    },
+    {
+      "id": 1776698728165,
+      "fr": "espoir",
+      "darija": "amal",
+      "score": 0
+    },
+    {
+      "id": 1776698728166,
+      "fr": "bonheur",
+      "darija": "s3ada",
+      "score": 0
+    },
+    {
+      "id": 1776698728167,
+      "fr": "feu",
+      "darija": "3fya",
+      "score": 0
+    },
+    {
+      "id": 1776698728168,
+      "fr": "fais attention",
+      "darija": "7di / rad lbal",
+      "score": 0
+    },
+    {
+      "id": 1776698728169,
+      "fr": "normal",
+      "darija": "3aadi",
+      "score": 0
+    },
+    {
+      "id": 1776698728170,
+      "fr": "je suis désespéré / abattu",
+      "darija": "fiya lqnta",
+      "score": 0
+    },
+    {
+      "id": 1776698728171,
+      "fr": "c'est évident / c'est clair",
+      "darija": "bayna",
+      "score": 0
+    },
+    {
+      "id": 1776698728172,
+      "fr": "discours",
+      "darija": "khitab",
+      "score": 0
+    },
+    {
+      "id": 1776698728173,
+      "fr": "c'est à dire / ça veut dire",
+      "darija": "y3ni",
+      "score": 0
+    },
+    {
+      "id": 1776698728174,
+      "fr": "à la base",
+      "darija": "aslan",
+      "score": 0
+    },
+    {
+      "id": 1776698728175,
+      "fr": "tu m'a casser la tête",
+      "darija": "sda3tini f rassi",
+      "score": 0
+    },
+    {
+      "id": 1776698728176,
+      "fr": "enfin / finalement",
+      "darija": "akhiran",
+      "score": 0
+    },
+    {
+      "id": 1776698728177,
+      "fr": "pneu(s)",
+      "darija": "rrwayda / rwayd",
+      "score": 0
+    },
+    {
+      "id": 1776698728178,
+      "fr": "général (lycée, direction...)",
+      "darija": "l3ama",
+      "score": 0
+    },
+    {
+      "id": 1776698728179,
+      "fr": "gamin",
+      "darija": "ba3louk",
+      "score": 0
+    },
+    {
+      "id": 1776698728180,
+      "fr": "quelle chaleur",
+      "darija": "3la sahd",
+      "score": 0
+    },
+    {
+      "id": 1776698728181,
+      "fr": "de l'europe",
+      "darija": "romi(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728182,
+      "fr": "odeur",
+      "darija": "ri7a",
+      "score": 0
+    },
+    {
+      "id": 1776698728183,
+      "fr": "regarde (ce que je fais) (familier)",
+      "darija": "drab liya",
+      "score": 0
+    },
+    {
+      "id": 1776698728184,
+      "fr": "il me semble",
+      "darija": "ban liya",
+      "score": 0
+    },
+    {
+      "id": 1776698728185,
+      "fr": "tu aurais du",
+      "darija": "kanti + verbe",
+      "score": 0
+    },
+    {
+      "id": 1776698728186,
+      "fr": "rapidement",
+      "darija": "dghya",
+      "score": 0
+    },
+    {
+      "id": 1776698728187,
+      "fr": "règles",
+      "darija": "9awanin",
+      "score": 0
+    },
+    {
+      "id": 1776698728188,
+      "fr": "t'as que ça a faire",
+      "darija": "ma3endekch madir",
+      "score": 0
+    },
+    {
+      "id": 1776698728189,
+      "fr": "douleur",
+      "darija": "alam",
+      "score": 0
+    },
+    {
+      "id": 1776698728190,
+      "fr": "j'aimerais bien",
+      "darija": "madabiya",
+      "score": 0
+    },
+    {
+      "id": 1776698728191,
+      "fr": "déchiré",
+      "darija": "mqt3",
+      "score": 0
+    },
+    {
+      "id": 1776698728192,
+      "fr": "ceinture(s)",
+      "darija": "SmTa / SmaaTi",
+      "score": 0
+    },
+    {
+      "id": 1776698728193,
+      "fr": "salé",
+      "darija": "mele7",
+      "score": 0
+    },
+    {
+      "id": 1776698728194,
+      "fr": "mensonge",
+      "darija": "kdoub",
+      "score": 0
+    },
+    {
+      "id": 1776698728195,
+      "fr": "injustice",
+      "darija": "dolm",
+      "score": 0
+    },
+    {
+      "id": 1776698728196,
+      "fr": "en direct",
+      "darija": "mobachar",
+      "score": 0
+    },
+    {
+      "id": 1776698728197,
+      "fr": "va te faire voir",
+      "darija": "sir tnebeg",
+      "score": 0
+    },
+    {
+      "id": 1776698728198,
+      "fr": "allumer / allumé",
+      "darija": "ch3l / chaa3l",
+      "score": 0
+    },
+    {
+      "id": 1776698728199,
+      "fr": "éteindre / éteint",
+      "darija": "tfaa / taafi",
+      "score": 0
+    },
+    {
+      "id": 1776698728200,
+      "fr": "libre (en liberté)",
+      "darija": "7orr",
+      "score": 0
+    },
+    {
+      "id": 1776698728201,
+      "fr": "libre (pas occupé)",
+      "darija": "msaali",
+      "score": 0
+    },
+    {
+      "id": 1776698728202,
+      "fr": "transport",
+      "darija": "naql",
+      "score": 0
+    },
+    {
+      "id": 1776698728203,
+      "fr": "discret, pudique",
+      "darija": "mastour(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728204,
+      "fr": "entre",
+      "darija": "tfedl",
+      "score": 0
+    },
+    {
+      "id": 1776698728205,
+      "fr": "gratuit",
+      "darija": "fabor",
+      "score": 0
+    },
+    {
+      "id": 1776698728206,
+      "fr": "hypocrisie",
+      "darija": "nifa9",
+      "score": 0
+    },
+    {
+      "id": 1776698728207,
+      "fr": "les dépenses",
+      "darija": "mSarif",
+      "score": 0
+    },
+    {
+      "id": 1776698728208,
+      "fr": "kidnappé",
+      "darija": "mkhtouf",
+      "score": 0
+    },
+    {
+      "id": 1776698728209,
+      "fr": "manière(s)",
+      "darija": "tariqa / toroq",
+      "score": 0
+    },
+    {
+      "id": 1776698728210,
+      "fr": "train de vie",
+      "darija": "ma3icha",
+      "score": 0
+    },
+    {
+      "id": 1776698728211,
+      "fr": "niveau",
+      "darija": "mostawa",
+      "score": 0
+    },
+    {
+      "id": 1776698728212,
+      "fr": "mouche",
+      "darija": "dbbana",
+      "score": 0
+    },
+    {
+      "id": 1776698728213,
+      "fr": "voisin(s)",
+      "darija": "jaar / jiraan",
+      "score": 0
+    },
+    {
+      "id": 1776698728214,
+      "fr": "le monde (terre)",
+      "darija": "3aalam",
+      "score": 0
+    },
+    {
+      "id": 1776698728215,
+      "fr": "connu",
+      "darija": "ma3rof",
+      "score": 0
+    },
+    {
+      "id": 1776698728216,
+      "fr": "supporteur",
+      "darija": "mochaja3",
+      "score": 0
+    },
+    {
+      "id": 1776698728217,
+      "fr": "deux jours",
+      "darija": "youmayen",
+      "score": 0
+    },
+    {
+      "id": 1776698728218,
+      "fr": "deux mois",
+      "darija": "chhrayn",
+      "score": 0
+    },
+    {
+      "id": 1776698728219,
+      "fr": "deux ans",
+      "darija": "3amayan",
+      "score": 0
+    },
+    {
+      "id": 1776698728220,
+      "fr": "deux cent",
+      "darija": "miatayn",
+      "score": 0
+    },
+    {
+      "id": 1776698728221,
+      "fr": "pollution",
+      "darija": "talawout",
+      "score": 0
+    },
+    {
+      "id": 1776698728222,
+      "fr": "partage",
+      "darija": "mocharaka",
+      "score": 0
+    },
+    {
+      "id": 1776698728223,
+      "fr": "pile(s)",
+      "darija": "7ajra / 7ajrat",
+      "score": 0
+    },
+    {
+      "id": 1776698728224,
+      "fr": "concours / compétition",
+      "darija": "mossabaqa",
+      "score": 0
+    },
+    {
+      "id": 1776698728225,
+      "fr": "projet(s)",
+      "darija": "mchro3 / machari3",
+      "score": 0
+    },
+    {
+      "id": 1776698728226,
+      "fr": "faire le beau pour rien",
+      "darija": "nekhwa 3la lkhwa (orgeuil pour du vide)",
+      "score": 0
+    },
+    {
+      "id": 1776698728227,
+      "fr": "je peux pas me passer de toi",
+      "darija": "maskhitch bik",
+      "score": 0
+    },
+    {
+      "id": 1776698728228,
+      "fr": "Je ne savais pas",
+      "darija": "ma frassich",
+      "score": 0
+    },
+    {
+      "id": 1776698728229,
+      "fr": "erreur / faute / se tromper",
+      "darija": "ghalta / ghalat (Nom et verbe)",
+      "score": 0
+    },
+    {
+      "id": 1776698728230,
+      "fr": "si j'avais / si j'avais eu / j'avais",
+      "darija": "koun 3andi / kan koun 3andi / kan 3andi",
+      "score": 0
+    },
+    {
+      "id": 1776698728231,
+      "fr": "parapluie",
+      "darija": "mDal",
+      "score": 0
+    },
+    {
+      "id": 1776698728232,
+      "fr": "couverture",
+      "darija": "maanTa",
+      "score": 0
+    },
+    {
+      "id": 1776698728233,
+      "fr": "moelleux",
+      "darija": "rTab(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728234,
+      "fr": "confortable",
+      "darija": "mouri7",
+      "score": 0
+    },
+    {
+      "id": 1776698728235,
+      "fr": "rhume",
+      "darija": "rwaa7",
+      "score": 0
+    },
+    {
+      "id": 1776698728236,
+      "fr": "pharmacie",
+      "darija": "farmasiya / sidaliya (arabe)",
+      "score": 0
+    },
+    {
+      "id": 1776698728237,
+      "fr": "bizarre",
+      "darija": "ghrib / 3ajib",
+      "score": 0
+    },
+    {
+      "id": 1776698728238,
+      "fr": "port",
+      "darija": "merSaa",
+      "score": 0
+    },
+    {
+      "id": 1776698728239,
+      "fr": "match",
+      "darija": "mobara",
+      "score": 0
+    },
+    {
+      "id": 1776698728240,
+      "fr": "terrain",
+      "darija": "tiraine",
+      "score": 0
+    },
+    {
+      "id": 1776698728241,
+      "fr": "équipe",
+      "darija": "far9a",
+      "score": 0
+    },
+    {
+      "id": 1776698728242,
+      "fr": "arbitre",
+      "darija": "7akam",
+      "score": 0
+    },
+    {
+      "id": 1776698728243,
+      "fr": "exactement (avec précision)",
+      "darija": "beDDebT",
+      "score": 0
+    },
+    {
+      "id": 1776698728244,
+      "fr": "effrayé",
+      "darija": "mkhlo3",
+      "score": 0
+    },
+    {
+      "id": 1776698728245,
+      "fr": "choquer / être choqué",
+      "darija": "Sdem / tSdem",
+      "score": 0
+    },
+    {
+      "id": 1776698728246,
+      "fr": "je n'ai pas fais exprès",
+      "darija": "maderthach bel3ani",
+      "score": 0
+    },
+    {
+      "id": 1776698728247,
+      "fr": "je ne le pensais pas / ce n'était pas mon intention",
+      "darija": "makentch 9assed",
+      "score": 0
+    },
+    {
+      "id": 1776698728248,
+      "fr": "je ne voulais pas",
+      "darija": "makentch baghi",
+      "score": 0
+    },
+    {
+      "id": 1776698728249,
+      "fr": "sujet",
+      "darija": "mawDo3",
+      "score": 0
+    },
+    {
+      "id": 1776698728250,
+      "fr": "montée / propagation / expansion",
+      "darija": "intichar",
+      "score": 0
+    },
+    {
+      "id": 1776698728251,
+      "fr": "tonnerre / coup de massue",
+      "darija": "sa3i9a",
+      "score": 0
+    },
+    {
+      "id": 1776698728252,
+      "fr": "décédé",
+      "darija": "miyet(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728253,
+      "fr": "Défunt (respectueux)",
+      "darija": "mar7oum(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728254,
+      "fr": "cimetière",
+      "darija": "me9bara",
+      "score": 0
+    },
+    {
+      "id": 1776698728255,
+      "fr": "tombe",
+      "darija": "9bor",
+      "score": 0
+    },
+    {
+      "id": 1776698728256,
+      "fr": "enterrement",
+      "darija": "Dafn(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728257,
+      "fr": "les condoléances",
+      "darija": "l3aza2e",
+      "score": 0
+    },
+    {
+      "id": 1776698728258,
+      "fr": "lunettes",
+      "darija": "nDaaDr",
+      "score": 0
+    },
+    {
+      "id": 1776698728259,
+      "fr": "nouvelles",
+      "darija": "khbar",
+      "score": 0
+    },
+    {
+      "id": 1776698728260,
+      "fr": "je suis au courant / tu es au courant",
+      "darija": "f khbari / f khbarek",
+      "score": 0
+    },
+    {
+      "id": 1776698728261,
+      "fr": "quoi de neuf ?",
+      "darija": "chno f khbarek",
+      "score": 0
+    },
+    {
+      "id": 1776698728262,
+      "fr": "tu racontes quoi ?",
+      "darija": "chno kat 3awed(i)",
+      "score": 0
+    },
+    {
+      "id": 1776698728263,
+      "fr": "je vais me barrer / casser",
+      "darija": "ghadi n9ela3",
+      "score": 0
+    },
+    {
+      "id": 1776698728264,
+      "fr": "ruelle",
+      "darija": "derb",
+      "score": 0
+    },
+    {
+      "id": 1776698728265,
+      "fr": "je suis d'accord avec toi",
+      "darija": "kantaf9 m3ak",
+      "score": 0
+    },
+    {
+      "id": 1776698728266,
+      "fr": "désordre",
+      "darija": "rwina",
+      "score": 0
+    },
+    {
+      "id": 1776698728267,
+      "fr": "scandale",
+      "darija": "fde7a",
+      "score": 0
+    },
+    {
+      "id": 1776698728268,
+      "fr": "bruit",
+      "darija": "Sde3",
+      "score": 0
+    },
+    {
+      "id": 1776698728269,
+      "fr": "insultes",
+      "darija": "sebben",
+      "score": 0
+    },
+    {
+      "id": 1776698728270,
+      "fr": "bagarre / dispute",
+      "darija": "mdarba / mdabza",
+      "score": 0
+    },
+    {
+      "id": 1776698728271,
+      "fr": "différent (de)",
+      "darija": "mkhteelf (3la)",
+      "score": 0
+    },
+    {
+      "id": 1776698728272,
+      "fr": "c'est pas mon affaire",
+      "darija": "machi choghli",
+      "score": 0
+    },
+    {
+      "id": 1776698728273,
+      "fr": "ça dépend",
+      "darija": "3la 7ssb",
+      "score": 0
+    },
+    {
+      "id": 1776698728274,
+      "fr": "respect",
+      "darija": "7tiraam",
+      "score": 0
+    },
+    {
+      "id": 1776698728275,
+      "fr": "forêt",
+      "darija": "ghaaba",
+      "score": 0
+    },
+    {
+      "id": 1776698728276,
+      "fr": "surtout",
+      "darija": "khoSouSan",
+      "score": 0
+    },
+    {
+      "id": 1776698728277,
+      "fr": "idée",
+      "darija": "fikra",
+      "score": 0
+    },
+    {
+      "id": 1776698728278,
+      "fr": "peut être",
+      "darija": "ymken / momkin / wa9ila",
+      "score": 0
+    },
+    {
+      "id": 1776698728279,
+      "fr": "préféré",
+      "darija": "mofDal",
+      "score": 0
+    },
+    {
+      "id": 1776698728280,
+      "fr": "bien sûr",
+      "darija": "ma3loum",
+      "score": 0
+    },
+    {
+      "id": 1776698728281,
+      "fr": "seul",
+      "darija": "bo7ed + pronom",
+      "score": 0
+    },
+    {
+      "id": 1776698728282,
+      "fr": "tu as raison",
+      "darija": "3andek l7a99",
+      "score": 0
+    },
+    {
+      "id": 1776698728283,
+      "fr": "se sentir humilié / véxé",
+      "darija": "te9ma3",
+      "score": 0
+    },
+    {
+      "id": 1776698728284,
+      "fr": "corriger",
+      "darija": "sa7a7",
+      "score": 0
+    },
+    {
+      "id": 1776698728285,
+      "fr": "arrêter",
+      "darija": "7bs",
+      "score": 0
+    },
+    {
+      "id": 1776698728286,
+      "fr": "s'évanouir",
+      "darija": "skhf",
+      "score": 0
+    },
+    {
+      "id": 1776698728287,
+      "fr": "se réconcilier",
+      "darija": "tSaale7",
+      "score": 0
+    },
+    {
+      "id": 1776698728288,
+      "fr": "déranger",
+      "darija": "brzt",
+      "score": 0
+    },
+    {
+      "id": 1776698728289,
+      "fr": "être perdu, désorienté",
+      "darija": "tlef",
+      "score": 0
+    },
+    {
+      "id": 1776698728290,
+      "fr": "respirer",
+      "darija": "tneffes",
+      "score": 0
+    },
+    {
+      "id": 1776698728291,
+      "fr": "s'accroupir",
+      "darija": "9arad",
+      "score": 0
+    },
+    {
+      "id": 1776698728292,
+      "fr": "pincer / piquer",
+      "darija": "9rass",
+      "score": 0
+    },
+    {
+      "id": 1776698728293,
+      "fr": "penser (croire)",
+      "darija": "Denn",
+      "score": 0
+    },
+    {
+      "id": 1776698728294,
+      "fr": "apprendre (enseigner)",
+      "darija": "3alam",
+      "score": 0
+    },
+    {
+      "id": 1776698728295,
+      "fr": "nier",
+      "darija": "nkar",
+      "score": 0
+    },
+    {
+      "id": 1776698728296,
+      "fr": "s'approcher",
+      "darija": "9rrb",
+      "score": 0
+    },
+    {
+      "id": 1776698728297,
+      "fr": "toucher",
+      "darija": "qaas (qis) / mess",
+      "score": 0
+    },
+    {
+      "id": 1776698728298,
+      "fr": "détester",
+      "darija": "kra7",
+      "score": 0
+    },
+    {
+      "id": 1776698728299,
+      "fr": "tricher",
+      "darija": "ghech",
+      "score": 0
+    },
+    {
+      "id": 1776698728300,
+      "fr": "séparer",
+      "darija": "ferr9",
+      "score": 0
+    },
+    {
+      "id": 1776698728301,
+      "fr": "faire le ménage",
+      "darija": "sya9",
+      "score": 0
+    },
+    {
+      "id": 1776698728302,
+      "fr": "disparaître",
+      "darija": "ghber",
+      "score": 0
+    },
+    {
+      "id": 1776698728303,
+      "fr": "descendre (de la voiture)",
+      "darija": "nzel",
+      "score": 0
+    },
+    {
+      "id": 1776698728304,
+      "fr": "baisser (réduire, diminuer)",
+      "darija": "nqes",
+      "score": 0
+    },
+    {
+      "id": 1776698728305,
+      "fr": "toquer",
+      "darija": "dqq",
+      "score": 0
+    },
+    {
+      "id": 1776698728306,
+      "fr": "attaquer",
+      "darija": "hjm 3la",
+      "score": 0
+    },
+    {
+      "id": 1776698728307,
+      "fr": "sauter",
+      "darija": "nqqz",
+      "score": 0
+    },
+    {
+      "id": 1776698728308,
+      "fr": "mordre",
+      "darija": "3DD",
+      "score": 0
+    },
+    {
+      "id": 1776698728309,
+      "fr": "construire",
+      "darija": "bna (bni)",
+      "score": 0
+    },
+    {
+      "id": 1776698728310,
+      "fr": "abandonner",
+      "darija": "staslm",
+      "score": 0
+    },
+    {
+      "id": 1776698728311,
+      "fr": "fixer du regard",
+      "darija": "7anzaz",
+      "score": 0
+    },
+    {
+      "id": 1776698728312,
+      "fr": "regarder de travers",
+      "darija": "khanzar",
+      "score": 0
+    },
+    {
+      "id": 1776698728313,
+      "fr": "prier pour quelqu'un",
+      "darija": "d3i 3la",
+      "score": 0
+    },
+    {
+      "id": 1776698728314,
+      "fr": "prier contre quelqu'un",
+      "darija": "d3i f",
+      "score": 0
+    },
+    {
+      "id": 1776698728315,
+      "fr": "secret",
+      "darija": "serr",
+      "score": 0
+    },
+    {
+      "id": 1776698728316,
+      "fr": "puit",
+      "darija": "bir",
+      "score": 0
+    },
+    {
+      "id": 1776698728317,
+      "fr": "couscousier",
+      "darija": "barma",
+      "score": 0
+    },
+    {
+      "id": 1776698728318,
+      "fr": "type(s)",
+      "darija": "nou3 / anwa3",
+      "score": 0
+    },
+    {
+      "id": 1776698728319,
+      "fr": "privé(e)",
+      "darija": "khass(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728320,
+      "fr": "or",
+      "darija": "dheb",
+      "score": 0
+    },
+    {
+      "id": 1776698728321,
+      "fr": "argent",
+      "darija": "nqra (bijoux) / feDDa (métal)",
+      "score": 0
+    },
+    {
+      "id": 1776698728322,
+      "fr": "pot",
+      "darija": "gameela",
+      "score": 0
+    },
+    {
+      "id": 1776698728323,
+      "fr": "plateau à thé",
+      "darija": "sinaya",
+      "score": 0
+    },
+    {
+      "id": 1776698728324,
+      "fr": "petit à petit",
+      "darija": "drja drja",
+      "score": 0
+    },
+    {
+      "id": 1776698728325,
+      "fr": "vaisselle",
+      "darija": "mwa3en / ma3en",
+      "score": 0
+    },
+    {
+      "id": 1776698728326,
+      "fr": "mendiant",
+      "darija": "mzawg",
+      "score": 0
+    },
+    {
+      "id": 1776698728327,
+      "fr": "honteux",
+      "darija": "3ib",
+      "score": 0
+    },
+    {
+      "id": 1776698728328,
+      "fr": "cortège funéraire",
+      "darija": "gnaza",
+      "score": 0
+    },
+    {
+      "id": 1776698728329,
+      "fr": "métier",
+      "darija": "mihena",
+      "score": 0
+    },
+    {
+      "id": 1776698728330,
+      "fr": "ça reste entre nous",
+      "darija": "binatna",
+      "score": 0
+    },
+    {
+      "id": 1776698728331,
+      "fr": "actions",
+      "darija": "af3al",
+      "score": 0
+    },
+    {
+      "id": 1776698728332,
+      "fr": "honnête / raisonnable",
+      "darija": "m3qoul",
+      "score": 0
+    },
+    {
+      "id": 1776698728333,
+      "fr": "guerre",
+      "darija": "7arb",
+      "score": 0
+    },
+    {
+      "id": 1776698728334,
+      "fr": "durée",
+      "darija": "mudda",
+      "score": 0
+    },
+    {
+      "id": 1776698728335,
+      "fr": "océan",
+      "darija": "mou7it",
+      "score": 0
+    },
+    {
+      "id": 1776698728336,
+      "fr": "profond",
+      "darija": "3miq / ghar9",
+      "score": 0
+    },
+    {
+      "id": 1776698728337,
+      "fr": "bâton",
+      "darija": "3Sa",
+      "score": 0
+    },
+    {
+      "id": 1776698728338,
+      "fr": "la pâte",
+      "darija": "3jina",
+      "score": 0
+    },
+    {
+      "id": 1776698728339,
+      "fr": "migraine",
+      "darija": "shqiqa",
+      "score": 0
+    },
+    {
+      "id": 1776698728340,
+      "fr": "je m'en fiche (soft)",
+      "darija": "mamsewaqch / mamsewqach",
+      "score": 0
+    },
+    {
+      "id": 1776698728341,
+      "fr": "le jeune / jeuner (participe actif)",
+      "darija": "sayym",
+      "score": 0
+    },
+    {
+      "id": 1776698728342,
+      "fr": "rues",
+      "darija": "znaqi",
+      "score": 0
+    },
+    {
+      "id": 1776698728343,
+      "fr": "pudeur",
+      "darija": "7aya2",
+      "score": 0
+    },
+    {
+      "id": 1776698728344,
+      "fr": "demerde toi",
+      "darija": "dabar rassek",
+      "score": 0
+    },
+    {
+      "id": 1776698728345,
+      "fr": "relevé la tête",
+      "darija": "arfa3 rassek",
+      "score": 0
+    },
+    {
+      "id": 1776698728346,
+      "fr": "ennui",
+      "darija": "malal",
+      "score": 0
+    },
+    {
+      "id": 1776698728347,
+      "fr": "autorisé / permis",
+      "darija": "mousmouh",
+      "score": 0
+    },
+    {
+      "id": 1776698728348,
+      "fr": "victime",
+      "darija": "dahiya",
+      "score": 0
+    },
+    {
+      "id": 1776698728349,
+      "fr": "addition",
+      "darija": "7seb",
+      "score": 0
+    },
+    {
+      "id": 1776698728350,
+      "fr": "Petit soleil",
+      "darija": "chmicha",
+      "score": 0
+    },
+    {
+      "id": 1776698728351,
+      "fr": "serré",
+      "darija": "mzeyer",
+      "score": 0
+    },
+    {
+      "id": 1776698728352,
+      "fr": "pourrir",
+      "darija": "khmech",
+      "score": 0
+    },
+    {
+      "id": 1776698728353,
+      "fr": "lever (mettre en hauteur)",
+      "darija": "hzz",
+      "score": 0
+    },
+    {
+      "id": 1776698728354,
+      "fr": "virer",
+      "darija": "jra 3la",
+      "score": 0
+    },
+    {
+      "id": 1776698728355,
+      "fr": "se compliquer",
+      "darija": "s3ab",
+      "score": 0
+    },
+    {
+      "id": 1776698728356,
+      "fr": "cacher",
+      "darija": "khbba (khbbi)",
+      "score": 0
+    },
+    {
+      "id": 1776698728357,
+      "fr": "retourner, renverser",
+      "darija": "qlb",
+      "score": 0
+    },
+    {
+      "id": 1776698728358,
+      "fr": "gonfler",
+      "darija": "nefkh",
+      "score": 0
+    },
+    {
+      "id": 1776698728359,
+      "fr": "avouer",
+      "darija": "3taref",
+      "score": 0
+    },
+    {
+      "id": 1776698728360,
+      "fr": "se passer",
+      "darija": "wqe3",
+      "score": 0
+    },
+    {
+      "id": 1776698728361,
+      "fr": "participer",
+      "darija": "shaark (f)",
+      "score": 0
+    },
+    {
+      "id": 1776698728362,
+      "fr": "séparer",
+      "darija": "qsm",
+      "score": 0
+    },
+    {
+      "id": 1776698728363,
+      "fr": "célébrer / fêter",
+      "darija": "7tafel (b)",
+      "score": 0
+    },
+    {
+      "id": 1776698728364,
+      "fr": "re(charger)",
+      "darija": "3abba",
+      "score": 0
+    },
+    {
+      "id": 1776698728365,
+      "fr": "déménager",
+      "darija": "r7al",
+      "score": 0
+    },
+    {
+      "id": 1776698728366,
+      "fr": "éviter",
+      "darija": "tjanneb",
+      "score": 0
+    },
+    {
+      "id": 1776698728367,
+      "fr": "prêter",
+      "darija": "sellef",
+      "score": 0
+    },
+    {
+      "id": 1776698728368,
+      "fr": "mélanger",
+      "darija": "khllt",
+      "score": 0
+    },
+    {
+      "id": 1776698728369,
+      "fr": "tomber enceinte",
+      "darija": "7ml",
+      "score": 0
+    },
+    {
+      "id": 1776698728370,
+      "fr": "(se) contrôler",
+      "darija": "(t)7km",
+      "score": 0
+    },
+    {
+      "id": 1776698728371,
+      "fr": "s'ennuyer, se lasser",
+      "darija": "mll (à conjugué au passé comme bghit, 3rft..)",
+      "score": 0
+    },
+    {
+      "id": 1776698728372,
+      "fr": "empêcher, interdire",
+      "darija": "mne3 (3liya)",
+      "score": 0
+    },
+    {
+      "id": 1776698728373,
+      "fr": "réviser",
+      "darija": "raje3",
+      "score": 0
+    },
+    {
+      "id": 1776698728374,
+      "fr": "mesurer",
+      "darija": "3abr",
+      "score": 0
+    },
+    {
+      "id": 1776698728375,
+      "fr": "décéder",
+      "darija": "twefa",
+      "score": 0
+    },
+    {
+      "id": 1776698728376,
+      "fr": "refuser",
+      "darija": "rfed",
+      "score": 0
+    },
+    {
+      "id": 1776698728377,
+      "fr": "reculer",
+      "darija": "rje3",
+      "score": 0
+    },
+    {
+      "id": 1776698728378,
+      "fr": "permettre",
+      "darija": "sme7",
+      "score": 0
+    },
+    {
+      "id": 1776698728379,
+      "fr": "détruire",
+      "darija": "hddem",
+      "score": 0
+    },
+    {
+      "id": 1776698728380,
+      "fr": "(se) calmer",
+      "darija": "(t)hddn",
+      "score": 0
+    },
+    {
+      "id": 1776698728381,
+      "fr": "appeler (au téléphone)",
+      "darija": "ttaSel b / douwer b",
+      "score": 0
+    },
+    {
+      "id": 1776698728382,
+      "fr": "matière (scolaire)",
+      "darija": "madda",
+      "score": 0
+    },
+    {
+      "id": 1776698728383,
+      "fr": "responsable",
+      "darija": "mas2oul / mkllf",
+      "score": 0
+    },
+    {
+      "id": 1776698728384,
+      "fr": "plante(s)",
+      "darija": "nabata(t)",
+      "score": 0
+    },
+    {
+      "id": 1776698728385,
+      "fr": "couleur(s)",
+      "darija": "loun / alwan",
+      "score": 0
+    },
+    {
+      "id": 1776698728386,
+      "fr": "jumeaux",
+      "darija": "twam",
+      "score": 0
+    },
+    {
+      "id": 1776698728387,
+      "fr": "planète",
+      "darija": "kawkab",
+      "score": 0
+    },
+    {
+      "id": 1776698728388,
+      "fr": "nombre",
+      "darija": "3adad",
+      "score": 0
+    },
+    {
+      "id": 1776698728389,
+      "fr": "chiffre",
+      "darija": "ra9em",
+      "score": 0
+    },
+    {
+      "id": 1776698728390,
+      "fr": "l'être humain",
+      "darija": "insan",
+      "score": 0
+    },
+    {
+      "id": 1776698728391,
+      "fr": "capitale",
+      "darija": "3aSima",
+      "score": 0
+    },
+    {
+      "id": 1776698728392,
+      "fr": "définition",
+      "darija": "ta3rif",
+      "score": 0
+    },
+    {
+      "id": 1776698728393,
+      "fr": "comptage / statistique",
+      "darija": "al i7sa",
+      "score": 0
+    },
+    {
+      "id": 1776698728394,
+      "fr": "probabilité",
+      "darija": "al i7timal",
+      "score": 0
+    },
+    {
+      "id": 1776698728395,
+      "fr": "terre (planète, sol)",
+      "darija": "ard",
+      "score": 0
+    },
+    {
+      "id": 1776698728396,
+      "fr": "ligne",
+      "darija": "khat",
+      "score": 0
+    },
+    {
+      "id": 1776698728397,
+      "fr": "prêt",
+      "darija": "wajed",
+      "score": 0
+    },
+    {
+      "id": 1776698728398,
+      "fr": "position / situation",
+      "darija": "mawqef",
+      "score": 0
+    },
+    {
+      "id": 1776698728399,
+      "fr": "motivé",
+      "darija": "m7affaz",
+      "score": 0
+    },
+    {
+      "id": 1776698728400,
+      "fr": "chose(s)",
+      "darija": "l2amr / l2omor",
+      "score": 0
+    },
+    {
+      "id": 1776698728401,
+      "fr": "opinion",
+      "darija": "ra2yi",
+      "score": 0
+    },
+    {
+      "id": 1776698728402,
+      "fr": "récemment",
+      "darija": "mo2akharan",
+      "score": 0
+    },
+    {
+      "id": 1776698728403,
+      "fr": "même",
+      "darija": "nefs",
+      "score": 0
+    },
+    {
+      "id": 1776698728404,
+      "fr": "corps",
+      "darija": "jism",
+      "score": 0
+    },
+    {
+      "id": 1776698728405,
+      "fr": "successful",
+      "darija": "nqie7",
+      "score": 0
+    },
+    {
+      "id": 1776698728406,
+      "fr": "créateur de contenu",
+      "darija": "sani3 mou7tawa",
+      "score": 0
+    },
+    {
+      "id": 1776698728407,
+      "fr": "caché",
+      "darija": "mkhbih",
+      "score": 0
+    },
+    {
+      "id": 1776698728408,
+      "fr": "hypocrite",
+      "darija": "mounafi9",
+      "score": 0
+    },
+    {
+      "id": 1776698728409,
+      "fr": "boucan",
+      "darija": "dajij",
+      "score": 0
+    },
+    {
+      "id": 1776698728410,
+      "fr": "riduicule, honteux",
+      "darija": "khzi",
+      "score": 0
+    },
+    {
+      "id": 1776698728411,
+      "fr": "fontaine",
+      "darija": "nafora",
+      "score": 0
+    },
+    {
+      "id": 1776698728412,
+      "fr": "clou",
+      "darija": "msmar",
+      "score": 0
+    },
+    {
+      "id": 1776698728413,
+      "fr": "prix, récompense",
+      "darija": "ja2iza",
+      "score": 0
+    },
+    {
+      "id": 1776698728414,
+      "fr": "rapide",
+      "darija": "sri3",
+      "score": 0
+    },
+    {
+      "id": 1776698728415,
+      "fr": "but",
+      "darija": "hadaf",
+      "score": 0
+    },
+    {
+      "id": 1776698728416,
+      "fr": "histoire (dans l'histoire de...)",
+      "darija": "tarikh",
+      "score": 0
+    },
+    {
+      "id": 1776698728417,
+      "fr": "histoire (récit)",
+      "darija": "qiSSa",
+      "score": 0
+    },
+    {
+      "id": 1776698728418,
+      "fr": "entraîneur",
+      "darija": "muDarrib",
+      "score": 0
+    },
+    {
+      "id": 1776698728419,
+      "fr": "armée",
+      "darija": "jaysh",
+      "score": 0
+    },
+    {
+      "id": 1776698728420,
+      "fr": "club",
+      "darija": "nadi",
+      "score": 0
+    },
+    {
+      "id": 1776698728421,
+      "fr": "présentateur / commentateur",
+      "darija": "mo3lliq",
+      "score": 0
+    },
+    {
+      "id": 1776698728422,
+      "fr": "chèvre",
+      "darija": "me3za",
+      "score": 0
+    },
+    {
+      "id": 1776698728423,
+      "fr": "cadenas",
+      "darija": "qfl",
+      "score": 0
+    },
+    {
+      "id": 1776698728424,
+      "fr": "distance",
+      "darija": "massafa",
+      "score": 0
+    },
+    {
+      "id": 1776698728425,
+      "fr": "la dote",
+      "darija": "sda9",
+      "score": 0
+    },
+    {
+      "id": 1776698728426,
+      "fr": "viande séchée",
+      "darija": "guedid",
+      "score": 0
+    },
+    {
+      "id": 1776698728427,
+      "fr": "aventure",
+      "darija": "moghamara",
+      "score": 0
+    },
+    {
+      "id": 1776698728428,
+      "fr": "traditionnel",
+      "darija": "taqlidi(ya)",
+      "score": 0
+    },
+    {
+      "id": 1776698728429,
+      "fr": "tribunal",
+      "darija": "makhama",
+      "score": 0
+    },
+    {
+      "id": 1776698728430,
+      "fr": "légende",
+      "darija": "ostora",
+      "score": 0
+    },
+    {
+      "id": 1776698728431,
+      "fr": "curieux",
+      "darija": "fdoli",
+      "score": 0
+    },
+    {
+      "id": 1776698728432,
+      "fr": "interdit",
+      "darija": "mamno3(a)",
+      "score": 0
+    },
+    {
+      "id": 1776698728433,
+      "fr": "public",
+      "darija": "jmhoor",
+      "score": 0
+    },
+    {
+      "id": 1776698728434,
+      "fr": "goût",
+      "darija": "mada9",
+      "score": 0
+    },
+    {
+      "id": 1776698728435,
+      "fr": "logique (nom/adjectif)",
+      "darija": "mentiq / mentiqi(ya)",
+      "score": 0
+    },
+    {
+      "id": 1776698728436,
+      "fr": "la cause",
+      "darija": "sbab",
+      "score": 0
+    },
+    {
+      "id": 1776698728437,
+      "fr": "attaquant",
+      "darija": "mohjm",
+      "score": 0
+    },
+    {
+      "id": 1776698728438,
+      "fr": "choix",
+      "darija": "khtyar",
+      "score": 0
+    },
+    {
+      "id": 1776698728439,
+      "fr": "à cause de",
+      "darija": "la7qach",
+      "score": 0
+    },
+    {
+      "id": 1776698728440,
+      "fr": "impossible",
+      "darija": "mo7alch",
+      "score": 0
+    },
+    {
+      "id": 1776698728441,
+      "fr": "pauvre",
+      "darija": "faqir",
+      "score": 0
+    },
+    {
+      "id": 1776698728442,
+      "fr": "enceinte",
+      "darija": "7amla",
+      "score": 0
+    },
+    {
+      "id": 1776698728443,
+      "fr": "économie",
+      "darija": "qtiSSad(iya)",
+      "score": 0
+    },
+    {
+      "id": 1776698728444,
+      "fr": "poche",
+      "darija": "jib",
+      "score": 0
+    },
+    {
+      "id": 1776698728445,
+      "fr": "fait rien de sa vie",
+      "darija": "kssoul",
+      "score": 0
+    },
+    {
+      "id": 1776698728446,
+      "fr": "fête",
+      "darija": "7fla",
+      "score": 0
+    },
+    {
+      "id": 1776698728447,
+      "fr": "qu'est ce que ça veut dire",
+      "darija": "chno kat3anni",
+      "score": 0
+    },
+    {
+      "id": 1776698728448,
+      "fr": "révision",
+      "darija": "moraaja3a",
+      "score": 0
+    },
+    {
+      "id": 1776698728449,
+      "fr": "cabinet médical",
+      "darija": "3iyada",
+      "score": 0
+    },
+    {
+      "id": 1776698728450,
+      "fr": "cancer",
+      "darija": "saraTan",
+      "score": 0
+    },
+    {
+      "id": 1776698728451,
+      "fr": "four",
+      "darija": "fran",
+      "score": 0
+    },
+    {
+      "id": 1776698728452,
+      "fr": "arrogance",
+      "darija": "3ya9a",
+      "score": 0
+    },
+    {
+      "id": 1776698728453,
+      "fr": "école",
+      "darija": "skwila",
+      "score": 0
+    },
+    {
+      "id": 1776698728454,
+      "fr": "boîte de conserve",
+      "darija": "7ok",
+      "score": 0
+    },
+    {
+      "id": 1776698728455,
+      "fr": "les courses",
+      "darija": "tqdiya",
+      "score": 0
+    },
+    {
+      "id": 1776698728456,
+      "fr": "si seulement / si jamais",
+      "darija": "loukan",
+      "score": 0
+    },
+    {
+      "id": 1776698728457,
+      "fr": "même si",
+      "darija": "walaw / wakha / htta",
+      "score": 0
+    },
+    {
+      "id": 1776698728458,
+      "fr": "fauché",
+      "darija": "7azqa 3la",
+      "score": 0
+    },
+    {
+      "id": 1776698728459,
+      "fr": "bague",
+      "darija": "khatm",
+      "score": 0
+    },
+    {
+      "id": 1776698728460,
+      "fr": "nu",
+      "darija": "3ryan",
+      "score": 0
+    },
+    {
+      "id": 1776698728461,
+      "fr": "rouge à lèvre",
+      "darija": "3kar",
+      "score": 0
+    },
+    {
+      "id": 1776698728462,
+      "fr": "individu",
+      "darija": "shakhs",
+      "score": 0
+    }
+  ],
+  "settings": {
+    "daily": 20
+  }
+}

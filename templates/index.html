@@ -1,0 +1,578 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
+<title>Darija</title>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg: #F7F4EE; --surface: #FFFFFF; --border: #E0DBCF;
+  --text: #1A1714; --muted: #7A746A; --hint: #B0A99E;
+  --green: #2D6A4F; --green-bg: #EAF4EE;
+  --red: #B5381A; --red-bg: #FAEEEA;
+  --accent: #C17B2E; --accent-bg: #FBF3E8;
+}
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; font-size: 15px; }
+.app { max-width: 480px; margin: 0 auto; padding: 0 0 5rem; }
+.topbar { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 1.25rem 0; margin-bottom: 1.5rem; }
+.logo { font-family: 'Fraunces', serif; font-size: 24px; font-weight: 500; letter-spacing: -0.5px; }
+.logo span { color: var(--accent); font-style: italic; }
+.word-count { font-size: 12px; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 4px 12px; }
+.nav { display: flex; background: var(--surface); border-top: 1px solid var(--border); position: fixed; bottom: 0; left: 0; right: 0; max-width: 480px; margin: 0 auto; z-index: 100; }
+.nav-btn { flex: 1; padding: 14px 8px 12px; border: none; background: none; color: var(--hint); font-family: 'DM Sans', sans-serif; font-size: 11px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; transition: color 0.15s; }
+.nav-btn svg { width: 20px; height: 20px; }
+.nav-btn.active { color: var(--accent); }
+.section { display: none; padding: 0 1.25rem; }
+.section.active { display: block; }
+.card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; margin-bottom: 1rem; }
+.card h2 { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 300; margin-bottom: 1.25rem; }
+
+/* SAVED BANNER */
+.saved-banner { display: flex; align-items: center; gap: 12px; background: var(--accent-bg); border: 1px solid #E8C990; border-radius: 12px; padding: 12px 14px; margin-bottom: 1rem; cursor: pointer; }
+.saved-banner:hover { opacity: 0.88; }
+.saved-icon { font-size: 20px; flex-shrink: 0; }
+.saved-text { flex: 1; }
+.saved-title { font-size: 14px; font-weight: 500; color: var(--accent); }
+.saved-sub { font-size: 12px; color: var(--muted); margin-top: 1px; }
+.saved-del { background: none; border: none; color: var(--hint); font-size: 20px; cursor: pointer; padding: 0 2px; flex-shrink: 0; }
+.saved-del:hover { color: var(--red); }
+
+/* COUNT */
+.count-row { display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem; }
+.count-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); font-size: 20px; cursor: pointer; color: var(--text); display: flex; align-items: center; justify-content: center; transition: background 0.15s; flex-shrink: 0; }
+.count-btn:hover { background: var(--border); }
+.count-input { flex: 1; text-align: center; font-family: 'Fraunces', serif; font-size: 42px; font-weight: 300; color: var(--text); border: none; background: none; outline: none; width: 100%; }
+.count-input::-webkit-outer-spin-button,.count-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.count-label { font-size: 12px; color: var(--muted); text-align: center; margin-bottom: 1.25rem; }
+
+/* MODE */
+.mode-title { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
+.mode-options { display: flex; flex-direction: column; gap: 8px; }
+.mode-opt { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; background: var(--bg); transition: all 0.15s; }
+.mode-opt.selected { border-color: var(--accent); background: var(--accent-bg); }
+.mode-icon { width: 32px; height: 32px; border-radius: 8px; background: var(--border); display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
+.mode-opt.selected .mode-icon { background: var(--accent); }
+.mode-label { font-size: 14px; font-weight: 500; }
+.mode-desc { font-size: 12px; color: var(--muted); margin-top: 1px; }
+.start-btn { width: 100%; padding: 14px; background: var(--text); color: white; border: none; border-radius: 12px; font-family: 'DM Sans', sans-serif; font-size: 15px; font-weight: 500; cursor: pointer; margin-top: 1rem; transition: opacity 0.15s; }
+.start-btn:hover { opacity: 0.85; }
+.start-btn:disabled { opacity: 0.4; cursor: not-allowed; }
+
+/* SESSION HEADER */
+.sess-header { display: flex; align-items: center; gap: 10px; margin-bottom: 0.75rem; }
+.icon-btn { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); cursor: pointer; color: var(--muted); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all 0.15s; }
+.icon-btn:hover:not(:disabled) { background: var(--bg); color: var(--text); }
+.icon-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.prog-track { flex: 1; height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
+.prog-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.3s ease; }
+.prog-text { font-size: 13px; color: var(--muted); white-space: nowrap; }
+
+.round-badge { text-align: center; font-size: 12px; color: var(--muted); margin-bottom: 0.75rem; }
+.round-badge b { background: var(--accent-bg); color: var(--accent); border-radius: 20px; padding: 2px 10px; font-weight: 500; font-size: 12px; }
+
+/* CARD 3D */
+.card-wrap { perspective: 1000px; margin-bottom: 1rem; cursor: pointer; height: 230px; }
+.card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.4s cubic-bezier(0.4,0,0.2,1); }
+.card-wrap.flipped .card-inner { transform: rotateY(180deg); }
+.card-face { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; }
+.card-back { transform: rotateY(180deg); background: var(--accent-bg); border-color: #DEBA80; }
+.card-lang { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--hint); margin-bottom: 0.75rem; }
+.card-word { font-family: 'Fraunces', serif; font-size: 34px; font-weight: 300; line-height: 1.2; color: var(--text); }
+.card-back .card-lang { color: var(--accent); opacity: 0.7; }
+.card-back .card-word { color: var(--accent); }
+.card-hint-txt { font-size: 12px; color: var(--hint); margin-top: 0.75rem; }
+
+/* ACTIONS */
+.action-row { display: flex; gap: 10px; margin-bottom: 8px; }
+.action-btn { flex: 1; padding: 13px; border-radius: 12px; border: 1px solid var(--border); font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; }
+.btn-nope { background: var(--red-bg); color: var(--red); border-color: #F0C4B5; }
+.btn-nope:hover { opacity: 0.8; }
+.btn-knew { background: var(--green-bg); color: var(--green); border-color: #B7D9C8; }
+.btn-knew:hover { opacity: 0.8; }
+.kbd-hint { text-align: center; font-size: 12px; color: var(--hint); }
+kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 11px; font-family: 'DM Sans', sans-serif; }
+
+/* END */
+.end-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; text-align: center; }
+.end-emoji { font-size: 40px; margin-bottom: 1rem; }
+.end-title { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 300; margin-bottom: 0.4rem; }
+.end-stats { display: flex; gap: 10px; margin: 1.5rem 0; }
+.end-stat { flex: 1; padding: 12px; border-radius: 10px; background: var(--bg); }
+.end-stat-n { font-size: 22px; font-weight: 500; }
+.end-stat-l { font-size: 11px; color: var(--muted); margin-top: 2px; }
+.end-btn-row { display: flex; flex-direction: column; gap: 8px; }
+.end-btn { width: 100%; padding: 13px; border-radius: 12px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.end-btn.primary { background: var(--text); color: white; border-color: var(--text); }
+.end-btn:hover { opacity: 0.85; }
+
+/* ADD */
+.sec-title { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 300; margin-bottom: 1rem; }
+.add-form { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; margin-bottom: 1rem; }
+.field-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
+.field-input { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); font-family: 'DM Sans', sans-serif; font-size: 15px; color: var(--text); margin-bottom: 1rem; outline: none; transition: border-color 0.15s; }
+.field-input:focus { border-color: var(--accent); }
+.add-submit { width: 100%; padding: 12px; background: var(--accent); color: white; border: none; border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; }
+.add-submit:hover { opacity: 0.88; }
+.success-msg { text-align: center; font-size: 13px; color: var(--green); padding: 8px; display: none; }
+
+/* LIST */
+.word-list { display: flex; flex-direction: column; gap: 8px; }
+.word-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; display: flex; align-items: center; gap: 12px; }
+.word-item-texts { flex: 1; }
+.word-fr { font-size: 15px; font-weight: 500; }
+.word-da { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 1px; }
+.word-score { font-size: 12px; padding: 2px 8px; border-radius: 20px; white-space: nowrap; }
+.s-pos { background: var(--green-bg); color: var(--green); }
+.s-neg { background: var(--red-bg); color: var(--red); }
+.s-neu { background: var(--bg); color: var(--muted); }
+.word-del { width: 28px; height: 28px; border-radius: 50%; border: none; background: none; color: var(--hint); cursor: pointer; font-size: 16px; transition: color 0.15s; }
+.word-del:hover { color: var(--red); }
+.empty { text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: 14px; }
+.empty span { display: block; font-size: 36px; margin-bottom: 0.75rem; }
+.search-inp { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); font-family: 'DM Sans', sans-serif; font-size: 14px; color: var(--text); margin-bottom: 1rem; outline: none; }
+.search-inp:focus { border-color: var(--accent); }
+</style>
+</head>
+<body>
+<div class="app">
+  <div class="topbar">
+    <div class="logo">dari<span>ja</span></div>
+    <div class="word-count" id="word-count">0 mots</div>
+  </div>
+
+  <!-- RÉVISION -->
+  <div id="sec-session" class="section active">
+
+    <!-- SETUP -->
+    <div id="view-setup">
+      <div id="saved-banner" class="saved-banner" style="display:none" onclick="resumeSession()">
+        <div class="saved-icon">💾</div>
+        <div class="saved-text">
+          <div class="saved-title">Session sauvegardée — reprendre</div>
+          <div class="saved-sub" id="saved-sub"></div>
+        </div>
+        <button class="saved-del" title="Effacer" onclick="event.stopPropagation();clearSave()">×</button>
+      </div>
+
+      <div class="card">
+        <h2>Session de révision</h2>
+        <div class="count-row">
+          <button class="count-btn" onclick="changeCount(-1)">−</button>
+          <input class="count-input" type="number" id="count-inp" min="1" max="100" value="20" />
+          <button class="count-btn" onclick="changeCount(1)">+</button>
+        </div>
+        <div class="count-label">mots — sur <span id="total-words">0</span> disponibles</div>
+
+        <div class="mode-title">Quel côté montrer ?</div>
+        <div class="mode-options">
+          <div class="mode-opt selected" id="mode-fr" onclick="selectMode('fr')">
+            <div class="mode-icon">🇫🇷</div>
+            <div><div class="mode-label">Français → Darija</div><div class="mode-desc">On te montre le mot français, tu devines en darija</div></div>
+          </div>
+          <div class="mode-opt" id="mode-da" onclick="selectMode('da')">
+            <div class="mode-icon">🇲🇦</div>
+            <div><div class="mode-label">Darija → Français</div><div class="mode-desc">On te montre le mot en darija, tu devines en français</div></div>
+          </div>
+          <div class="mode-opt" id="mode-mix" onclick="selectMode('mix')">
+            <div class="mode-icon">🔀</div>
+            <div><div class="mode-label">Mixte</div><div class="mode-desc">Alternance aléatoire des deux sens</div></div>
+          </div>
+        </div>
+        <button class="start-btn" id="start-btn" onclick="startSession()">Commencer</button>
+      </div>
+    </div>
+
+    <!-- CARTES -->
+    <div id="view-cards" style="display:none">
+      <div class="sess-header">
+        <button class="icon-btn" id="btn-prev" title="Carte précédente" onclick="goBack()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
+        </button>
+        <div class="prog-track"><div class="prog-fill" id="prog-fill"></div></div>
+        <div class="prog-text" id="prog-text">0/0</div>
+        <button class="icon-btn" title="Sauvegarder et quitter" onclick="saveAndQuit()">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11l5 5v11a2 2 0 0 1-2 2z"/><polyline points="17,21 17,13 7,13 7,21"/><polyline points="7,3 7,8 15,8"/></svg>
+        </button>
+      </div>
+
+      <div class="round-badge" id="round-badge" style="display:none">
+        Tour <b id="round-num">2</b> &nbsp;—&nbsp; <span id="round-rem">0</span> mots à revoir
+      </div>
+
+      <div class="card-wrap" id="card-el" onclick="flipCard()">
+        <div class="card-inner">
+          <div class="card-face">
+            <div class="card-lang" id="front-lang"></div>
+            <div class="card-word" id="front-word"></div>
+            <div class="card-hint-txt">Clic ou <kbd>Espace</kbd> pour retourner</div>
+          </div>
+          <div class="card-face card-back">
+            <div class="card-lang" id="back-lang"></div>
+            <div class="card-word" id="back-word"></div>
+            <div class="card-hint-txt">Clic ou <kbd>Espace</kbd> pour retourner</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="action-row">
+        <button class="action-btn btn-nope" onclick="answer(false)">✗ Je ne savais pas</button>
+        <button class="action-btn btn-knew" onclick="answer(true)">✓ Je savais !</button>
+      </div>
+      <div class="kbd-hint">
+        <kbd>←</kbd> Ne savais pas &nbsp;·&nbsp; <kbd>→</kbd> Savais &nbsp;·&nbsp; <kbd>Espace</kbd> Retourner &nbsp;·&nbsp; <kbd>↑</kbd> Précédent
+      </div>
+    </div>
+
+    <!-- FIN -->
+    <div id="view-end" style="display:none">
+      <div class="end-card">
+        <div class="end-emoji">🎉</div>
+        <div class="end-title">Tous les mots réussis !</div>
+        <div style="font-size:14px;color:var(--muted)" id="end-sub"></div>
+        <div class="end-stats">
+          <div class="end-stat"><div class="end-stat-n" id="end-rounds">1</div><div class="end-stat-l">Tours</div></div>
+          <div class="end-stat"><div class="end-stat-n" id="end-total">0</div><div class="end-stat-l">Mots</div></div>
+          <div class="end-stat"><div class="end-stat-n" id="end-pct" style="color:var(--green)">0%</div><div class="end-stat-l">1er tour</div></div>
+        </div>
+        <div class="end-btn-row">
+          <button class="end-btn primary" onclick="restartSameSet()">🔁 Recommencer ce set</button>
+          <button class="end-btn" onclick="backToSetup()">Choisir un nouveau set</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AJOUTER -->
+  <div id="sec-add" class="section">
+    <div class="sec-title">Ajouter un mot</div>
+    <div class="add-form">
+      <div class="field-label">Mot en français</div>
+      <input class="field-input" id="inp-fr" placeholder="ex : Bonjour" />
+      <div class="field-label">Traduction en darija</div>
+      <input class="field-input" id="inp-da" placeholder="ex : sbah lkhir" />
+      <button class="add-submit" onclick="addWord()">Ajouter le mot</button>
+      <div class="success-msg" id="add-ok">✓ Mot ajouté !</div>
+    </div>
+  </div>
+
+  <!-- LISTE -->
+  <div id="sec-list" class="section">
+    <div class="sec-title">Tous les mots</div>
+    <input class="search-inp" id="search" placeholder="Rechercher..." oninput="renderList()" />
+    <div class="word-list" id="word-list"></div>
+  </div>
+</div>
+
+<nav class="nav">
+  <button class="nav-btn active" id="nav-session" onclick="navigate('session')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 12h8M12 8v8" stroke-linecap="round"/></svg>
+    Révision
+  </button>
+  <button class="nav-btn" id="nav-add" onclick="navigate('add')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8" stroke-linecap="round"/></svg>
+    Ajouter
+  </button>
+  <button class="nav-btn" id="nav-list" onclick="navigate('list')">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round"/></svg>
+    Mots
+  </button>
+</nav>
+
+<script>
+let allWords = [];
+let selectedMode = 'fr';
+let desiredCount = 20;
+
+// Session
+let originalSet = [];
+let currentRound = [];
+let history = [];      // {word, knew, round}
+let roundNum = 1;
+let sessionMode = 'fr';
+let firstRoundKnew = 0;
+let firstRoundTotal = 0;
+let totalRounds = 1;
+let flipped = false;
+
+async function api(path, method='GET', body=null) {
+  const o = {method, headers:{'Content-Type':'application/json'}};
+  if (body) o.body = JSON.stringify(body);
+  return (await fetch(path, o)).json();
+}
+
+async function init() {
+  const data = await api('/api/words');
+  allWords = data.words || [];
+  desiredCount = data.settings?.daily || 20;
+  document.getElementById('count-inp').value = desiredCount;
+  document.getElementById('total-words').textContent = allWords.length;
+  document.getElementById('word-count').textContent = allWords.length + (allWords.length===1?' mot':' mots');
+  document.getElementById('start-btn').disabled = allWords.length === 0;
+  renderList();
+  checkSaved();
+}
+
+// ── COUNT ──
+function changeCount(d) {
+  const inp = document.getElementById('count-inp');
+  inp.value = Math.max(1, Math.min(100, (parseInt(inp.value)||1) + d));
+  desiredCount = parseInt(inp.value);
+  api('/api/settings','POST',{daily: desiredCount});
+}
+document.getElementById('count-inp').addEventListener('change', function() {
+  this.value = Math.max(1, Math.min(100, parseInt(this.value)||1));
+  desiredCount = parseInt(this.value);
+  api('/api/settings','POST',{daily: desiredCount});
+});
+
+// ── MODE ──
+function selectMode(m) {
+  selectedMode = m;
+  ['fr','da','mix'].forEach(x => document.getElementById('mode-'+x).classList.toggle('selected', x===m));
+}
+
+// ── SAVE ──
+function saveState() {
+  localStorage.setItem('darija_session', JSON.stringify({
+    originalSet, currentRound, history, roundNum,
+    sessionMode, firstRoundKnew, firstRoundTotal, totalRounds,
+    savedAt: Date.now()
+  }));
+}
+
+function checkSaved() {
+  try {
+    const s = JSON.parse(localStorage.getItem('darija_session')||'null');
+    if (!s?.originalSet?.length) return;
+    const d = new Date(s.savedAt);
+    const ts = d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' à '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
+    document.getElementById('saved-sub').textContent =
+      `${s.originalSet.length} mots · tour ${s.roundNum} · ${s.currentRound.length} restant(s) · ${ts}`;
+    document.getElementById('saved-banner').style.display = 'flex';
+  } catch(e){}
+}
+
+function clearSave() {
+  localStorage.removeItem('darija_session');
+  document.getElementById('saved-banner').style.display = 'none';
+}
+
+function resumeSession() {
+  const s = JSON.parse(localStorage.getItem('darija_session'));
+  ({originalSet, currentRound, history, roundNum, sessionMode,
+    firstRoundKnew, firstRoundTotal, totalRounds} = s);
+  flipped = false;
+  showCardsView(); showCard();
+}
+
+function saveAndQuit() {
+  saveState();
+  backToSetup();
+}
+
+// ── START ──
+async function startSession() {
+  if (!allWords.length) return;
+  const count = Math.min(parseInt(document.getElementById('count-inp').value)||20, allWords.length);
+  const words = await api('/api/session','POST',{count});
+  sessionMode = selectedMode;
+  originalSet = words.map(w => ({...w, _mode: cardMode(sessionMode)}));
+  currentRound = [...originalSet];
+  history = [];
+  roundNum = 1;
+  firstRoundKnew = 0;
+  firstRoundTotal = originalSet.length;
+  totalRounds = 1;
+  flipped = false;
+  localStorage.removeItem('darija_session');
+  document.getElementById('saved-banner').style.display = 'none';
+  showCardsView(); showCard();
+}
+
+function restartSameSet() {
+  currentRound = originalSet.map(w => ({...w, _mode: cardMode(sessionMode)}));
+  history = []; roundNum = 1;
+  firstRoundKnew = 0; firstRoundTotal = originalSet.length; totalRounds = 1;
+  flipped = false;
+  showCardsView(); showCard();
+}
+
+function cardMode(m) {
+  if (m==='mix') return Math.random()<0.5?'fr':'da';
+  return m;
+}
+
+// ── VIEWS ──
+function showCardsView() {
+  document.getElementById('view-setup').style.display = 'none';
+  document.getElementById('view-end').style.display = 'none';
+  document.getElementById('view-cards').style.display = 'block';
+}
+
+function backToSetup() {
+  document.getElementById('view-cards').style.display = 'none';
+  document.getElementById('view-end').style.display = 'none';
+  document.getElementById('view-setup').style.display = 'block';
+  init();
+}
+
+// ── SHOW CARD ──
+function showCard() {
+  if (!currentRound.length) { endSession(); return; }
+  const w = currentRound[0];
+  flipped = false;
+  document.getElementById('card-el').classList.remove('flipped');
+
+  const m = w._mode||'fr';
+  document.getElementById('front-lang').textContent = m==='fr'?'Français':'Darija';
+  document.getElementById('front-word').textContent = m==='fr'?w.fr:w.darija;
+  document.getElementById('back-lang').textContent  = m==='fr'?'Darija':'Français';
+  document.getElementById('back-word').textContent  = m==='fr'?w.darija:w.fr;
+
+  // progress this round
+  const doneThisRound = history.filter(h=>h.round===roundNum).length;
+  const roundSize = doneThisRound + currentRound.length;
+  const pct = roundSize ? doneThisRound/roundSize*100 : 0;
+  document.getElementById('prog-fill').style.width = pct.toFixed(0)+'%';
+  document.getElementById('prog-text').textContent = doneThisRound+'/'+roundSize;
+
+  document.getElementById('btn-prev').disabled = history.length===0;
+
+  const badge = document.getElementById('round-badge');
+  if (roundNum>1) {
+    badge.style.display='block';
+    document.getElementById('round-num').textContent=roundNum;
+    document.getElementById('round-rem').textContent=currentRound.length;
+  } else badge.style.display='none';
+}
+
+// ── FLIP (toggle, unlimited) ──
+function flipCard() {
+  flipped = !flipped;
+  document.getElementById('card-el').classList.toggle('flipped', flipped);
+}
+
+// ── ANSWER ──
+async function answer(knew) {
+  const w = currentRound.shift();
+  history.push({word:w, knew, round:roundNum});
+  api('/api/score','POST',{id:w.id, knew});
+  if (roundNum===1 && knew) firstRoundKnew++;
+
+  if (!currentRound.length) {
+    const failed = history.filter(h=>h.round===roundNum && !h.knew).map(h=>h.word);
+    if (!failed.length) { endSession(); return; }
+    roundNum++; totalRounds=roundNum;
+    currentRound = failed.map(w=>({...w,_mode:cardMode(sessionMode)}));
+    saveState();
+  }
+  showCard();
+}
+
+// ── GO BACK ──
+function goBack() {
+  if (!history.length) return;
+  const last = history.pop();
+  // undo score (invert)
+  api('/api/score','POST',{id:last.word.id, knew:!last.knew});
+  if (last.round===1 && last.knew) firstRoundKnew--;
+  // if we had moved to a new round
+  if (last.round < roundNum) {
+    roundNum = last.round;
+    // the current round was the failed words of last round; put last word back at front
+    currentRound.unshift(last.word);
+  } else {
+    currentRound.unshift(last.word);
+  }
+  showCard();
+}
+
+// ── END ──
+function endSession() {
+  clearSave();
+  document.getElementById('view-cards').style.display='none';
+  document.getElementById('view-end').style.display='block';
+  document.getElementById('end-rounds').textContent=totalRounds;
+  document.getElementById('end-total').textContent=firstRoundTotal;
+  const pct = firstRoundTotal ? Math.round(firstRoundKnew/firstRoundTotal*100) : 0;
+  document.getElementById('end-pct').textContent=pct+'%';
+  document.getElementById('end-sub').textContent=pct===100
+    ?'Tous réussis du premier coup !'
+    :`${firstRoundKnew} / ${firstRoundTotal} réussis au 1er tour`;
+}
+
+// ── KEYBOARD ──
+document.addEventListener('keydown', e=>{
+  if (['INPUT','TEXTAREA'].includes(e.target.tagName)) return;
+  if (document.getElementById('view-cards').style.display==='none') return;
+  if (e.code==='Space'){e.preventDefault();flipCard();}
+  if (e.code==='ArrowRight'){e.preventDefault();answer(true);}
+  if (e.code==='ArrowLeft'){e.preventDefault();answer(false);}
+  if (e.code==='ArrowUp'||e.code==='Backspace'){e.preventDefault();goBack();}
+});
+
+// ── ADD ──
+async function addWord() {
+  const fr=document.getElementById('inp-fr').value.trim();
+  const da=document.getElementById('inp-da').value.trim();
+  if (!fr||!da) return;
+  const w=await api('/api/words','POST',{fr,darija:da});
+  allWords.push(w);
+  document.getElementById('inp-fr').value='';
+  document.getElementById('inp-da').value='';
+  const msg=document.getElementById('add-ok');
+  msg.style.display='block';
+  setTimeout(()=>msg.style.display='none',2000);
+  document.getElementById('word-count').textContent=allWords.length+(allWords.length===1?' mot':' mots');
+  document.getElementById('total-words').textContent=allWords.length;
+  document.getElementById('start-btn').disabled=false;
+  renderList();
+}
+document.getElementById('inp-fr').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('inp-da').focus();});
+document.getElementById('inp-da').addEventListener('keydown',e=>{if(e.key==='Enter')addWord();});
+
+// ── DELETE ──
+async function deleteWord(id) {
+  await api('/api/words/'+id,'DELETE');
+  allWords=allWords.filter(w=>w.id!==id);
+  document.getElementById('word-count').textContent=allWords.length+(allWords.length===1?' mot':' mots');
+  renderList();
+}
+
+// ── LIST ──
+function renderList() {
+  const q=(document.getElementById('search').value||'').toLowerCase();
+  const f=allWords.filter(w=>w.fr.toLowerCase().includes(q)||w.darija.toLowerCase().includes(q));
+  const el=document.getElementById('word-list');
+  if (!f.length){
+    el.innerHTML=`<div class="empty"><span>📚</span>${allWords.length?'Aucun résultat':'Aucun mot encore.<br>Ajoute ton premier mot !'}</div>`;
+    return;
+  }
+  el.innerHTML=f.map(w=>{
+    const s=w.score||0;
+    const cls=s>0?'s-pos':s<0?'s-neg':'s-neu';
+    const lbl=s>0?'+'+s:s===0?'0':''+s;
+    return `<div class="word-item">
+      <div class="word-item-texts"><div class="word-fr">${esc(w.fr)}</div><div class="word-da">${esc(w.darija)}</div></div>
+      <span class="word-score ${cls}">${lbl}</span>
+      <button class="word-del" onclick="deleteWord(${w.id})">×</button>
+    </div>`;
+  }).join('');
+}
+
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+
+function navigate(name) {
+  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
+  document.getElementById('sec-'+name).classList.add('active');
+  document.getElementById('nav-'+name).classList.add('active');
+  if (name==='list') renderList();
+}
+
+init();
+</script>
+</body>
+</html>

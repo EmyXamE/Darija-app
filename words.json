@@ -51,7 +51,7 @@
     {
       "id": 1776698727663,
       "fr": "Entre",
-      "darija": "Bîn",
+      "darija": "Bîn / tfedl",
       "score": 0
     },
     {
@@ -303,7 +303,7 @@
     {
       "id": 1776698727709,
       "fr": "Surtout",
-      "darija": "Belkhusus",
+      "darija": "Belkhusus / khoSouSan",
       "score": 0
     },
     {
@@ -702,16 +702,16 @@
       "darija": "i3dadi",
       "score": 0
     },
-    {
+       {
       "id": 1776698727776,
-      "fr": "directeur",
-      "darija": "moudir",
+      "fr": "salé",
+      "darija": "mele7",
       "score": 0
     },
     {
       "id": 1776698727777,
       "fr": "sale",
-      "darija": "mosskh / mosskha",
+      "darija": "mosskh(a)",
       "score": 0
     },
     {
@@ -1125,7 +1125,7 @@
     {
       "id": 1776698727846,
       "fr": "corps",
-      "darija": "lidat",
+      "darija": "lidat / jism",
       "score": 0
     },
     {
@@ -1839,7 +1839,7 @@
     {
       "id": 1776698727965,
       "fr": "triste",
-      "darija": "m9ella9(a)",
+      "darija": "7azin(a)",
       "score": 0
     },
     {
@@ -2079,7 +2079,7 @@
     {
       "id": 1776698728005,
       "fr": "mouche",
-      "darija": "debbana",
+      "darija": "debbana / dbbana",
       "score": 0
     },
     {
@@ -2127,7 +2127,7 @@
     {
       "id": 1776698728013,
       "fr": "Porter",
-      "darija": "7mel",
+      "darija": "7mel / hazz",
       "score": 0
     },
     {
@@ -2314,12 +2314,6 @@
       "id": 1776698728044,
       "fr": "imaginer",
       "darija": "tkhayel",
-      "score": 0
-    },
-    {
-      "id": 1776698728045,
-      "fr": "porter",
-      "darija": "hazz",
       "score": 0
     },
     {
@@ -2683,12 +2677,6 @@
       "score": 0
     },
     {
-      "id": 1776698728106,
-      "fr": "Imaginer",
-      "darija": "Tkhayel",
-      "score": 0
-    },
-    {
       "id": 1776698728107,
       "fr": "S'occuper",
       "darija": "tkelf (b)",
@@ -2704,12 +2692,6 @@
       "id": 1776698728109,
       "fr": "Présenter",
       "darija": "9addem",
-      "score": 0
-    },
-    {
-      "id": 1776698728110,
-      "fr": "Conseiller",
-      "darija": "Nse7",
       "score": 0
     },
     {
@@ -2995,12 +2977,6 @@
       "score": 0
     },
     {
-      "id": 1776698728158,
-      "fr": "triste",
-      "darija": "7azin(a)",
-      "score": 0
-    },
-    {
       "id": 1776698728159,
       "fr": "colère",
       "darija": "ghabab",
@@ -3205,12 +3181,6 @@
       "score": 0
     },
     {
-      "id": 1776698728193,
-      "fr": "salé",
-      "darija": "mele7",
-      "score": 0
-    },
-    {
       "id": 1776698728194,
       "fr": "mensonge",
       "darija": "kdoub",
@@ -3271,12 +3241,6 @@
       "score": 0
     },
     {
-      "id": 1776698728204,
-      "fr": "entre",
-      "darija": "tfedl",
-      "score": 0
-    },
-    {
       "id": 1776698728205,
       "fr": "gratuit",
       "darija": "fabor",
@@ -3316,12 +3280,6 @@
       "id": 1776698728211,
       "fr": "niveau",
       "darija": "mostawa",
-      "score": 0
-    },
-    {
-      "id": 1776698728212,
-      "fr": "mouche",
-      "darija": "dbbana",
       "score": 0
     },
     {
@@ -3703,12 +3661,6 @@
       "score": 0
     },
     {
-      "id": 1776698728276,
-      "fr": "surtout",
-      "darija": "khoSouSan",
-      "score": 0
-    },
-    {
       "id": 1776698728277,
       "fr": "idée",
       "darija": "fikra",
@@ -3849,13 +3801,13 @@
     {
       "id": 1776698728300,
       "fr": "séparer",
-      "darija": "ferr9",
+      "darija": "ferr9 / qsm",
       "score": 0
     },
     {
       "id": 1776698728301,
       "fr": "faire le ménage",
-      "darija": "sya9",
+      "darija": "sya9 / ch9a",
       "score": 0
     },
     {
@@ -4219,12 +4171,6 @@
       "score": 0
     },
     {
-      "id": 1776698728362,
-      "fr": "séparer",
-      "darija": "qsm",
-      "score": 0
-    },
-    {
       "id": 1776698728363,
       "fr": "célébrer / fêter",
       "darija": "7tafel (b)",
@@ -4468,12 +4414,6 @@
       "id": 1776698728403,
       "fr": "même",
       "darija": "nefs",
-      "score": 0
-    },
-    {
-      "id": 1776698728404,
-      "fr": "corps",
-      "darija": "jism",
       "score": 0
     },
     {
@@ -4823,7 +4763,578 @@
       "fr": "individu",
       "darija": "shakhs",
       "score": 0
+    },
+    {
+      "id": 1782570653034,
+      "fr": "sucette",
+      "darija": "kojak",
+      "score": 0
+    },
+    {
+      "id": 1782570653035,
+      "fr": "diarrhée",
+      "darija": "shel",
+      "score": 0
+    },
+    {
+      "id": 1782570653036,
+      "fr": "symptômes",
+      "darija": "a3rad",
+      "score": 0
+    },
+    {
+      "id": 1782570653037,
+      "fr": "toux",
+      "darija": "ko7ba",
+      "score": 0
+    },
+    {
+      "id": 1782570653038,
+      "fr": "câlin",
+      "darija": "ta3ni9a",
+      "score": 0
+    },
+    {
+      "id": 1782570653039,
+      "fr": "racisme",
+      "darija": "3onsori(ya)",
+      "score": 0
+    },
+    {
+      "id": 1782570653040,
+      "fr": "ambition",
+      "darija": "tomo7",
+      "score": 0
+    },
+    {
+      "id": 1782570653041,
+      "fr": "occasion, événement",
+      "darija": "mounassaba",
+      "score": 0
+    },
+    {
+      "id": 1782570653042,
+      "fr": "humble",
+      "darija": "metwaDe3",
+      "score": 0
+    },
+    {
+      "id": 1782570653043,
+      "fr": "voix",
+      "darija": "Saout / aSwaat",
+      "score": 0
+    },
+    {
+      "id": 1782570653044,
+      "fr": "choqué",
+      "darija": "msdom",
+      "score": 0
+    },
+    {
+      "id": 1782570653045,
+      "fr": "carte géographique",
+      "darija": "khariTa",
+      "score": 0
+    },
+    {
+      "id": 1782570653046,
+      "fr": "disparu",
+      "darija": "moukhatfi",
+      "score": 0
+    },
+    {
+      "id": 1782570653047,
+      "fr": "allergie",
+      "darija": "7assasiya",
+      "score": 0
+    },
+    {
+      "id": 1782570653048,
+      "fr": "culture",
+      "darija": "ta9afa",
+      "score": 0
+    },
+    {
+      "id": 1782570653049,
+      "fr": "relation / lien",
+      "darija": "3ala9a",
+      "score": 0
+    },
+    {
+      "id": 1782570653050,
+      "fr": "commun",
+      "darija": "mouchtarak",
+      "score": 0
+    },
+    {
+      "id": 1782570653051,
+      "fr": "sentiments",
+      "darija": "a7assis / macha3er",
+      "score": 0
+    },
+    {
+      "id": 1782570653052,
+      "fr": "conseil",
+      "darija": "naSi7a",
+      "score": 0
+    },
+    {
+      "id": 1782570653053,
+      "fr": "circonstances",
+      "darija": "dorof",
+      "score": 0
+    },
+    {
+      "id": 1782570653054,
+      "fr": "impôt",
+      "darija": "Dariba",
+      "score": 0
+    },
+    {
+      "id": 1782570653055,
+      "fr": "criminel",
+      "darija": "moujrim",
+      "score": 0
+    },
+    {
+      "id": 1782570653056,
+      "fr": "alternative",
+      "darija": "badil",
+      "score": 0
+    },
+    {
+      "id": 1782570653057,
+      "fr": "expert",
+      "darija": "m3allm",
+      "score": 0
+    },
+    {
+      "id": 1782570653058,
+      "fr": "debloqué",
+      "darija": "mssre7",
+      "score": 0
+    },
+    {
+      "id": 1782570653059,
+      "fr": "période / moment",
+      "darija": "w9ita",
+      "score": 0
+    },
+    {
+      "id": 1782570653060,
+      "fr": "sensible",
+      "darija": "7assass",
+      "score": 0
+    },
+    {
+      "id": 1782570653061,
+      "fr": "viol",
+      "darija": "ikhtissab",
+      "score": 0
+    },
+    {
+      "id": 1782570653062,
+      "fr": "dépenses / charges",
+      "darija": "mSarif",
+      "score": 0
+    },
+    {
+      "id": 1782570653063,
+      "fr": "condition(s)",
+      "darija": "chart / choroT",
+      "score": 0
+    },
+    {
+      "id": 1782570653064,
+      "fr": "sens (de la phrase)",
+      "darija": "ma3na",
+      "score": 0
+    },
+    {
+      "id": 1782570653065,
+      "fr": "pousse toi",
+      "darija": "dareg 3liya zlaftek (cache ta tête)",
+      "score": 0
+    },
+    {
+      "id": 1782570653066,
+      "fr": "ça pique / ça gratte",
+      "darija": "hurriga",
+      "score": 0
+    },
+    {
+      "id": 1782570653067,
+      "fr": "contre le mauvais oeil",
+      "darija": "khamsa w khmis (cinq et jeudi)",
+      "score": 0
+    },
+    {
+      "id": 1782570653068,
+      "fr": "tu as tout gaché / t'as fais de la merde",
+      "darija": "ka7altiha (tu l'as rendu noire)",
+      "score": 0
+    },
+    {
+      "id": 1782570653069,
+      "fr": "Tu es foutu / t'es dans la merde",
+      "darija": "mchiti fiha",
+      "score": 0
+    },
+    {
+      "id": 1782570653070,
+      "fr": "ressaisis-toi",
+      "darija": "jme3 rassek",
+      "score": 0
+    },
+    {
+      "id": 1782570653071,
+      "fr": "tu es cuit / c'est trop tard",
+      "darija": "hzzek lma (l'eau t'as soulevé)",
+      "score": 0
+    },
+    {
+      "id": 1782570653072,
+      "fr": "on a signé l'acte de mariage",
+      "darija": "derbna lkaghet",
+      "score": 0
+    },
+    {
+      "id": 1782570653073,
+      "fr": "dans les règles de l'art",
+      "darija": "3la 7a9o w tri9o",
+      "score": 0
+    },
+    {
+      "id": 1782570653074,
+      "fr": "que désirez-vous ?",
+      "darija": "ach 7eb lkhater (que souhaite le moral)",
+      "score": 0
+    },
+    {
+      "id": 1782570653075,
+      "fr": "je suis déçu",
+      "darija": "b9a fiya l7al (le temps est resté sur moi)",
+      "score": 0
+    },
+    {
+      "id": 1782570653076,
+      "fr": "ils m'ont rendu fou",
+      "darija": "daro liya l9o9 frassi (ils m'ont mit un artichaut sur la tête)",
+      "score": 0
+    },
+    {
+      "id": 1782570653077,
+      "fr": "je vais te rendre fier / je ne te décevrais pas",
+      "darija": "ghan 7amar lik wajhek (je vais faire rougir ton visage)",
+      "score": 0
+    },
+    {
+      "id": 1782570653078,
+      "fr": "bien fait pour toi",
+      "darija": "3abrat 3lik (elle a mesuré sur toi)",
+      "score": 0
+    },
+    {
+      "id": 1782570653079,
+      "fr": "Tu peux toujours courir / compte là-dessus (ironique)",
+      "darija": "3awel 3la bekri",
+      "score": 0
+    },
+    {
+      "id": 1782570653080,
+      "fr": "ce n'est rien (répondre à des condoléances ou malheurs)",
+      "darija": "mamcha m3ak bass",
+      "score": 0
+    },
+    {
+      "id": 1782570653081,
+      "fr": "aide moi financièrement (pourboire, geste...)",
+      "darija": "dawar m3aya",
+      "score": 0
+    },
+    {
+      "id": 1782570653082,
+      "fr": "je ne dirais rien (motus bouche cousus)",
+      "darija": "serrek f bir (ton secret est dans un puits)",
+      "score": 0
+    },
+    {
+      "id": 1782570653083,
+      "fr": "il parle / agit en douce",
+      "darija": "kydarb lhoss",
+      "score": 0
+    },
+    {
+      "id": 1782570653084,
+      "fr": "tu m'as ruiné / t'as causé ma perte",
+      "darija": "khrejti 3liya",
+      "score": 0
+    },
+    {
+      "id": 1782570653085,
+      "fr": "félicitations pour la naissance",
+      "darija": "mbark ms3oud (zziyada)",
+      "score": 0
+    },
+    {
+      "id": 1782570653086,
+      "fr": "oser",
+      "darija": "z3em",
+      "score": 0
+    },
+    {
+      "id": 1782570653087,
+      "fr": "ignorer",
+      "darija": "jahel",
+      "score": 0
+    },
+    {
+      "id": 1782570653088,
+      "fr": "inventer",
+      "darija": "khtara3",
+      "score": 0
+    },
+    {
+      "id": 1782570653089,
+      "fr": "pétrir",
+      "darija": "3jen",
+      "score": 0
+    },
+    {
+      "id": 1782570653090,
+      "fr": "manger avant l'aube (ramadan)",
+      "darija": "tse7r",
+      "score": 0
+    },
+    {
+      "id": 1782570653091,
+      "fr": "(se) rassembler",
+      "darija": "(t)chbeh",
+      "score": 0
+    },
+    {
+      "id": 1782570653092,
+      "fr": "serrer",
+      "darija": "zeyer",
+      "score": 0
+    },
+    {
+      "id": 1782570653093,
+      "fr": "compléter",
+      "darija": "atim",
+      "score": 0
+    },
+    {
+      "id": 1782570653094,
+      "fr": "essorer / presser",
+      "darija": "3esser",
+      "score": 0
+    },
+    {
+      "id": 1782570653095,
+      "fr": "tousser",
+      "darija": "k7eb",
+      "score": 0
+    },
+    {
+      "id": 1782570653096,
+      "fr": "souffrir",
+      "darija": "t3eddb",
+      "score": 0
+    },
+    {
+      "id": 1782570653097,
+      "fr": "se suicider",
+      "darija": "nta7er",
+      "score": 0
+    },
+    {
+      "id": 1782570653098,
+      "fr": "divorcer",
+      "darija": "Tllq",
+      "score": 0
+    },
+    {
+      "id": 1782570653099,
+      "fr": "exagérer",
+      "darija": "zid fih",
+      "score": 0
+    },
+    {
+      "id": 1782570653100,
+      "fr": "éclater / exploser",
+      "darija": "tfarga3",
+      "score": 0
+    },
+    {
+      "id": 1782570653101,
+      "fr": "consoler",
+      "darija": "wassa (wassi)",
+      "score": 0
+    },
+    {
+      "id": 1782570653102,
+      "fr": "attirer / séduire",
+      "darija": "tiye7",
+      "score": 0
+    },
+    {
+      "id": 1782570653103,
+      "fr": "blâmer",
+      "darija": "lam (loum)",
+      "score": 0
+    },
+    {
+      "id": 1782570653104,
+      "fr": "mériter",
+      "darija": "sta7q",
+      "score": 0
+    },
+    {
+      "id": 1782570653105,
+      "fr": "présenter ses condoléances",
+      "darija": "3azzi",
+      "score": 0
+    },
+    {
+      "id": 1782570653106,
+      "fr": "hériter",
+      "darija": "wret",
+      "score": 0
+    },
+    {
+      "id": 1782570653107,
+      "fr": "débloquer",
+      "darija": "tsere7",
+      "score": 0
+    },
+    {
+      "id": 1782570653108,
+      "fr": "revenir / couter",
+      "darija": "t9am (3la)",
+      "score": 0
+    },
+    {
+      "id": 1782570653109,
+      "fr": "entre toi et moi",
+      "darija": "bini w binak (h) binik (f)",
+      "score": 0
+    },
+    {
+      "id": 1782570653110,
+      "fr": "comme tu veux",
+      "darija": "li bal lik",
+      "score": 0
+    },
+    {
+      "id": 1782570653111,
+      "fr": "tu m'as fais peur",
+      "darija": "khle3tini",
+      "score": 0
+    },
+    {
+      "id": 1782570653112,
+      "fr": "définitivement / d'un coup",
+      "darija": "fi khatr(a) / f mrra",
+      "score": 0
+    },
+    {
+      "id": 1782570653113,
+      "fr": "à la lettre",
+      "darija": "bel7erf",
+      "score": 0
+    },
+    {
+      "id": 1782570653114,
+      "fr": "j'ai la solution",
+      "darija": "3endi l7al",
+      "score": 0
+    },
+    {
+      "id": 1782570653115,
+      "fr": "réfléchi / fais marcher ta tête",
+      "darija": "khedem 3a9lek",
+      "score": 0
+    },
+    {
+      "id": 1782570653116,
+      "fr": "elle compte pour moi",
+      "darija": "kathemni",
+      "score": 0
+    },
+    {
+      "id": 1782570653117,
+      "fr": "n'est ce pas",
+      "darija": "kayna wla makaynach",
+      "score": 0
+    },
+    {
+      "id": 1782570653118,
+      "fr": "il me fait de la plaine",
+      "darija": "b9a fiya",
+      "score": 0
+    },
+    {
+      "id": 1782570653119,
+      "fr": "j'ai besoin d'aide",
+      "darija": "bghit lmusa3ada",
+      "score": 0
+    },
+    {
+      "id": 1782570653120,
+      "fr": "lâche moi / lâchez moi",
+      "darija": "tla9 menni / tla9oni",
+      "score": 0
+    },
+    {
+      "id": 1782570653121,
+      "fr": "et alors ?",
+      "darija": "w men be3d ?",
+      "score": 0
+    },
+    {
+      "id": 1782570653122,
+      "fr": "dire n'importe quoi / des bétises",
+      "darija": "khllbq",
+      "score": 0
+    },
+    {
+      "id": 1782570653123,
+      "fr": "parler sérieusement",
+      "darija": "hdr men niti",
+      "score": 0
+    },
+    {
+      "id": 1782570653124,
+      "fr": "on ne va pas s'en sortir",
+      "darija": "ma ghadish nseklo",
+      "score": 0
+    },
+    {
+      "id": 1782570653125,
+      "fr": "tu es sérieux ?",
+      "darija": "wesh menitik",
+      "score": 0
+    },
+    {
+      "id": 1782570653128,
+      "fr": "contrarié",
+      "darija": "m9ella9(a)",
+      "score": 0
+    },
+    {
+      "id": 1782570653126,
+      "fr": "tu me fatigues",
+      "darija": "sakhaftini",
+      "score": 0
+    },
+    {
+      "id": 1782570653127,
+      "fr": "tu m'embrouilles la tête",
+      "darija": "dowekhtini",
+      "score": 0
     }
+    
   ],
   "settings": {
     "daily": 20

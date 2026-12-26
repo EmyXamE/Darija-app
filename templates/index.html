@@ -3,149 +3,265 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1">
-<title>Darija</title>
+<title>Flashcards</title>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
 <style>
 :root {
-  --bg: #F7F4EE; --surface: #FFFFFF; --border: #E0DBCF;
-  --text: #1A1714; --muted: #7A746A; --hint: #B0A99E;
+  --surface: #FFFFFF; --text: #1A1714; --muted: #7A746A; --hint: #A8A196;
   --green: #2D6A4F; --green-bg: #EAF4EE;
   --red: #B5381A; --red-bg: #FAEEEA;
-  --accent: #C17B2E; --accent-bg: #FBF3E8;
+  --c-darija: #C17B2E; --c-english: #2F6690;
+  /* neutre (page d'accueil) */
+  --bg: #F7F4EE; --border: #E0DBCF;
+  --accent: #1A1714; --accent-bg: #F0ECE3; --accent-bd: #D8D1C2;
 }
+body[data-lang="darija"]  { --bg:#F7F4EE; --border:#E0DBCF; --accent:#C17B2E; --accent-bg:#FBF3E8; --accent-bd:#E8C990; }
+body[data-lang="english"] { --bg:#F1F5F9; --border:#D6DFE8; --accent:#2F6690; --accent-bg:#E9F1F8; --accent-bd:#B3CCE1; }
+
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; font-size: 15px; }
-.app { max-width: 480px; margin: 0 auto; padding: 0 0 5rem; }
-.topbar { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 1.25rem 0; margin-bottom: 1.5rem; }
-.logo { font-family: 'Fraunces', serif; font-size: 24px; font-weight: 500; letter-spacing: -0.5px; }
+body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; font-size: 15px; transition: background .25s; }
+button { font-family: inherit; }
+[hidden] { display: none !important; }
+.app { max-width: 480px; margin: 0 auto; padding: 0 0 6rem; }
+
+/* ── ACCUEIL ── */
+.home { max-width: 480px; margin: 0 auto; padding: 3rem 1.25rem 2rem; }
+.home-logo { font-family: 'Fraunces', serif; font-size: 34px; font-weight: 500; letter-spacing: -1px; }
+.home-logo span { font-style: italic; color: var(--c-darija); }
+.home-sub { color: var(--muted); margin: .4rem 0 2rem; font-size: 16px; }
+.lang-card { display: flex; align-items: center; gap: 16px; width: 100%; text-align: left; background: var(--surface); border: 1.5px solid var(--border); border-radius: 18px; padding: 1.25rem; margin-bottom: 14px; cursor: pointer; transition: transform .12s, box-shadow .12s, border-color .12s; color: var(--text); }
+.lang-card:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,.07); }
+.lang-card.darija:hover { border-color: var(--c-darija); }
+.lang-card.english:hover { border-color: var(--c-english); }
+.mono { width: 52px; height: 52px; border-radius: 14px; display: flex; align-items: center; justify-content: center; font-weight: 500; font-size: 17px; color: #fff; flex-shrink: 0; letter-spacing: .5px; }
+.mono.darija { background: var(--c-darija); } .mono.english { background: var(--c-english); }
+.lang-card-title { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 400; }
+.lang-card-pair { font-size: 13px; color: var(--muted); margin-top: 2px; }
+.lang-card-meta { font-size: 12px; color: var(--hint); margin-top: 6px; display: flex; gap: 10px; flex-wrap: wrap; }
+.tag-resume { color: var(--c-darija); font-weight: 500; }
+.lang-card.english .tag-resume { color: var(--c-english); }
+.lang-card-arrow { margin-left: auto; color: var(--hint); font-size: 20px; }
+
+/* ── TOPBAR ── */
+.topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; padding: 1rem 1.25rem 0; margin-bottom: 1rem; }
+.logo { font-family: 'Fraunces', serif; font-size: 22px; font-weight: 500; letter-spacing: -.5px; cursor: pointer; background: none; border: none; color: var(--text); }
 .logo span { color: var(--accent); font-style: italic; }
-.word-count { font-size: 12px; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 4px 12px; }
-.nav { display: flex; background: var(--surface); border-top: 1px solid var(--border); position: fixed; bottom: 0; left: 0; right: 0; max-width: 480px; margin: 0 auto; z-index: 100; }
-.nav-btn { flex: 1; padding: 14px 8px 12px; border: none; background: none; color: var(--hint); font-family: 'DM Sans', sans-serif; font-size: 11px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; transition: color 0.15s; }
+.switch { display: flex; background: var(--surface); border: 1px solid var(--border); border-radius: 22px; padding: 3px; gap: 2px; }
+.switch button { border: none; background: none; padding: 6px 13px; border-radius: 18px; font-size: 13px; font-weight: 500; color: var(--muted); cursor: pointer; transition: all .15s; }
+.switch button.on[data-lang="darija"] { background: var(--c-darija); color: #fff; }
+.switch button.on[data-lang="english"] { background: var(--c-english); color: #fff; }
+.lang-banner { display: flex; align-items: center; gap: 12px; margin: 0 1.25rem 1.25rem; padding: 10px 14px; background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 14px; }
+.lang-banner .mono { width: 36px; height: 36px; border-radius: 10px; font-size: 13px; background: var(--accent); }
+.lb-name { font-weight: 500; font-size: 14px; color: var(--accent); }
+.lb-sub { font-size: 12px; color: var(--muted); }
+.lb-count { margin-left: auto; font-size: 12px; color: var(--muted); background: var(--surface); border: 1px solid var(--border); border-radius: 20px; padding: 3px 10px; white-space: nowrap; }
+
+/* ── NAV ── */
+.nav { display: flex; background: var(--surface); border-top: 2px solid var(--accent); position: fixed; bottom: 0; left: 0; right: 0; max-width: 480px; margin: 0 auto; z-index: 100; }
+.nav-btn { flex: 1; padding: 12px 8px 10px; border: none; background: none; color: var(--hint); font-size: 11px; cursor: pointer; display: flex; flex-direction: column; align-items: center; gap: 4px; transition: color .15s; }
 .nav-btn svg { width: 20px; height: 20px; }
 .nav-btn.active { color: var(--accent); }
+
 .section { display: none; padding: 0 1.25rem; }
 .section.active { display: block; }
 .card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; margin-bottom: 1rem; }
-.card h2 { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 300; margin-bottom: 1.25rem; }
+.card h2 { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 300; margin-bottom: 1.1rem; }
 
-/* SAVED BANNER */
-.saved-banner { display: flex; align-items: center; gap: 12px; background: var(--accent-bg); border: 1px solid #E8C990; border-radius: 12px; padding: 12px 14px; margin-bottom: 1rem; cursor: pointer; }
-.saved-banner:hover { opacity: 0.88; }
+/* ── SESSION SAUVEGARDÉE ── */
+.saved-banner { display: flex; align-items: center; gap: 12px; background: var(--accent-bg); border: 1px solid var(--accent-bd); border-radius: 12px; padding: 12px 14px; margin-bottom: 1rem; cursor: pointer; }
+.saved-banner:hover { opacity: .88; }
 .saved-icon { font-size: 20px; flex-shrink: 0; }
 .saved-text { flex: 1; }
 .saved-title { font-size: 14px; font-weight: 500; color: var(--accent); }
 .saved-sub { font-size: 12px; color: var(--muted); margin-top: 1px; }
-.saved-del { background: none; border: none; color: var(--hint); font-size: 20px; cursor: pointer; padding: 0 2px; flex-shrink: 0; }
+.saved-del { background: none; border: none; color: var(--hint); font-size: 20px; cursor: pointer; padding: 0 2px; }
 .saved-del:hover { color: var(--red); }
 
-/* COUNT */
-.count-row { display: flex; align-items: center; gap: 10px; margin-bottom: 0.5rem; }
-.count-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); font-size: 20px; cursor: pointer; color: var(--text); display: flex; align-items: center; justify-content: center; transition: background 0.15s; flex-shrink: 0; }
-.count-btn:hover { background: var(--border); }
-.count-input { flex: 1; text-align: center; font-family: 'Fraunces', serif; font-size: 42px; font-weight: 300; color: var(--text); border: none; background: none; outline: none; width: 100%; }
-.count-input::-webkit-outer-spin-button,.count-input::-webkit-inner-spin-button { -webkit-appearance: none; }
-.count-label { font-size: 12px; color: var(--muted); text-align: center; margin-bottom: 1.25rem; }
+/* ── ÉTAPES DE SETUP ── */
+.step { margin-bottom: 1.4rem; }
+.step-title { display: flex; align-items: center; gap: 8px; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .08em; margin-bottom: 10px; }
+.step-n { width: 20px; height: 20px; border-radius: 50%; background: var(--accent); color: #fff; display: inline-flex; align-items: center; justify-content: center; font-size: 11px; letter-spacing: 0; }
+.chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.chip { display: inline-flex; align-items: center; gap: 7px; padding: 9px 14px; border: 1px solid var(--border); border-radius: 22px; background: var(--bg); color: var(--text); font-size: 14px; cursor: pointer; transition: all .15s; }
+.chip .n { font-size: 11px; color: var(--hint); }
+.chip.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.chip.on .n { color: rgba(255,255,255,.75); }
+.chip:disabled { opacity: .45; }
+.pool-note { font-size: 12px; color: var(--muted); margin-top: 10px; }
+.pool-note.warn { color: var(--red); }
 
-/* MODE */
-.mode-title { font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.08em; margin-bottom: 10px; }
 .mode-options { display: flex; flex-direction: column; gap: 8px; }
-.mode-opt { display: flex; align-items: center; gap: 12px; padding: 12px 14px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; background: var(--bg); transition: all 0.15s; }
+.mode-opt { display: flex; align-items: center; gap: 12px; padding: 11px 14px; border: 1px solid var(--border); border-radius: 10px; cursor: pointer; background: var(--bg); transition: all .15s; }
 .mode-opt.selected { border-color: var(--accent); background: var(--accent-bg); }
-.mode-icon { width: 32px; height: 32px; border-radius: 8px; background: var(--border); display: flex; align-items: center; justify-content: center; font-size: 14px; flex-shrink: 0; }
-.mode-opt.selected .mode-icon { background: var(--accent); }
+.mode-icon { min-width: 46px; height: 28px; padding: 0 6px; border-radius: 8px; background: var(--border); display: flex; align-items: center; justify-content: center; font-size: 10px; font-weight: 500; letter-spacing: .3px; flex-shrink: 0; color: var(--muted); }
+.mode-opt.selected .mode-icon { background: var(--accent); color: #fff; }
 .mode-label { font-size: 14px; font-weight: 500; }
 .mode-desc { font-size: 12px; color: var(--muted); margin-top: 1px; }
-.start-btn { width: 100%; padding: 14px; background: var(--text); color: white; border: none; border-radius: 12px; font-family: 'DM Sans', sans-serif; font-size: 15px; font-weight: 500; cursor: pointer; margin-top: 1rem; transition: opacity 0.15s; }
-.start-btn:hover { opacity: 0.85; }
-.start-btn:disabled { opacity: 0.4; cursor: not-allowed; }
 
-/* SESSION HEADER */
-.sess-header { display: flex; align-items: center; gap: 10px; margin-bottom: 0.75rem; }
-.icon-btn { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); cursor: pointer; color: var(--muted); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all 0.15s; }
+.count-row { display: flex; align-items: center; gap: 10px; margin-bottom: .4rem; }
+.count-btn { width: 36px; height: 36px; border-radius: 50%; border: 1px solid var(--border); background: var(--bg); font-size: 20px; cursor: pointer; color: var(--text); display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+.count-btn:hover { background: var(--border); }
+.count-input { flex: 1; text-align: center; font-family: 'Fraunces', serif; font-size: 42px; font-weight: 300; color: var(--text); border: none; background: none; outline: none; width: 100%; -moz-appearance: textfield; }
+.count-input::-webkit-outer-spin-button,.count-input::-webkit-inner-spin-button { -webkit-appearance: none; }
+.count-label { font-size: 12px; color: var(--muted); text-align: center; }
+
+.start-btn { width: 100%; padding: 14px; background: var(--accent); color: #fff; border: none; border-radius: 12px; font-size: 15px; font-weight: 500; cursor: pointer; transition: opacity .15s; }
+.start-btn:hover { opacity: .88; }
+.start-btn:disabled { opacity: .35; cursor: not-allowed; }
+
+/* ── CARTES ── */
+.sess-header { display: flex; align-items: center; gap: 10px; margin-bottom: .75rem; }
+.icon-btn { width: 34px; height: 34px; border-radius: 50%; border: 1px solid var(--border); background: var(--surface); cursor: pointer; color: var(--muted); display: flex; align-items: center; justify-content: center; flex-shrink: 0; transition: all .15s; }
 .icon-btn:hover:not(:disabled) { background: var(--bg); color: var(--text); }
-.icon-btn:disabled { opacity: 0.3; cursor: not-allowed; }
+.icon-btn:disabled { opacity: .3; cursor: not-allowed; }
 .prog-track { flex: 1; height: 4px; background: var(--border); border-radius: 2px; overflow: hidden; }
-.prog-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width 0.3s ease; }
+.prog-fill { height: 100%; background: var(--accent); border-radius: 2px; transition: width .3s ease; }
 .prog-text { font-size: 13px; color: var(--muted); white-space: nowrap; }
+.round-badge { text-align: center; font-size: 12px; color: var(--muted); margin-bottom: .75rem; }
+.round-badge b { background: var(--accent-bg); color: var(--accent); border-radius: 20px; padding: 2px 10px; font-weight: 500; }
 
-.round-badge { text-align: center; font-size: 12px; color: var(--muted); margin-bottom: 0.75rem; }
-.round-badge b { background: var(--accent-bg); color: var(--accent); border-radius: 20px; padding: 2px 10px; font-weight: 500; font-size: 12px; }
-
-/* CARD 3D */
 .card-wrap { perspective: 1000px; margin-bottom: 1rem; cursor: pointer; height: 230px; }
-.card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform 0.4s cubic-bezier(0.4,0,0.2,1); }
+.card-inner { position: relative; width: 100%; height: 100%; transform-style: preserve-3d; transition: transform .4s cubic-bezier(.4,0,.2,1); }
 .card-wrap.flipped .card-inner { transform: rotateY(180deg); }
 .card-face { position: absolute; width: 100%; height: 100%; backface-visibility: hidden; border: 1px solid var(--border); border-radius: 16px; background: var(--surface); display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 2rem; text-align: center; }
-.card-back { transform: rotateY(180deg); background: var(--accent-bg); border-color: #DEBA80; }
-.card-lang { font-size: 11px; text-transform: uppercase; letter-spacing: 0.1em; color: var(--hint); margin-bottom: 0.75rem; }
-.card-word { font-family: 'Fraunces', serif; font-size: 34px; font-weight: 300; line-height: 1.2; color: var(--text); }
-.card-back .card-lang { color: var(--accent); opacity: 0.7; }
+.card-back { transform: rotateY(180deg); background: var(--accent-bg); border-color: var(--accent-bd); }
+.card-lang { font-size: 11px; text-transform: uppercase; letter-spacing: .1em; color: var(--hint); margin-bottom: .75rem; }
+.card-word { font-family: 'Fraunces', serif; font-size: 34px; font-weight: 300; line-height: 1.2; color: var(--text); overflow-wrap: anywhere; }
+.card-word.long { font-size: 24px; }
+.card-back .card-lang { color: var(--accent); opacity: .7; }
 .card-back .card-word { color: var(--accent); }
-.card-hint-txt { font-size: 12px; color: var(--hint); margin-top: 0.75rem; }
+.card-hint-txt { font-size: 12px; color: var(--hint); margin-top: .75rem; }
 
-/* ACTIONS */
 .action-row { display: flex; gap: 10px; margin-bottom: 8px; }
-.action-btn { flex: 1; padding: 13px; border-radius: 12px; border: 1px solid var(--border); font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; }
+.action-btn { flex: 1; padding: 13px; border-radius: 12px; border: 1px solid var(--border); font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity .15s; }
 .btn-nope { background: var(--red-bg); color: var(--red); border-color: #F0C4B5; }
-.btn-nope:hover { opacity: 0.8; }
 .btn-knew { background: var(--green-bg); color: var(--green); border-color: #B7D9C8; }
-.btn-knew:hover { opacity: 0.8; }
+.action-btn:hover { opacity: .8; }
 .kbd-hint { text-align: center; font-size: 12px; color: var(--hint); }
-kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 11px; font-family: 'DM Sans', sans-serif; }
+kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 4px; padding: 1px 5px; font-size: 11px; font-family: inherit; }
 
-/* END */
 .end-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 2rem; text-align: center; }
 .end-emoji { font-size: 40px; margin-bottom: 1rem; }
-.end-title { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 300; margin-bottom: 0.4rem; }
+.end-title { font-family: 'Fraunces', serif; font-size: 26px; font-weight: 300; margin-bottom: .4rem; }
 .end-stats { display: flex; gap: 10px; margin: 1.5rem 0; }
 .end-stat { flex: 1; padding: 12px; border-radius: 10px; background: var(--bg); }
 .end-stat-n { font-size: 22px; font-weight: 500; }
 .end-stat-l { font-size: 11px; color: var(--muted); margin-top: 2px; }
 .end-btn-row { display: flex; flex-direction: column; gap: 8px; }
-.end-btn { width: 100%; padding: 13px; border-radius: 12px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
-.end-btn.primary { background: var(--text); color: white; border-color: var(--text); }
-.end-btn:hover { opacity: 0.85; }
+.end-btn { width: 100%; padding: 13px; border-radius: 12px; font-size: 14px; font-weight: 500; cursor: pointer; border: 1px solid var(--border); background: var(--surface); color: var(--text); }
+.end-btn.primary { background: var(--accent); color: #fff; border-color: var(--accent); }
+.end-btn:hover { opacity: .85; }
 
-/* ADD */
-.sec-title { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 300; margin-bottom: 1rem; }
-.add-form { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; padding: 1.5rem; margin-bottom: 1rem; }
+/* ── AJOUTER ── */
+.sec-title { font-family: 'Fraunces', serif; font-size: 20px; font-weight: 300; margin-bottom: 1rem; display: flex; align-items: baseline; justify-content: space-between; }
+.sec-title small { font-family: 'DM Sans', sans-serif; font-size: 12px; color: var(--muted); }
 .field-label { font-size: 12px; color: var(--muted); margin-bottom: 6px; }
-.field-input { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); font-family: 'DM Sans', sans-serif; font-size: 15px; color: var(--text); margin-bottom: 1rem; outline: none; transition: border-color 0.15s; }
+.field-input { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--bg); font-size: 15px; color: var(--text); margin-bottom: 1rem; outline: none; font-family: inherit; }
 .field-input:focus { border-color: var(--accent); }
-.add-submit { width: 100%; padding: 12px; background: var(--accent); color: white; border: none; border-radius: 10px; font-family: 'DM Sans', sans-serif; font-size: 14px; font-weight: 500; cursor: pointer; transition: opacity 0.15s; }
-.add-submit:hover { opacity: 0.88; }
-.success-msg { text-align: center; font-size: 13px; color: var(--green); padding: 8px; display: none; }
+textarea.field-input { min-height: 120px; resize: vertical; font-size: 13px; }
+.add-submit { width: 100%; padding: 12px; background: var(--accent); color: #fff; border: none; border-radius: 10px; font-size: 14px; font-weight: 500; cursor: pointer; }
+.add-submit:hover { opacity: .88; }
+.add-submit.ghost { background: var(--surface); color: var(--accent); border: 1px solid var(--accent); }
+.msg { text-align: center; font-size: 13px; color: var(--green); padding: 8px; min-height: 34px; }
+details.import { margin-top: 4px; }
+details.import summary { cursor: pointer; font-size: 14px; font-weight: 500; color: var(--accent); margin-bottom: .9rem; }
+.help { font-size: 12px; color: var(--muted); margin-bottom: .7rem; line-height: 1.5; }
 
-/* LIST */
+/* ── DICTIONNAIRE ── */
+.search-inp { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); font-size: 14px; color: var(--text); margin-bottom: .75rem; outline: none; font-family: inherit; }
+.search-inp:focus { border-color: var(--accent); }
+.filters { display: flex; gap: 6px; overflow-x: auto; padding-bottom: 4px; margin-bottom: .75rem; scrollbar-width: none; }
+.filters::-webkit-scrollbar { display: none; }
+.filters .chip { padding: 6px 12px; font-size: 13px; white-space: nowrap; }
+.dict-tools { display: flex; gap: 8px; margin-bottom: .9rem; }
+.tool-btn { flex: 1; padding: 8px 10px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); color: var(--text); font-size: 13px; cursor: pointer; text-align: center; text-decoration: none; }
+.tool-btn.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+
 .word-list { display: flex; flex-direction: column; gap: 8px; }
-.word-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 12px 14px; display: flex; align-items: center; gap: 12px; }
-.word-item-texts { flex: 1; }
-.word-fr { font-size: 15px; font-weight: 500; }
-.word-da { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 1px; }
+.word-item { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 10px 12px; display: flex; align-items: flex-start; gap: 10px; }
+.word-item.selected { border-color: var(--accent); background: var(--accent-bg); }
+.chk { width: 20px; height: 20px; margin-top: 2px; accent-color: var(--accent); flex-shrink: 0; pointer-events: none; }
+.wi-main { flex: 1; min-width: 0; }
+.wi-top { display: flex; align-items: flex-start; gap: 8px; }
+.wi-texts { flex: 1; min-width: 0; }
+.word-fr { font-size: 15px; font-weight: 500; overflow-wrap: anywhere; }
+.word-tr { font-size: 13px; color: var(--muted); font-style: italic; margin-top: 1px; overflow-wrap: anywhere; }
 .word-score { font-size: 12px; padding: 2px 8px; border-radius: 20px; white-space: nowrap; }
 .s-pos { background: var(--green-bg); color: var(--green); }
 .s-neg { background: var(--red-bg); color: var(--red); }
 .s-neu { background: var(--bg); color: var(--muted); }
-.word-del { width: 28px; height: 28px; border-radius: 50%; border: none; background: none; color: var(--hint); cursor: pointer; font-size: 16px; transition: color 0.15s; }
+.word-del { width: 26px; height: 26px; border-radius: 50%; border: none; background: none; color: var(--hint); cursor: pointer; font-size: 16px; flex-shrink: 0; }
 .word-del:hover { color: var(--red); }
-.empty { text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: 14px; }
-.empty span { display: block; font-size: 36px; margin-bottom: 0.75rem; }
-.search-inp { width: 100%; padding: 10px 14px; border: 1px solid var(--border); border-radius: 10px; background: var(--surface); font-family: 'DM Sans', sans-serif; font-size: 14px; color: var(--text); margin-bottom: 1rem; outline: none; }
-.search-inp:focus { border-color: var(--accent); }
+.pills { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 8px; }
+.pill { padding: 4px 10px; border-radius: 14px; border: 1px solid var(--border); background: var(--bg); color: var(--muted); font-size: 12px; cursor: pointer; transition: all .12s; }
+.pill.on { background: var(--accent); border-color: var(--accent); color: #fff; }
+.empty { text-align: center; padding: 3rem 1rem; color: var(--muted); font-size: 14px; line-height: 1.6; }
+.empty span { display: block; font-size: 36px; margin-bottom: .75rem; }
+
+/* barre d'actions groupées */
+.bulk-bar { position: fixed; left: 0; right: 0; bottom: 62px; max-width: 480px; margin: 0 auto; z-index: 90; background: var(--surface); border: 1.5px solid var(--accent); border-radius: 16px 16px 0 0; padding: 10px 14px 12px; box-shadow: 0 -6px 20px rgba(0,0,0,.08); }
+.bb-row { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.bb-row + .bb-row { margin-top: 8px; }
+.bb-count { font-size: 13px; font-weight: 500; color: var(--accent); margin-right: auto; }
+.mini { padding: 5px 10px; border-radius: 14px; border: 1px solid var(--border); background: var(--bg); font-size: 12px; cursor: pointer; color: var(--text); }
+.seg { display: inline-flex; border: 1px solid var(--border); border-radius: 14px; overflow: hidden; }
+.seg button { border: none; background: var(--bg); padding: 5px 12px; font-size: 12px; cursor: pointer; color: var(--muted); }
+.seg button.on { background: var(--accent); color: #fff; }
+.mini.apply { background: var(--accent); border-color: var(--accent); color: #fff; font-size: 13px; padding: 7px 13px; }
+.mini.apply:disabled { opacity: .4; }
+
+.word-list.bulk { padding-bottom: 210px; }   /* la barre d'actions ne doit pas masquer les dernières lignes */
+@media (hover: none) { .kbd-hint, .bb-tip { display: none; } }   /* écran tactile : pas de clavier */
+
+.toast { position: fixed; left: 50%; bottom: 84px; transform: translateX(-50%) translateY(20px); background: var(--text); color: #fff; padding: 9px 16px; border-radius: 22px; font-size: 13px; opacity: 0; pointer-events: none; transition: all .25s; z-index: 200; max-width: 90%; text-align: center; }
+.toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 </style>
 </head>
-<body>
+<body data-lang="">
+
+<!-- ═════════════ ACCUEIL ═════════════ -->
+<div id="view-home" class="home" hidden>
+  <div class="home-logo">flash<span>cards</span></div>
+  <div class="home-sub">Que veux-tu apprendre aujourd'hui ?</div>
+  <button class="lang-card darija" onclick="goLang('darija')">
+    <div class="mono darija">DA</div>
+    <div>
+      <div class="lang-card-title">Darija marocain</div>
+      <div class="lang-card-pair">Darija ⇄ Français</div>
+      <div class="lang-card-meta"><span id="home-count-darija">…</span><span id="home-resume-darija" class="tag-resume"></span></div>
+    </div>
+    <div class="lang-card-arrow">›</div>
+  </button>
+  <button class="lang-card english" onclick="goLang('english')">
+    <div class="mono english">EN</div>
+    <div>
+      <div class="lang-card-title">Anglais</div>
+      <div class="lang-card-pair">English ⇄ Français</div>
+      <div class="lang-card-meta"><span id="home-count-english">…</span><span id="home-resume-english" class="tag-resume"></span></div>
+    </div>
+    <div class="lang-card-arrow">›</div>
+  </button>
+</div>
+
+<!-- ═════════════ ESPACE LANGUE ═════════════ -->
+<div id="view-lang" hidden>
 <div class="app">
   <div class="topbar">
-    <div class="logo">dari<span>ja</span></div>
-    <div class="word-count" id="word-count">0 mots</div>
+    <button class="logo" onclick="goHome()" title="Retour à l'accueil">flash<span>cards</span></button>
+    <div class="switch" id="switch">
+      <button data-lang="darija" onclick="switchLang('darija')">Darija</button>
+      <button data-lang="english" onclick="switchLang('english')">English</button>
+    </div>
+  </div>
+  <div class="lang-banner">
+    <div class="mono" id="lb-mono">DA</div>
+    <div><div class="lb-name" id="lb-name"></div><div class="lb-sub" id="lb-sub"></div></div>
+    <div class="lb-count" id="word-count">0 mots</div>
   </div>
 
   <!-- RÉVISION -->
   <div id="sec-session" class="section active">
 
-    <!-- SETUP -->
     <div id="view-setup">
       <div id="saved-banner" class="saved-banner" style="display:none" onclick="resumeSession()">
         <div class="saved-icon">💾</div>
@@ -157,34 +273,33 @@ kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 4px
       </div>
 
       <div class="card">
-        <h2>Session de révision</h2>
-        <div class="count-row">
-          <button class="count-btn" onclick="changeCount(-1)">−</button>
-          <input class="count-input" type="number" id="count-inp" min="1" max="100" value="20" />
-          <button class="count-btn" onclick="changeCount(1)">+</button>
-        </div>
-        <div class="count-label">mots — sur <span id="total-words">0</span> disponibles</div>
+        <h2>Nouvelle session</h2>
 
-        <div class="mode-title">Quel côté montrer ?</div>
-        <div class="mode-options">
-          <div class="mode-opt selected" id="mode-fr" onclick="selectMode('fr')">
-            <div class="mode-icon">🇫🇷</div>
-            <div><div class="mode-label">Français → Darija</div><div class="mode-desc">On te montre le mot français, tu devines en darija</div></div>
-          </div>
-          <div class="mode-opt" id="mode-da" onclick="selectMode('da')">
-            <div class="mode-icon">🇲🇦</div>
-            <div><div class="mode-label">Darija → Français</div><div class="mode-desc">On te montre le mot en darija, tu devines en français</div></div>
-          </div>
-          <div class="mode-opt" id="mode-mix" onclick="selectMode('mix')">
-            <div class="mode-icon">🔀</div>
-            <div><div class="mode-label">Mixte</div><div class="mode-desc">Alternance aléatoire des deux sens</div></div>
-          </div>
+        <div class="step">
+          <div class="step-title"><span class="step-n">1</span> Catégories</div>
+          <div class="chips" id="cat-chips"></div>
+          <div class="pool-note" id="pool-note"></div>
         </div>
+
+        <div class="step">
+          <div class="step-title"><span class="step-n">2</span> Sens de traduction</div>
+          <div class="mode-options" id="mode-options"></div>
+        </div>
+
+        <div class="step">
+          <div class="step-title"><span class="step-n">3</span> Nombre de mots</div>
+          <div class="count-row">
+            <button class="count-btn" onclick="changeCount(-1)">−</button>
+            <input class="count-input" type="number" id="count-inp" min="1" max="100" value="20" />
+            <button class="count-btn" onclick="changeCount(1)">+</button>
+          </div>
+          <div class="count-label" id="count-label"></div>
+        </div>
+
         <button class="start-btn" id="start-btn" onclick="startSession()">Commencer</button>
       </div>
     </div>
 
-    <!-- CARTES -->
     <div id="view-cards" style="display:none">
       <div class="sess-header">
         <button class="icon-btn" id="btn-prev" title="Carte précédente" onclick="goBack()">
@@ -225,7 +340,6 @@ kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 4px
       </div>
     </div>
 
-    <!-- FIN -->
     <div id="view-end" style="display:none">
       <div class="end-card">
         <div class="end-emoji">🎉</div>
@@ -247,332 +361,589 @@ kbd { background: var(--bg); border: 1px solid var(--border); border-radius: 4px
   <!-- AJOUTER -->
   <div id="sec-add" class="section">
     <div class="sec-title">Ajouter un mot</div>
-    <div class="add-form">
+    <div class="card">
       <div class="field-label">Mot en français</div>
-      <input class="field-input" id="inp-fr" placeholder="ex : Bonjour" />
-      <div class="field-label">Traduction en darija</div>
-      <input class="field-input" id="inp-da" placeholder="ex : sbah lkhir" />
+      <input class="field-input" id="inp-fr" autocomplete="off" />
+      <div class="field-label" id="lbl-tr">Traduction</div>
+      <input class="field-input" id="inp-tr" autocomplete="off" />
+      <div class="field-label">Catégories (facultatif)</div>
+      <div class="pills" id="add-pills" style="margin:0 0 1.1rem"></div>
       <button class="add-submit" onclick="addWord()">Ajouter le mot</button>
-      <div class="success-msg" id="add-ok">✓ Mot ajouté !</div>
+      <div class="msg" id="add-ok"></div>
+    </div>
+
+    <div class="card">
+      <details class="import">
+        <summary>Importer plusieurs mots d'un coup</summary>
+        <div class="help">Colle une liste, une ligne par mot : <b>français</b> puis une tabulation (ou un point-virgule) puis <b>la traduction</b>. Les doublons exacts sont ignorés. Les catégories choisies ci-dessous sont appliquées à tous les mots importés.</div>
+        <textarea class="field-input" id="import-text" placeholder="courir&#9;to run&#10;se lever&#9;to get up"></textarea>
+        <div class="field-label">Catégories des mots importés</div>
+        <div class="pills" id="import-pills" style="margin:0 0 1.1rem"></div>
+        <button class="add-submit ghost" onclick="importWords()">Importer</button>
+        <div class="msg" id="import-msg"></div>
+      </details>
     </div>
   </div>
 
-  <!-- LISTE -->
+  <!-- DICTIONNAIRE -->
   <div id="sec-list" class="section">
-    <div class="sec-title">Tous les mots</div>
-    <input class="search-inp" id="search" placeholder="Rechercher..." oninput="renderList()" />
+    <div class="sec-title">Dictionnaire <small id="dict-count"></small></div>
+    <input class="search-inp" id="search" placeholder="Rechercher…" oninput="renderDict()" />
+    <div class="filters" id="dict-filters"></div>
+    <div class="dict-tools">
+      <button class="tool-btn" id="bulk-toggle" onclick="toggleBulk()">☑ Sélection multiple</button>
+      <a class="tool-btn" id="export-link" href="#" title="Télécharger le fichier de données de cette langue">⭳ Exporter</a>
+    </div>
     <div class="word-list" id="word-list"></div>
   </div>
+
+  <!-- barre d'actions groupées -->
+  <div class="bulk-bar" id="bulk-bar" hidden>
+    <div class="bb-row">
+      <span class="bb-count" id="bb-count">0 sélectionné</span>
+      <button class="mini" onclick="selectAllFiltered()">Tout (filtre)</button>
+      <button class="mini" onclick="clearSel()">Aucun</button>
+    </div>
+    <div class="bb-row">
+      <div class="seg"><button id="bb-add" class="on" onclick="setBulkMode('add')">Ajouter à</button><button id="bb-rem" onclick="setBulkMode('remove')">Retirer de</button></div>
+      <span id="bb-cats" style="display:contents"></span>
+    </div>
+    <div class="help bb-tip" style="margin:8px 0 0">Astuce : <kbd>Maj</kbd> + clic sélectionne toute une plage de mots.</div>
+  </div>
+
+  <nav class="nav">
+    <button class="nav-btn active" id="nav-session" onclick="navigate('session')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 12h8M12 8v8" stroke-linecap="round"/></svg>
+      Révision
+    </button>
+    <button class="nav-btn" id="nav-add" onclick="navigate('add')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8" stroke-linecap="round"/></svg>
+      Ajouter
+    </button>
+    <button class="nav-btn" id="nav-list" onclick="navigate('list')">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round"/></svg>
+      Dictionnaire
+    </button>
+  </nav>
+</div>
 </div>
 
-<nav class="nav">
-  <button class="nav-btn active" id="nav-session" onclick="navigate('session')">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M8 12h8M12 8v8" stroke-linecap="round"/></svg>
-    Révision
-  </button>
-  <button class="nav-btn" id="nav-add" onclick="navigate('add')">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="9"/><path d="M12 8v8M8 12h8" stroke-linecap="round"/></svg>
-    Ajouter
-  </button>
-  <button class="nav-btn" id="nav-list" onclick="navigate('list')">
-    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 6h16M4 12h16M4 18h10" stroke-linecap="round"/></svg>
-    Mots
-  </button>
-</nav>
+<div class="toast" id="toast"></div>
 
 <script>
-let allWords = [];
+/* ═══════════ CONFIG PAR LANGUE (textes d'interface) ═══════════ */
+const LANGS = {
+  darija:  { mono:'DA', label:'Darija',  pair:'Darija ⇄ Français',  target:'Darija',  trLabel:'Traduction en darija',  frPh:'ex : Bonjour', trPh:'ex : sbah lkhir',
+             modeFr:'Français → Darija',  modeDa:'Darija → Français',  descFr:'On te montre le mot français, tu devines en darija',  descDa:'On te montre le mot en darija, tu devines en français',  iconFr:'FR→DA', iconDa:'DA→FR' },
+  english: { mono:'EN', label:'English', pair:'English ⇄ Français', target:'Anglais', trLabel:'Traduction en anglais', frPh:'ex : Bonjour', trPh:'ex : Hello',
+             modeFr:'Français → Anglais', modeDa:'Anglais → Français', descFr:'On te montre le mot français, tu devines en anglais', descDa:'On te montre le mot en anglais, tu devines en français', iconFr:'FR→EN', iconDa:'EN→FR' }
+};
+// Internes : mode 'fr' = le français est montré en premier ; 'da' = la langue étrangère est montrée en premier ; 'mix' = alterné.
+
+/* ═══════════ ÉTAT ═══════════ */
+let LANG = null;          // 'darija' | 'english'
+let D = null;             // données de la langue courante {words, categories, all_label, name, settings}
+let selCats = new Set(['all']);
 let selectedMode = 'fr';
 let desiredCount = 20;
 
-// Session
-let originalSet = [];
-let currentRound = [];
-let history = [];      // {word, knew, round}
-let roundNum = 1;
-let sessionMode = 'fr';
-let firstRoundKnew = 0;
-let firstRoundTotal = 0;
-let totalRounds = 1;
-let flipped = false;
+// session en cours
+let originalSet = [], currentRound = [], history = [];
+let roundNum = 1, sessionMode = 'fr', sessionCats = ['all'];
+let firstRoundKnew = 0, firstRoundTotal = 0, totalRounds = 1, flipped = false;
+
+// dictionnaire
+let dictFilter = 'all', filtered = [], shown = 0, observer = null;
+const PAGE = 80;
+let bulk = false, bulkMode = 'add', anchorId = null;
+const sel = new Set();
+let addCats = new Set(), importCats = new Set();
+
+const $ = id => document.getElementById(id);
+const tr = w => (w.tr ?? w.darija ?? '');
+const esc = s => String(s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');
+const normJs = s => String(s).toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/\s+/g,' ').trim();
+const sKey = l => 'flash_session_' + l;
+const pKey = l => 'flash_prefs_' + l;
 
 async function api(path, method='GET', body=null) {
-  const o = {method, headers:{'Content-Type':'application/json'}};
+  const o = { method, headers: {'Content-Type':'application/json'} };
   if (body) o.body = JSON.stringify(body);
-  return (await fetch(path, o)).json();
+  const r = await fetch(path, o);
+  if (!r.ok) throw new Error('HTTP ' + r.status);
+  return r.json();
+}
+let toastTimer;
+function toast(msg) {
+  const t = $('toast'); t.textContent = msg; t.classList.add('show');
+  clearTimeout(toastTimer); toastTimer = setTimeout(() => t.classList.remove('show'), 2400);
 }
 
-async function init() {
-  const data = await api('/api/words');
-  allWords = data.words || [];
-  desiredCount = data.settings?.daily || 20;
-  document.getElementById('count-inp').value = desiredCount;
-  document.getElementById('total-words').textContent = allWords.length;
-  document.getElementById('word-count').textContent = allWords.length + (allWords.length===1?' mot':' mots');
-  document.getElementById('start-btn').disabled = allWords.length === 0;
-  renderList();
+/* ═══════════ NAVIGATION ENTRE LES LANGUES ═══════════ */
+function goLang(l) { location.hash = '#/' + l; }
+function goHome() { location.hash = '#/'; }
+function switchLang(l) { if (l !== LANG) goLang(l); }
+
+async function route() {
+  const h = location.hash.replace(/^#\/?/, '');
+  if (LANG && inCards()) saveState();          // on ne perd jamais une session en cours en changeant d'espace
+  try {
+    if (LANGS[h]) {
+      if (h !== LANG || !D) await openLang(h);
+      $('view-home').hidden = true; $('view-lang').hidden = false;
+    } else {
+      await showHome();
+    }
+  } catch (e) {
+    toast('Impossible de joindre le serveur');
+    if (LANGS[h]) { $('view-home').hidden = false; }
+  }
+}
+window.addEventListener('hashchange', route);
+
+async function showHome() {
+  $('view-lang').hidden = true; $('view-home').hidden = false;
+  document.body.dataset.lang = '';
+  for (const l of Object.keys(LANGS)) {
+    try {
+      const d = await api(`/api/${l}/words`);
+      $('home-count-' + l).textContent = d.words.length + (d.words.length === 1 ? ' mot' : ' mots');
+    } catch (e) { $('home-count-' + l).textContent = ''; }
+    $('home-resume-' + l).textContent = localStorage.getItem(sKey(l)) ? '💾 session en cours' : '';
+  }
+}
+
+async function openLang(l) {
+  LANG = l;
+  document.body.dataset.lang = l;
+  migrateOldSession(l);
+  D = await api(`/api/${l}/words`);
+  const m = LANGS[l];
+  // préférences propres à cette langue
+  let p = {};
+  try { p = JSON.parse(localStorage.getItem(pKey(l)) || '{}'); } catch (e) {}
+  const validIds = new Set(D.categories.map(c => c.id));
+  const cats = (p.cats || ['all']).filter(c => c === 'all' || validIds.has(c));
+  selCats = new Set(cats.length ? cats : ['all']);
+  selectedMode = ['fr','da','mix'].includes(p.mode) ? p.mode : 'fr';
+  desiredCount = D.settings.daily || 20;
+  $('count-inp').value = desiredCount;
+  // bandeau + sélecteur
+  $('lb-mono').textContent = m.mono;
+  $('lb-name').textContent = D.name;
+  $('lb-sub').textContent = m.pair;
+  document.querySelectorAll('#switch button').forEach(b => b.classList.toggle('on', b.dataset.lang === l));
+  $('lbl-tr').textContent = m.trLabel;
+  $('inp-fr').placeholder = m.frPh; $('inp-tr').placeholder = m.trPh;
+  $('export-link').href = `/api/${l}/export`;
+  // réinitialiser les vues
+  dictFilter = 'all'; bulk = false; sel.clear(); anchorId = null;
+  addCats = new Set(); importCats = new Set();
+  $('search').value = ''; $('import-text').value = ''; $('import-msg').textContent = ''; $('add-ok').textContent = '';
+  originalSet = []; currentRound = []; history = [];
+  showSetupView();
+  navigate('session');
+  refreshAll();
   checkSaved();
 }
 
-// ── COUNT ──
+function refreshAll() {
+  const n = D.words.length;
+  $('word-count').textContent = n + (n === 1 ? ' mot' : ' mots');
+  renderSetup(); renderPills(); renderDict();
+}
+
+function navigate(name) {
+  document.querySelectorAll('.section').forEach(s => s.classList.remove('active'));
+  document.querySelectorAll('.nav-btn').forEach(b => b.classList.remove('active'));
+  $('sec-' + name).classList.add('active');
+  $('nav-' + name).classList.add('active');
+  $('bulk-bar').hidden = !(name === 'list' && bulk);
+  if (name === 'list') renderDict();
+}
+
+/* ═══════════ SETUP : catégories, sens, nombre ═══════════ */
+function savePrefs() {
+  localStorage.setItem(pKey(LANG), JSON.stringify({ cats: [...selCats], mode: selectedMode }));
+}
+function poolWords() {
+  if (selCats.has('all')) return D.words;
+  return D.words.filter(w => w.categories.some(c => selCats.has(c)));
+}
+function renderSetup() {
+  const m = LANGS[LANG];
+  // 1. catégories (multi-sélection ; « Tout/All » = tout le dictionnaire, classé ou non)
+  const chip = (id, label, n) =>
+    `<button class="chip ${selCats.has(id) ? 'on' : ''}" onclick="toggleCat('${id}')">${esc(label)} <span class="n">${n}</span></button>`;
+  $('cat-chips').innerHTML =
+    chip('all', D.all_label, D.words.length) +
+    D.categories.map(c => chip(c.id, c.label, D.words.filter(w => w.categories.includes(c.id)).length)).join('');
+  // 2. sens
+  const opt = (id, icon, label, desc) =>
+    `<div class="mode-opt ${selectedMode === id ? 'selected' : ''}" onclick="selectMode('${id}')">
+       <div class="mode-icon">${icon}</div><div><div class="mode-label">${label}</div><div class="mode-desc">${desc}</div></div></div>`;
+  $('mode-options').innerHTML =
+    opt('fr',  m.iconFr, m.modeFr, m.descFr) +
+    opt('da',  m.iconDa, m.modeDa, m.descDa) +
+    opt('mix', '⇄', 'Mixte', 'Alternance aléatoire des deux sens');
+  updatePool();
+}
+function updatePool() {
+  const pool = poolWords().length;
+  const note = $('pool-note');
+  if (pool === 0) {
+    note.textContent = D.words.length
+      ? 'Aucun mot dans ces catégories pour l\'instant. Classe-en depuis l\'onglet Dictionnaire.'
+      : 'Le dictionnaire est vide : ajoute des mots pour commencer.';
+    note.className = 'pool-note warn';
+  } else {
+    note.textContent = pool + (pool === 1 ? ' mot disponible' : ' mots disponibles') + ' dans la sélection';
+    note.className = 'pool-note';
+  }
+  const want = parseInt($('count-inp').value) || 1;
+  $('count-label').textContent = pool === 0 ? '' :
+    want > pool ? `mots — la sélection n'en contient que ${pool}, tous seront utilisés` : `mots — sur ${pool} disponibles`;
+  $('start-btn').disabled = pool === 0;
+}
+function toggleCat(id) {
+  if (id === 'all') { selCats = new Set(['all']); }
+  else {
+    selCats.delete('all');
+    selCats.has(id) ? selCats.delete(id) : selCats.add(id);
+    if (!selCats.size) selCats = new Set(['all']);
+  }
+  savePrefs(); renderSetup();
+}
+function selectMode(m) { selectedMode = m; savePrefs(); renderSetup(); }
 function changeCount(d) {
-  const inp = document.getElementById('count-inp');
-  inp.value = Math.max(1, Math.min(100, (parseInt(inp.value)||1) + d));
+  const inp = $('count-inp');
+  inp.value = Math.max(1, Math.min(100, (parseInt(inp.value) || 1) + d));
   desiredCount = parseInt(inp.value);
-  api('/api/settings','POST',{daily: desiredCount});
+  api(`/api/${LANG}/settings`, 'POST', { daily: desiredCount }).catch(()=>{});
+  updatePool();
 }
-document.getElementById('count-inp').addEventListener('change', function() {
-  this.value = Math.max(1, Math.min(100, parseInt(this.value)||1));
+$('count-inp').addEventListener('change', function () {
+  this.value = Math.max(1, Math.min(100, parseInt(this.value) || 1));
   desiredCount = parseInt(this.value);
-  api('/api/settings','POST',{daily: desiredCount});
+  api(`/api/${LANG}/settings`, 'POST', { daily: desiredCount }).catch(()=>{});
+  updatePool();
 });
+$('count-inp').addEventListener('input', updatePool);
 
-// ── MODE ──
-function selectMode(m) {
-  selectedMode = m;
-  ['fr','da','mix'].forEach(x => document.getElementById('mode-'+x).classList.toggle('selected', x===m));
-}
-
-// ── SAVE ──
+/* ═══════════ SAUVEGARDE DE SESSION (une par langue) ═══════════ */
 function saveState() {
-  localStorage.setItem('darija_session', JSON.stringify({
-    originalSet, currentRound, history, roundNum,
-    sessionMode, firstRoundKnew, firstRoundTotal, totalRounds,
-    savedAt: Date.now()
+  if (!LANG || !originalSet.length) return;
+  localStorage.setItem(sKey(LANG), JSON.stringify({
+    originalSet, currentRound, history, roundNum, sessionMode, sessionCats,
+    firstRoundKnew, firstRoundTotal, totalRounds, savedAt: Date.now()
   }));
 }
-
-function checkSaved() {
+function migrateOldSession(l) {
+  // ancienne clé (avant l'ajout de l'anglais) -> session darija, mots convertis au nouveau format
+  if (l !== 'darija') return;
+  const old = localStorage.getItem('darija_session');
+  if (!old || localStorage.getItem(sKey('darija'))) return;
   try {
-    const s = JSON.parse(localStorage.getItem('darija_session')||'null');
-    if (!s?.originalSet?.length) return;
+    const s = JSON.parse(old), fix = w => ({ ...w, tr: w.tr ?? w.darija, categories: w.categories || [] });
+    s.originalSet = s.originalSet.map(fix); s.currentRound = s.currentRound.map(fix);
+    s.history = (s.history || []).map(h => ({ ...h, word: fix(h.word) })); s.sessionCats = ['all'];
+    localStorage.setItem(sKey('darija'), JSON.stringify(s));
+    localStorage.removeItem('darija_session');
+  } catch (e) {}
+}
+function checkSaved() {
+  $('saved-banner').style.display = 'none';
+  try {
+    const s = JSON.parse(localStorage.getItem(sKey(LANG)) || 'null');
+    if (!s || !s.originalSet || !s.originalSet.length) return;
     const d = new Date(s.savedAt);
-    const ts = d.toLocaleDateString('fr-FR',{day:'numeric',month:'short'})+' à '+d.toLocaleTimeString('fr-FR',{hour:'2-digit',minute:'2-digit'});
-    document.getElementById('saved-sub').textContent =
-      `${s.originalSet.length} mots · tour ${s.roundNum} · ${s.currentRound.length} restant(s) · ${ts}`;
-    document.getElementById('saved-banner').style.display = 'flex';
-  } catch(e){}
+    const ts = d.toLocaleDateString('fr-FR', {day:'numeric', month:'short'}) + ' à ' + d.toLocaleTimeString('fr-FR', {hour:'2-digit', minute:'2-digit'});
+    $('saved-sub').textContent = `${s.originalSet.length} mots · tour ${s.roundNum} · ${s.currentRound.length} restant(s) · ${ts}`;
+    $('saved-banner').style.display = 'flex';
+  } catch (e) {}
 }
-
-function clearSave() {
-  localStorage.removeItem('darija_session');
-  document.getElementById('saved-banner').style.display = 'none';
-}
-
+function clearSave() { localStorage.removeItem(sKey(LANG)); $('saved-banner').style.display = 'none'; }
 function resumeSession() {
-  const s = JSON.parse(localStorage.getItem('darija_session'));
-  ({originalSet, currentRound, history, roundNum, sessionMode,
-    firstRoundKnew, firstRoundTotal, totalRounds} = s);
-  flipped = false;
+  const s = JSON.parse(localStorage.getItem(sKey(LANG)));
+  ({ originalSet, currentRound, history, roundNum, sessionMode,
+     firstRoundKnew, firstRoundTotal, totalRounds } = s);
+  sessionCats = s.sessionCats || ['all'];
   showCardsView(); showCard();
 }
+function saveAndQuit() { saveState(); showSetupView(); checkSaved(); }
 
-function saveAndQuit() {
-  saveState();
-  backToSetup();
-}
-
-// ── START ──
+/* ═══════════ SESSION DE FLASHCARDS ═══════════ */
 async function startSession() {
-  if (!allWords.length) return;
-  const count = Math.min(parseInt(document.getElementById('count-inp').value)||20, allWords.length);
-  const words = await api('/api/session','POST',{count});
-  sessionMode = selectedMode;
-  originalSet = words.map(w => ({...w, _mode: cardMode(sessionMode)}));
-  currentRound = [...originalSet];
-  history = [];
-  roundNum = 1;
-  firstRoundKnew = 0;
-  firstRoundTotal = originalSet.length;
-  totalRounds = 1;
-  flipped = false;
-  localStorage.removeItem('darija_session');
-  document.getElementById('saved-banner').style.display = 'none';
+  const count = Math.max(1, Math.min(100, parseInt($('count-inp').value) || 20));
+  let res;
+  try { res = await api(`/api/${LANG}/session`, 'POST', { count, categories: [...selCats] }); }
+  catch (e) { return toast('Erreur de connexion au serveur'); }
+  if (!res.words.length) return toast('Aucun mot dans cette sélection');
+  sessionMode = selectedMode; sessionCats = [...selCats];
+  originalSet = res.words.map(w => ({ ...w, _mode: cardMode(sessionMode) }));
+  currentRound = [...originalSet]; history = [];
+  roundNum = 1; firstRoundKnew = 0; firstRoundTotal = originalSet.length; totalRounds = 1;
+  clearSave();
   showCardsView(); showCard();
 }
-
 function restartSameSet() {
-  currentRound = originalSet.map(w => ({...w, _mode: cardMode(sessionMode)}));
-  history = []; roundNum = 1;
-  firstRoundKnew = 0; firstRoundTotal = originalSet.length; totalRounds = 1;
-  flipped = false;
+  currentRound = originalSet.map(w => ({ ...w, _mode: cardMode(sessionMode) }));
+  history = []; roundNum = 1; firstRoundKnew = 0; firstRoundTotal = originalSet.length; totalRounds = 1;
   showCardsView(); showCard();
 }
+function cardMode(m) { return m === 'mix' ? (Math.random() < .5 ? 'fr' : 'da') : m; }
 
-function cardMode(m) {
-  if (m==='mix') return Math.random()<0.5?'fr':'da';
-  return m;
-}
-
-// ── VIEWS ──
+function inCards() { return $('view-cards').style.display !== 'none' && currentRound.length > 0; }
 function showCardsView() {
-  document.getElementById('view-setup').style.display = 'none';
-  document.getElementById('view-end').style.display = 'none';
-  document.getElementById('view-cards').style.display = 'block';
+  $('view-setup').style.display = 'none'; $('view-end').style.display = 'none'; $('view-cards').style.display = 'block';
 }
-
-function backToSetup() {
-  document.getElementById('view-cards').style.display = 'none';
-  document.getElementById('view-end').style.display = 'none';
-  document.getElementById('view-setup').style.display = 'block';
-  init();
+function showSetupView() {
+  $('view-cards').style.display = 'none'; $('view-end').style.display = 'none'; $('view-setup').style.display = 'block';
 }
+function backToSetup() { showSetupView(); renderSetup(); checkSaved(); }
 
-// ── SHOW CARD ──
+function fitWord(el, text) { el.textContent = text; el.classList.toggle('long', text.length > 22); }
 function showCard() {
   if (!currentRound.length) { endSession(); return; }
-  const w = currentRound[0];
-  flipped = false;
-  document.getElementById('card-el').classList.remove('flipped');
+  const w = currentRound[0], m = LANGS[LANG];
+  flipped = false; $('card-el').classList.remove('flipped');
+  const mode = w._mode || 'fr';
+  $('front-lang').textContent = mode === 'fr' ? 'Français' : m.target;
+  $('back-lang').textContent  = mode === 'fr' ? m.target : 'Français';
+  fitWord($('front-word'), mode === 'fr' ? w.fr : tr(w));
+  fitWord($('back-word'),  mode === 'fr' ? tr(w) : w.fr);
 
-  const m = w._mode||'fr';
-  document.getElementById('front-lang').textContent = m==='fr'?'Français':'Darija';
-  document.getElementById('front-word').textContent = m==='fr'?w.fr:w.darija;
-  document.getElementById('back-lang').textContent  = m==='fr'?'Darija':'Français';
-  document.getElementById('back-word').textContent  = m==='fr'?w.darija:w.fr;
-
-  // progress this round
-  const doneThisRound = history.filter(h=>h.round===roundNum).length;
-  const roundSize = doneThisRound + currentRound.length;
-  const pct = roundSize ? doneThisRound/roundSize*100 : 0;
-  document.getElementById('prog-fill').style.width = pct.toFixed(0)+'%';
-  document.getElementById('prog-text').textContent = doneThisRound+'/'+roundSize;
-
-  document.getElementById('btn-prev').disabled = history.length===0;
-
-  const badge = document.getElementById('round-badge');
-  if (roundNum>1) {
-    badge.style.display='block';
-    document.getElementById('round-num').textContent=roundNum;
-    document.getElementById('round-rem').textContent=currentRound.length;
-  } else badge.style.display='none';
+  const done = history.filter(h => h.round === roundNum).length;
+  const size = done + currentRound.length;
+  $('prog-fill').style.width = (size ? done / size * 100 : 0).toFixed(0) + '%';
+  $('prog-text').textContent = done + '/' + size;
+  $('btn-prev').disabled = history.length === 0;
+  const badge = $('round-badge');
+  if (roundNum > 1) { badge.style.display = 'block'; $('round-num').textContent = roundNum; $('round-rem').textContent = currentRound.length; }
+  else badge.style.display = 'none';
 }
+function flipCard() { flipped = !flipped; $('card-el').classList.toggle('flipped', flipped); }
 
-// ── FLIP (toggle, unlimited) ──
-function flipCard() {
-  flipped = !flipped;
-  document.getElementById('card-el').classList.toggle('flipped', flipped);
-}
-
-// ── ANSWER ──
-async function answer(knew) {
+function answer(knew) {
+  if (!currentRound.length) return;
   const w = currentRound.shift();
-  history.push({word:w, knew, round:roundNum});
-  api('/api/score','POST',{id:w.id, knew});
-  if (roundNum===1 && knew) firstRoundKnew++;
-
+  history.push({ word: w, knew, round: roundNum });
+  api(`/api/${LANG}/score`, 'POST', { id: w.id, knew }).catch(()=>{});
+  if (roundNum === 1 && knew) firstRoundKnew++;
   if (!currentRound.length) {
-    const failed = history.filter(h=>h.round===roundNum && !h.knew).map(h=>h.word);
+    const failed = history.filter(h => h.round === roundNum && !h.knew).map(h => h.word);
     if (!failed.length) { endSession(); return; }
-    roundNum++; totalRounds=roundNum;
-    currentRound = failed.map(w=>({...w,_mode:cardMode(sessionMode)}));
-    saveState();
+    roundNum++; totalRounds = roundNum;
+    currentRound = failed.map(x => ({ ...x, _mode: cardMode(sessionMode) }));
   }
+  saveState();          // sauvegarde automatique à chaque réponse
   showCard();
 }
-
-// ── GO BACK ──
 function goBack() {
   if (!history.length) return;
   const last = history.pop();
-  // undo score (invert)
-  api('/api/score','POST',{id:last.word.id, knew:!last.knew});
-  if (last.round===1 && last.knew) firstRoundKnew--;
-  // if we had moved to a new round
-  if (last.round < roundNum) {
-    roundNum = last.round;
-    // the current round was the failed words of last round; put last word back at front
-    currentRound.unshift(last.word);
-  } else {
-    currentRound.unshift(last.word);
-  }
+  api(`/api/${LANG}/score`, 'POST', { id: last.word.id, knew: !last.knew }).catch(()=>{});
+  if (last.round === 1 && last.knew) firstRoundKnew--;
+  if (last.round < roundNum) { roundNum = last.round; totalRounds = Math.max(1, roundNum); currentRound = [last.word]; }
+  else currentRound.unshift(last.word);
+  saveState();
   showCard();
 }
-
-// ── END ──
 function endSession() {
   clearSave();
-  document.getElementById('view-cards').style.display='none';
-  document.getElementById('view-end').style.display='block';
-  document.getElementById('end-rounds').textContent=totalRounds;
-  document.getElementById('end-total').textContent=firstRoundTotal;
-  const pct = firstRoundTotal ? Math.round(firstRoundKnew/firstRoundTotal*100) : 0;
-  document.getElementById('end-pct').textContent=pct+'%';
-  document.getElementById('end-sub').textContent=pct===100
-    ?'Tous réussis du premier coup !'
-    :`${firstRoundKnew} / ${firstRoundTotal} réussis au 1er tour`;
+  $('view-cards').style.display = 'none'; $('view-end').style.display = 'block';
+  $('end-rounds').textContent = totalRounds;
+  $('end-total').textContent = firstRoundTotal;
+  const pct = firstRoundTotal ? Math.round(firstRoundKnew / firstRoundTotal * 100) : 0;
+  $('end-pct').textContent = pct + '%';
+  $('end-sub').textContent = pct === 100 ? 'Tous réussis du premier coup !' : `${firstRoundKnew} / ${firstRoundTotal} réussis au 1er tour`;
 }
 
-// ── KEYBOARD ──
-document.addEventListener('keydown', e=>{
-  if (['INPUT','TEXTAREA'].includes(e.target.tagName)) return;
-  if (document.getElementById('view-cards').style.display==='none') return;
-  if (e.code==='Space'){e.preventDefault();flipCard();}
-  if (e.code==='ArrowRight'){e.preventDefault();answer(true);}
-  if (e.code==='ArrowLeft'){e.preventDefault();answer(false);}
-  if (e.code==='ArrowUp'||e.code==='Backspace'){e.preventDefault();goBack();}
+document.addEventListener('keydown', e => {
+  if (['INPUT','TEXTAREA','SELECT'].includes(e.target.tagName)) return;
+  if ($('view-lang').hidden || !$('sec-session').classList.contains('active')) return;
+  if ($('view-cards').style.display === 'none') return;
+  if (e.code === 'Space')      { e.preventDefault(); flipCard(); }
+  if (e.code === 'ArrowRight') { e.preventDefault(); answer(true); }
+  if (e.code === 'ArrowLeft')  { e.preventDefault(); answer(false); }
+  if (e.code === 'ArrowUp' || e.code === 'Backspace') { e.preventDefault(); goBack(); }
 });
 
-// ── ADD ──
+/* ═══════════ AJOUT / IMPORT ═══════════ */
+function pillsHtml(set, which) {
+  return D.categories.map(c =>
+    `<button type="button" class="pill ${set.has(c.id) ? 'on' : ''}" onclick="togglePill('${which}','${c.id}')">${esc(c.label)}</button>`).join('');
+}
+function renderPills() { $('add-pills').innerHTML = pillsHtml(addCats, 'add'); $('import-pills').innerHTML = pillsHtml(importCats, 'import'); }
+function togglePill(which, id) {
+  const s = which === 'add' ? addCats : importCats;
+  s.has(id) ? s.delete(id) : s.add(id);
+  renderPills();
+}
 async function addWord() {
-  const fr=document.getElementById('inp-fr').value.trim();
-  const da=document.getElementById('inp-da').value.trim();
-  if (!fr||!da) return;
-  const w=await api('/api/words','POST',{fr,darija:da});
-  allWords.push(w);
-  document.getElementById('inp-fr').value='';
-  document.getElementById('inp-da').value='';
-  const msg=document.getElementById('add-ok');
-  msg.style.display='block';
-  setTimeout(()=>msg.style.display='none',2000);
-  document.getElementById('word-count').textContent=allWords.length+(allWords.length===1?' mot':' mots');
-  document.getElementById('total-words').textContent=allWords.length;
-  document.getElementById('start-btn').disabled=false;
-  renderList();
+  const fr = $('inp-fr').value.trim(), t = $('inp-tr').value.trim();
+  if (!fr || !t) return;
+  try {
+    const w = await api(`/api/${LANG}/words`, 'POST', { fr, tr: t, categories: [...addCats] });
+    D.words.push(w);
+  } catch (e) { return toast('Erreur : mot non ajouté'); }
+  $('inp-fr').value = ''; $('inp-tr').value = ''; $('inp-fr').focus();
+  $('add-ok').textContent = '✓ Mot ajouté !';
+  setTimeout(() => $('add-ok').textContent = '', 2000);
+  refreshAll();
 }
-document.getElementById('inp-fr').addEventListener('keydown',e=>{if(e.key==='Enter')document.getElementById('inp-da').focus();});
-document.getElementById('inp-da').addEventListener('keydown',e=>{if(e.key==='Enter')addWord();});
+$('inp-fr').addEventListener('keydown', e => { if (e.key === 'Enter') $('inp-tr').focus(); });
+$('inp-tr').addEventListener('keydown', e => { if (e.key === 'Enter') addWord(); });
 
-// ── DELETE ──
-async function deleteWord(id) {
-  await api('/api/words/'+id,'DELETE');
-  allWords=allWords.filter(w=>w.id!==id);
-  document.getElementById('word-count').textContent=allWords.length+(allWords.length===1?' mot':' mots');
-  renderList();
+async function importWords() {
+  const text = $('import-text').value;
+  if (!text.trim()) return;
+  $('import-msg').textContent = 'Import en cours…';
+  try {
+    const r = await api(`/api/${LANG}/import`, 'POST', { text, categories: [...importCats] });
+    D.words.push(...r.added);
+    $('import-msg').textContent = `✓ ${r.added.length} ajouté(s)` + (r.skipped ? ` · ${r.skipped} doublon(s) ignoré(s)` : '') + (r.invalid ? ` · ${r.invalid} ligne(s) illisible(s)` : '');
+    if (r.added.length) $('import-text').value = '';
+  } catch (e) { $('import-msg').textContent = 'Erreur pendant l\'import'; }
+  refreshAll();
 }
 
-// ── LIST ──
-function renderList() {
-  const q=(document.getElementById('search').value||'').toLowerCase();
-  const f=allWords.filter(w=>w.fr.toLowerCase().includes(q)||w.darija.toLowerCase().includes(q));
-  const el=document.getElementById('word-list');
-  if (!f.length){
-    el.innerHTML=`<div class="empty"><span>📚</span>${allWords.length?'Aucun résultat':'Aucun mot encore.<br>Ajoute ton premier mot !'}</div>`;
+/* ═══════════ DICTIONNAIRE + CATÉGORIES ═══════════ */
+function computeFiltered() {
+  const q = normJs($('search').value);
+  filtered = D.words.filter(w => {
+    if (dictFilter === 'none' && w.categories.length) return false;
+    if (dictFilter !== 'all' && dictFilter !== 'none' && !w.categories.includes(dictFilter)) return false;
+    return !q || normJs(w.fr).includes(q) || normJs(tr(w)).includes(q);
+  });
+}
+function renderDictFilters() {
+  const chip = (id, label, n) => `<button class="chip ${dictFilter === id ? 'on' : ''}" onclick="setDictFilter('${id}')">${esc(label)} <span class="n">${n}</span></button>`;
+  $('dict-filters').innerHTML =
+    chip('all', D.all_label, D.words.length) +
+    chip('none', 'Non classés', D.words.filter(w => !w.categories.length).length) +
+    D.categories.map(c => chip(c.id, c.label, D.words.filter(w => w.categories.includes(c.id)).length)).join('');
+}
+function setDictFilter(id) { dictFilter = id; renderDict(); }
+
+function rowHtml(w) {
+  const s = w.score || 0, cls = s > 0 ? 's-pos' : s < 0 ? 's-neg' : 's-neu', lbl = s > 0 ? '+' + s : '' + s;
+  const on = sel.has(w.id);
+  return `<div class="word-item ${on ? 'selected' : ''}" data-id="${w.id}">
+    ${bulk ? `<input type="checkbox" class="chk" ${on ? 'checked' : ''} tabindex="-1">` : ''}
+    <div class="wi-main">
+      <div class="wi-top">
+        <div class="wi-texts"><div class="word-fr">${esc(w.fr)}</div><div class="word-tr">${esc(tr(w))}</div></div>
+        <span class="word-score ${cls}">${lbl}</span>
+        ${bulk ? '' : '<button class="word-del" data-act="del" title="Supprimer">×</button>'}
+      </div>
+      <div class="pills">${D.categories.map(c =>
+        `<button class="pill ${w.categories.includes(c.id) ? 'on' : ''}" data-act="cat" data-cat="${c.id}">${esc(c.label)}</button>`).join('')}</div>
+    </div>
+  </div>`;
+}
+function renderDict() {
+  if (!D) return;
+  computeFiltered();
+  renderDictFilters();
+  $('dict-count').textContent = filtered.length === D.words.length ? D.words.length + ' mots' : `${filtered.length} / ${D.words.length}`;
+  shown = Math.min(PAGE, filtered.length);
+  $('word-list').classList.toggle('bulk', bulk);
+  paintList();
+  renderBulkBar();
+}
+function paintList() {
+  const el = $('word-list');
+  if (!filtered.length) {
+    el.innerHTML = `<div class="empty"><span>📚</span>${D.words.length ? 'Aucun mot ne correspond.' : 'Aucun mot pour l\'instant.<br>Ajoute-en depuis l\'onglet « Ajouter ».'}</div>`;
     return;
   }
-  el.innerHTML=f.map(w=>{
-    const s=w.score||0;
-    const cls=s>0?'s-pos':s<0?'s-neg':'s-neu';
-    const lbl=s>0?'+'+s:s===0?'0':''+s;
-    return `<div class="word-item">
-      <div class="word-item-texts"><div class="word-fr">${esc(w.fr)}</div><div class="word-da">${esc(w.darija)}</div></div>
-      <span class="word-score ${cls}">${lbl}</span>
-      <button class="word-del" onclick="deleteWord(${w.id})">×</button>
-    </div>`;
-  }).join('');
+  el.innerHTML = filtered.slice(0, shown).map(rowHtml).join('') + (shown < filtered.length ? '<div id="sentinel" style="height:1px"></div>' : '');
+  observeSentinel();
+}
+function observeSentinel() {                      // chargement progressif : rapide même avec des milliers de mots
+  if (observer) observer.disconnect();
+  const s = $('sentinel'); if (!s) return;
+  observer = new IntersectionObserver(es => {
+    if (!es[0].isIntersecting) return;
+    const from = shown; shown = Math.min(shown + PAGE, filtered.length);
+    s.insertAdjacentHTML('beforebegin', filtered.slice(from, shown).map(rowHtml).join(''));
+    if (shown >= filtered.length) { s.remove(); observer.disconnect(); }
+  }, { rootMargin: '400px' });
+  observer.observe(s);
 }
 
-function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;');}
+$('word-list').addEventListener('click', e => {
+  const row = e.target.closest('.word-item'); if (!row) return;
+  const id = +row.dataset.id, act = e.target.closest('[data-act]');
+  if (act && act.dataset.act === 'cat') return toggleWordCat(id, act.dataset.cat, act);
+  if (act && act.dataset.act === 'del') return deleteWord(id);
+  if (bulk) selectRow(id, e.shiftKey);
+});
 
-function navigate(name) {
-  document.querySelectorAll('.section').forEach(s=>s.classList.remove('active'));
-  document.querySelectorAll('.nav-btn').forEach(b=>b.classList.remove('active'));
-  document.getElementById('sec-'+name).classList.add('active');
-  document.getElementById('nav-'+name).classList.add('active');
-  if (name==='list') renderList();
+async function toggleWordCat(id, cat, btn) {
+  const w = D.words.find(x => x.id === id); if (!w) return;
+  const before = [...w.categories];
+  w.categories = before.includes(cat) ? before.filter(c => c !== cat) : [...before, cat];
+  btn.classList.toggle('on', w.categories.includes(cat));
+  renderDictFilters(); renderSetup();
+  try { await api(`/api/${LANG}/words/${id}`, 'PATCH', { categories: w.categories }); }
+  catch (e) {                                      // échec : on annule visuellement
+    w.categories = before; btn.classList.toggle('on', before.includes(cat));
+    renderDictFilters(); renderSetup(); toast('Erreur : catégorie non enregistrée');
+  }
+}
+async function deleteWord(id) {
+  const w = D.words.find(x => x.id === id);
+  if (!w || !confirm(`Supprimer « ${w.fr} » ?`)) return;
+  try { await api(`/api/${LANG}/words/${id}`, 'DELETE'); } catch (e) { return toast('Erreur : suppression impossible'); }
+  D.words = D.words.filter(x => x.id !== id); sel.delete(id);
+  refreshAll();
 }
 
-init();
+/* sélection multiple + actions groupées */
+function toggleBulk() {
+  bulk = !bulk; sel.clear(); anchorId = null;
+  $('bulk-toggle').classList.toggle('on', bulk);
+  renderDict();
+}
+function selectRow(id, shift) {
+  if (shift && anchorId !== null) {
+    const a = filtered.findIndex(w => w.id === anchorId), b = filtered.findIndex(w => w.id === id);
+    if (a >= 0 && b >= 0) for (let i = Math.min(a, b); i <= Math.max(a, b); i++) sel.add(filtered[i].id);
+  } else sel.has(id) ? sel.delete(id) : sel.add(id);
+  anchorId = id;
+  paintList(); renderBulkBar();
+}
+function selectAllFiltered() { filtered.forEach(w => sel.add(w.id)); paintList(); renderBulkBar(); }
+function clearSel() { sel.clear(); anchorId = null; paintList(); renderBulkBar(); }
+function setBulkMode(m) { bulkMode = m; renderBulkBar(); }
+function renderBulkBar() {
+  const bar = $('bulk-bar');
+  bar.hidden = !(bulk && $('sec-list').classList.contains('active'));
+  if (bar.hidden) return;
+  $('bb-count').textContent = sel.size + (sel.size > 1 ? ' sélectionnés' : ' sélectionné');
+  $('bb-add').classList.toggle('on', bulkMode === 'add');
+  $('bb-rem').classList.toggle('on', bulkMode === 'remove');
+  $('bb-cats').innerHTML = D.categories.map(c =>
+    `<button class="mini apply" ${sel.size ? '' : 'disabled'} onclick="applyBulk('${c.id}')">${esc(c.label)}</button>`).join('');
+}
+async function applyBulk(cat) {
+  if (!sel.size) return;
+  const ids = [...sel];
+  try {
+    const r = await api(`/api/${LANG}/categorize`, 'POST',
+      bulkMode === 'add' ? { ids, add: [cat] } : { ids, remove: [cat] });
+    for (const w of D.words) if (r.changed[w.id]) w.categories = r.changed[w.id];
+  } catch (e) { return toast('Erreur : classement non enregistré'); }
+  const label = D.categories.find(c => c.id === cat).label;
+  toast(`${ids.length} mot${ids.length > 1 ? 's' : ''} ${bulkMode === 'add' ? '→' : 'retiré(s) de'} ${label}`);
+  sel.clear(); anchorId = null;
+  renderDict(); renderSetup();
+}
+
+/* ═══════════ DÉMARRAGE ═══════════ */
+route();
 </script>
 </body>
 </html>

@@ -1,91 +1,329 @@
-from flask import Flask, jsonify, request, render_template, send_from_directory
-import json, os, random
-from datetime import date
+from flask import Flask, jsonify, request, render_template, send_file, abort
+import json, os, random, time, threading, unicodedata, re
 
 app = Flask(__name__)
-DATA_FILE = os.path.join(os.path.dirname(__file__), "words.json")
 
-def load():
-    if not os.path.exists(DATA_FILE):
-        return {"words": [], "settings": {"daily": 20}}
-    with open(DATA_FILE, "r", encoding="utf-8") as f:
-        return json.load(f)
+BASE_DIR = os.path.dirname(os.path.abspath(__file__))
+DATA_DIR = os.path.join(BASE_DIR, "data")
+LEGACY_FILE = os.path.join(BASE_DIR, "words.json")  # ancien fichier darija (jamais modifié)
 
-def save(data):
-    with open(DATA_FILE, "w", encoding="utf-8") as f:
+# ── Configuration des langues ─────────────────────────────────────────────
+# Chaque langue a son propre fichier, ses propres catégories et ses propres réglages.
+# "Tout" / "All" n'est pas une catégorie stockée : c'est « tous les mots, classés ou non ».
+LANGS = {
+    "darija": {
+        "name": "Darija marocain",
+        "short": "Darija",
+        "all_label": "Tout",
+        "categories": [
+            {"id": "verbs", "label": "Verbes"},
+            {"id": "vocab", "label": "Vocabulaire"},
+        ],
+    },
+    "english": {
+        "name": "Anglais",
+        "short": "English",
+        "all_label": "All",
+        "categories": [
+            {"id": "verbs", "label": "Verbs"},
+            {"id": "phrasal", "label": "Phrasal verbs"},
+            {"id": "vocab", "label": "Vocabulary"},
+        ],
+    },
+}
+
+_lock = threading.Lock()
+
+
+def lang_or_404(lang):
+    if lang not in LANGS:
+        abort(404)
+    return LANGS[lang]
+
+
+def path_for(lang):
+    return os.path.join(DATA_DIR, f"{lang}.json")
+
+
+def cat_ids(lang):
+    return {c["id"] for c in LANGS[lang]["categories"]}
+
+
+def clean_cats(lang, cats):
+    """Ne garde que les catégories valides de CETTE langue (sans doublons)."""
+    valid = cat_ids(lang)
+    out = []
+    for c in cats or []:
+        if c in valid and c not in out:
+            out.append(c)
+    return out
+
+
+def empty_data():
+    return {"words": [], "settings": {"daily": 20}}
+
+
+def migrate_legacy():
+    """Premier lancement : words.json -> data/darija.json (aucun mot perdu, scores conservés)."""
+    with open(LEGACY_FILE, "r", encoding="utf-8") as f:
+        old = json.load(f)
+    words = []
+    for w in old.get("words", []):
+        words.append({
+            "id": w["id"],
+            "fr": w["fr"],
+            "tr": w.get("tr", w.get("darija", "")),
+            "score": w.get("score", 0),
+            "categories": clean_cats("darija", w.get("categories", [])),
+        })
+    return {"words": words, "settings": old.get("settings", {"daily": 20})}
+
+
+def load(lang):
+    p = path_for(lang)
+    if not os.path.exists(p):
+        os.makedirs(DATA_DIR, exist_ok=True)
+        if lang == "darija" and os.path.exists(LEGACY_FILE):
+            data = migrate_legacy()
+        else:
+            data = empty_data()
+        save(lang, data)
+        return data
+    with open(p, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    data.setdefault("words", [])
+    data.setdefault("settings", {"daily": 20})
+    for w in data["words"]:
+        w.setdefault("categories", [])
+        w.setdefault("score", 0)
+    return data
+
+
+def save(lang, data):
+    """Écriture atomique : le fichier n'est jamais laissé à moitié écrit."""
+    os.makedirs(DATA_DIR, exist_ok=True)
+    p = path_for(lang)
+    tmp = p + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
         json.dump(data, f, ensure_ascii=False, indent=2)
+        f.flush()
+        os.fsync(f.fileno())
+    os.replace(tmp, p)
 
+
+def new_id(words):
+    return max([w["id"] for w in words] + [int(time.time() * 1000)]) + 1
+
+
+def norm(s):
+    s = unicodedata.normalize("NFD", s.lower().strip())
+    s = "".join(c for c in s if unicodedata.category(c) != "Mn")
+    return re.sub(r"\s+", " ", s)
+
+
+def payload(lang, data):
+    cfg = LANGS[lang]
+    return {
+        "lang": lang,
+        "name": cfg["name"],
+        "short": cfg["short"],
+        "all_label": cfg["all_label"],
+        "categories": cfg["categories"],
+        "words": data["words"],
+        "settings": data["settings"],
+    }
+
+
+# ── Pages ────────────────────────────────────────────────────────────────
 @app.route("/")
 def index():
     return render_template("index.html")
 
-@app.route("/api/words", methods=["GET"])
-def get_words():
-    return jsonify(load())
 
-@app.route("/api/words", methods=["POST"])
-def add_word():
-    body = request.json
-    data = load()
-    word = {
-        "id": int(__import__("time").time() * 1000),
-        "fr": body["fr"].strip(),
-        "darija": body["darija"].strip(),
-        "score": 0
-    }
-    data["words"].append(word)
-    save(data)
+# ── API (une série de routes par langue) ─────────────────────────────────
+@app.route("/api/<lang>/words", methods=["GET"])
+def get_words(lang):
+    lang_or_404(lang)
+    with _lock:
+        return jsonify(payload(lang, load(lang)))
+
+
+@app.route("/api/<lang>/words", methods=["POST"])
+def add_word(lang):
+    lang_or_404(lang)
+    body = request.json or {}
+    fr, tr = (body.get("fr") or "").strip(), (body.get("tr") or "").strip()
+    if not fr or not tr:
+        return jsonify({"error": "fr et tr requis"}), 400
+    with _lock:
+        data = load(lang)
+        word = {
+            "id": new_id(data["words"]),
+            "fr": fr,
+            "tr": tr,
+            "score": 0,
+            "categories": clean_cats(lang, body.get("categories")),
+        }
+        data["words"].append(word)
+        save(lang, data)
     return jsonify(word), 201
 
-@app.route("/api/words/<int:wid>", methods=["DELETE"])
-def delete_word(wid):
-    data = load()
-    data["words"] = [w for w in data["words"] if w["id"] != wid]
-    save(data)
+
+@app.route("/api/<lang>/words/<int:wid>", methods=["PATCH"])
+def patch_word(lang, wid):
+    lang_or_404(lang)
+    body = request.json or {}
+    with _lock:
+        data = load(lang)
+        for w in data["words"]:
+            if w["id"] == wid:
+                if "categories" in body:
+                    w["categories"] = clean_cats(lang, body["categories"])
+                if body.get("fr", "").strip():
+                    w["fr"] = body["fr"].strip()
+                if body.get("tr", "").strip():
+                    w["tr"] = body["tr"].strip()
+                save(lang, data)
+                return jsonify(w)
+    return jsonify({"error": "introuvable"}), 404
+
+
+@app.route("/api/<lang>/words/<int:wid>", methods=["DELETE"])
+def delete_word(lang, wid):
+    lang_or_404(lang)
+    with _lock:
+        data = load(lang)
+        data["words"] = [w for w in data["words"] if w["id"] != wid]
+        save(lang, data)
     return jsonify({"ok": True})
 
-@app.route("/api/session", methods=["POST"])
-def get_session():
-    body = request.json
-    count = int(body.get("count", 20))
-    data = load()
-    words = data["words"]
-    if not words:
-        return jsonify([])
-    sample = random.sample(words, min(count, len(words)))
-    return jsonify(sample)
 
-@app.route("/api/score", methods=["POST"])
-def update_score():
-    body = request.json
-    data = load()
-    for w in data["words"]:
-        if w["id"] == body["id"]:
-            w["score"] = w.get("score", 0) + (1 if body["knew"] else -1)
-            break
-    save(data)
+@app.route("/api/<lang>/categorize", methods=["POST"])
+def categorize(lang):
+    """Classement en masse : ajoute et/ou retire des catégories sur plusieurs mots d'un coup."""
+    lang_or_404(lang)
+    body = request.json or {}
+    ids = set(body.get("ids", []))
+    add = clean_cats(lang, body.get("add"))
+    remove = set(clean_cats(lang, body.get("remove")))
+    changed = {}
+    with _lock:
+        data = load(lang)
+        for w in data["words"]:
+            if w["id"] in ids:
+                cats = [c for c in w["categories"] if c not in remove]
+                for c in add:
+                    if c not in cats:
+                        cats.append(c)
+                if cats != w["categories"]:
+                    w["categories"] = cats
+                changed[w["id"]] = cats
+        save(lang, data)
+    return jsonify({"changed": changed})
+
+
+@app.route("/api/<lang>/import", methods=["POST"])
+def import_words(lang):
+    """Collage de lignes « français <TAB> traduction » (ou « français ; traduction »)."""
+    lang_or_404(lang)
+    body = request.json or {}
+    cats = clean_cats(lang, body.get("categories"))
+    added, skipped, invalid = [], 0, 0
+    with _lock:
+        data = load(lang)
+        known = {(norm(w["fr"]), norm(w["tr"])) for w in data["words"]}
+        for line in (body.get("text") or "").splitlines():
+            line = line.strip()
+            if not line:
+                continue
+            sep = "\t" if "\t" in line else (";" if ";" in line else None)
+            if not sep:
+                invalid += 1
+                continue
+            fr, tr = [x.strip() for x in line.split(sep, 1)]
+            if not fr or not tr:
+                invalid += 1
+                continue
+            key = (norm(fr), norm(tr))
+            if key in known:
+                skipped += 1
+                continue
+            known.add(key)
+            w = {"id": new_id(data["words"]), "fr": fr, "tr": tr, "score": 0, "categories": list(cats)}
+            data["words"].append(w)
+            added.append(w)
+        save(lang, data)
+    return jsonify({"added": added, "skipped": skipped, "invalid": invalid})
+
+
+@app.route("/api/<lang>/session", methods=["POST"])
+def get_session(lang):
+    """Tire au hasard parmi les mots des catégories choisies. 'all' = tous les mots."""
+    lang_or_404(lang)
+    body = request.json or {}
+    count = max(1, min(100, int(body.get("count", 20))))
+    wanted = [c for c in body.get("categories", ["all"])]
+    with _lock:
+        words = load(lang)["words"]
+    if "all" in wanted or not wanted:
+        pool = words
+    else:
+        wanted = set(clean_cats(lang, wanted))
+        pool = [w for w in words if wanted & set(w.get("categories", []))]
+    sample = random.sample(pool, min(count, len(pool)))
+    return jsonify({"words": sample, "pool": len(pool)})
+
+
+@app.route("/api/<lang>/score", methods=["POST"])
+def update_score(lang):
+    lang_or_404(lang)
+    body = request.json or {}
+    with _lock:
+        data = load(lang)
+        for w in data["words"]:
+            if w["id"] == body.get("id"):
+                w["score"] = w.get("score", 0) + (1 if body.get("knew") else -1)
+                break
+        save(lang, data)
     return jsonify({"ok": True})
 
-@app.route("/api/settings", methods=["POST"])
-def update_settings():
-    body = request.json
-    data = load()
-    data["settings"].update(body)
-    save(data)
+
+@app.route("/api/<lang>/settings", methods=["POST"])
+def update_settings(lang):
+    lang_or_404(lang)
+    body = request.json or {}
+    with _lock:
+        data = load(lang)
+        if "daily" in body:
+            data["settings"]["daily"] = max(1, min(100, int(body["daily"])))
+        save(lang, data)
     return jsonify(data["settings"])
+
+
+@app.route("/api/<lang>/export")
+def export(lang):
+    """Télécharge le fichier de données de la langue (pratique pour le mettre sur GitHub)."""
+    lang_or_404(lang)
+    with _lock:
+        load(lang)
+    return send_file(path_for(lang), as_attachment=True, download_name=f"{lang}.json")
+
 
 if __name__ == "__main__":
     import socket
-    hostname = socket.gethostname()
     try:
-        local_ip = socket.gethostbyname(hostname)
-    except:
+        local_ip = socket.gethostbyname(socket.gethostname())
+    except Exception:
         local_ip = "127.0.0.1"
-    print("\n" + "="*50)
-    print("  Application Darija démarrée !")
-    print("="*50)
-    print(f"  Ordinateur : http://localhost:5000")
+    print("\n" + "=" * 50)
+    print("  Application de flashcards démarrée !")
+    print("=" * 50)
+    print("  Ordinateur : http://localhost:5000")
     print(f"  Téléphone  : http://{local_ip}:5000")
     print("  (Ton téléphone doit être sur le même Wi-Fi)")
-    print("="*50 + "\n")
+    print("=" * 50)
+    if not os.path.exists(path_for("darija")) and not os.path.exists(LEGACY_FILE):
+        print("  ATTENTION : aucun dictionnaire darija trouvé (ni data/darija.json ni words.json).")
+        print("  Copie ton words.json à côté de app.py pour récupérer tes mots.")
+    print()
     app.run(host="0.0.0.0", port=5000, debug=False)

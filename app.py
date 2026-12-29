@@ -1,10 +1,10 @@
 from flask import Flask, jsonify, request, render_template, send_file, abort
-import json, os, random, time, threading, unicodedata, re
+import json, os, random, time, threading, unicodedata, re, hashlib, shutil, datetime
 
 app = Flask(__name__)
 
 BASE_DIR = os.path.dirname(os.path.abspath(__file__))
-DATA_DIR = os.path.join(BASE_DIR, "data")
+DATA_DIR = os.environ.get("DATA_DIR", os.path.join(BASE_DIR, "data"))
 LEGACY_FILE = os.path.join(BASE_DIR, "words.json")  # ancien fichier darija (jamais modifié)
 
 # ── Configuration des langues ─────────────────────────────────────────────
@@ -79,23 +79,130 @@ def migrate_legacy():
     return {"words": words, "settings": old.get("settings", {"daily": 20})}
 
 
+def migrate_source(source):
+    """Convert a categorized export into the canonical darija data shape."""
+    words = []
+    for w in source.get("words", []):
+        words.append({
+            "id": w["id"],
+            "fr": w["fr"],
+            "tr": w.get("tr", w.get("darija", "")),
+            "score": w.get("score", 0),
+            "categories": clean_cats("darija", w.get("categories", [])),
+        })
+    return {"words": words, "settings": source.get("settings", {"daily": 20})}
+
+
+def category_source():
+    """Optional categorized export next to app.py; BASE_DIR works regardless of cwd."""
+    for name in ("darija-categories.json", "darija.json", "words.json"):
+        candidate = os.path.join(BASE_DIR, name)
+        if os.path.isfile(candidate):
+            try:
+                with open(candidate, "r", encoding="utf-8") as f:
+                    source = json.load(f)
+                if any(clean_cats("darija", w.get("categories", [])) for w in source.get("words", [])):
+                    return candidate, source
+            except (OSError, ValueError, TypeError):
+                continue
+    return None, None
+
+
+def apply_darija_categories(data):
+    """Overlay only categories from the supplied export; keep words, scores, settings and progress."""
+    source_path, source = category_source()
+    if not source_path:
+        return False
+    with open(source_path, "rb") as f:
+        fingerprint = hashlib.sha256(f.read()).hexdigest()
+    marker_path = os.path.join(DATA_DIR, ".darija-categories-applied.json")
+    try:
+        with open(marker_path, "r", encoding="utf-8") as f:
+            if json.load(f).get("sha256") == fingerprint:
+                return False
+    except (OSError, ValueError, TypeError):
+        pass
+
+    # Match by stable id first, then by normalized French/transliteration pair.
+    by_id, by_pair = {}, {}
+    for w in source.get("words", []):
+        cats = clean_cats("darija", w.get("categories", []))
+        if not cats:
+            continue
+        if w.get("id") is not None:
+            by_id[str(w["id"])] = cats
+        fr, tr = w.get("fr", ""), w.get("tr", w.get("darija", ""))
+        if fr and tr:
+            by_pair[(norm(str(fr)), norm(str(tr)))] = cats
+
+    changed = False
+    matched = 0
+    existing_ids = {str(w.get("id")) for w in data["words"]}
+    # Add words present in the export but absent from an existing deployment's
+    # data file. Existing records are never replaced, so server-side scores and
+    # edits remain intact; new records keep their exported IDs, text and score.
+    for source_word in source.get("words", []):
+        if str(source_word.get("id")) not in existing_ids:
+            added = dict(source_word)
+            added["categories"] = clean_cats("darija", source_word.get("categories", []))
+            data["words"].append(added)
+            existing_ids.add(str(source_word.get("id")))
+            changed = True
+    for w in data["words"]:
+        cats = by_id.get(str(w.get("id")))
+        if cats is None:
+            cats = by_pair.get((norm(str(w.get("fr", ""))), norm(str(w.get("tr", w.get("darija", ""))))))
+        if cats:
+            matched += 1
+            merged = list(w.get("categories", []))
+            for cat in cats:
+                if cat not in merged:
+                    merged.append(cat)
+            if merged != w.get("categories", []):
+                w["categories"] = merged
+                changed = True
+
+    if changed:
+        stamp = datetime.datetime.now().strftime("%Y%m%d-%H%M%S")
+        target = path_for("darija")
+        backup = target + ".pre-categories-" + stamp + ".bak"
+        shutil.copy2(target, backup)
+        save("darija", data)
+    os.makedirs(DATA_DIR, exist_ok=True)
+    marker_tmp = marker_path + ".tmp"
+    with open(marker_tmp, "w", encoding="utf-8") as f:
+        json.dump({"sha256": fingerprint, "source": os.path.basename(source_path), "matched": matched}, f)
+    os.replace(marker_tmp, marker_path)
+    return changed
+
+
 def load(lang):
     p = path_for(lang)
     if not os.path.exists(p):
         os.makedirs(DATA_DIR, exist_ok=True)
-        if lang == "darija" and os.path.exists(LEGACY_FILE):
-            data = migrate_legacy()
+        if lang == "darija":
+            # Prefer the categorized export: it may be newer than a legacy words.json,
+            # and carries the stable IDs, categories, and latest exported scores.
+            source_path, source = category_source()
+            if source_path:
+                data = migrate_source(source)
+            elif os.path.exists(LEGACY_FILE):
+                data = migrate_legacy()
+            else:
+                data = empty_data()
         else:
             data = empty_data()
         save(lang, data)
-        return data
-    with open(p, "r", encoding="utf-8") as f:
-        data = json.load(f)
+    else:
+        with open(p, "r", encoding="utf-8") as f:
+            data = json.load(f)
     data.setdefault("words", [])
     data.setdefault("settings", {"daily": 20})
     for w in data["words"]:
         w.setdefault("categories", [])
         w.setdefault("score", 0)
+    if lang == "darija":
+        apply_darija_categories(data)
     return data
 
 
@@ -326,4 +433,4 @@ if __name__ == "__main__":
         print("  ATTENTION : aucun dictionnaire darija trouvé (ni data/darija.json ni words.json).")
         print("  Copie ton words.json à côté de app.py pour récupérer tes mots.")
     print()
-    app.run(host="0.0.0.0", port=5000, debug=False)
+    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", "5000")), debug=False)

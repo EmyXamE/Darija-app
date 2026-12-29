@@ -1,0 +1,8008 @@
+{
+  "words": [
+    {
+      "id": 1776698727655,
+      "fr": "Dans / En",
+      "tr": "F",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727656,
+      "fr": "En compagnie de",
+      "tr": "M3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727657,
+      "fr": "Au moyen de",
+      "tr": "B",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727658,
+      "fr": "Sur / Contre",
+      "tr": "3lâ",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727659,
+      "fr": "De / Par",
+      "tr": "Men",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727660,
+      "fr": "A / Pour",
+      "tr": "L",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727661,
+      "fr": "Chez",
+      "tr": "3end",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727662,
+      "fr": "De",
+      "tr": "Dyal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727663,
+      "fr": "Entre",
+      "tr": "Bîn / tfedl",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727664,
+      "fr": "Derrière",
+      "tr": "Mura",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727665,
+      "fr": "Devant",
+      "tr": "Qeddam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727666,
+      "fr": "Au milieu",
+      "tr": "F wessat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727667,
+      "fr": "Près de / A coté de",
+      "tr": "7da",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727668,
+      "fr": "au-dessus",
+      "tr": "Fuq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727669,
+      "fr": "Au-dessous",
+      "tr": "Te7t",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727670,
+      "fr": "En face de",
+      "tr": "9bâlt / Mqâbel m3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727671,
+      "fr": "Au lieu de",
+      "tr": "F 3ewd / F blâst",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727672,
+      "fr": "Sans",
+      "tr": "Blâ",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727673,
+      "fr": "Gare",
+      "tr": "Lma7etta",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727674,
+      "fr": "Poser",
+      "tr": "7tt",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698727675,
+      "fr": "Mur",
+      "tr": "l7it",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727676,
+      "fr": "Expérience",
+      "tr": "ttajriba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727677,
+      "fr": "Ustensiles",
+      "tr": "lmmâ3n",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727678,
+      "fr": "Matelas",
+      "tr": "lfrash",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727679,
+      "fr": "Pieds",
+      "tr": "rjel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727680,
+      "fr": "Mer",
+      "tr": "lb7ar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727681,
+      "fr": "Sortie",
+      "tr": "kherja",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727682,
+      "fr": "Lit",
+      "tr": "nnamousia",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727683,
+      "fr": "sac (grand)",
+      "tr": "shshkâra",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727684,
+      "fr": "énerver /s'énerver",
+      "tr": "3esseb / T3esseb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698727685,
+      "fr": "tapis",
+      "tr": "zzerbia",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727686,
+      "fr": "ailleurs",
+      "tr": "F blâsa ukhrâ",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727687,
+      "fr": "Là",
+      "tr": "Temmâ-k",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727688,
+      "fr": "Là-bas",
+      "tr": "l7î7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727689,
+      "fr": "N'importe où",
+      "tr": "Fîn mma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727690,
+      "fr": "Partout",
+      "tr": "F kulla blâsa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727691,
+      "fr": "Plus (+)",
+      "tr": "Kter",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727692,
+      "fr": "Moins",
+      "tr": "Qell",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727693,
+      "fr": "à peu près",
+      "tr": "Taqrîban",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727695,
+      "fr": "(tu as changé) complétement",
+      "tr": "(ma fhemtch) belmerra",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727698,
+      "fr": "(Je suis d'accord) entièrement",
+      "tr": "(Nsit lmochkil) belkull",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727700,
+      "fr": "Comme ceci",
+      "tr": "Hakka / Hakda",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727701,
+      "fr": "Comme cela",
+      "tr": "hakkak /hakdak",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727702,
+      "fr": "Ensemble",
+      "tr": "Kullnâ / Jmî3 / Mejmou3nin",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727703,
+      "fr": "Exprès",
+      "tr": "Bel3âni",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727704,
+      "fr": "Doucement",
+      "tr": "Beshwiyya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727705,
+      "fr": "Vite / Rapidement",
+      "tr": "Bezzerba / Fisa3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727706,
+      "fr": "Sérieusement",
+      "tr": "Bennîyya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727707,
+      "fr": "en vérité",
+      "tr": "Bel7eqq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727708,
+      "fr": "à l'envers",
+      "tr": "Belmeqlub",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727709,
+      "fr": "Surtout",
+      "tr": "Belkhusus / khoSouSan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727710,
+      "fr": "De force / forcément",
+      "tr": "Bessif",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727711,
+      "fr": "Politesse / bon comportement",
+      "tr": "l2âdâb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727712,
+      "fr": "Joie / plaisir",
+      "tr": "lfer7a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727713,
+      "fr": "La loi",
+      "tr": "lqânun",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727714,
+      "fr": "Infirmière",
+      "tr": "firmia",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727715,
+      "fr": "avocat",
+      "tr": "mo7ami",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727716,
+      "fr": "mécanicien",
+      "tr": "mikaniciene",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727717,
+      "fr": "coiffeur / coiffeuse",
+      "tr": "Halaq / coifoura",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727718,
+      "fr": "etudiant",
+      "tr": "tilmid",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727719,
+      "fr": "artiste",
+      "tr": "fenan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727720,
+      "fr": "chanteuse",
+      "tr": "moghniya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727721,
+      "fr": "acteur",
+      "tr": "momtil(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727722,
+      "fr": "conducteur",
+      "tr": "chifor",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727723,
+      "fr": "policier",
+      "tr": "bolici",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727724,
+      "fr": "pompier",
+      "tr": "bombi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727725,
+      "fr": "professeur(e)",
+      "tr": "mo3alim(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727726,
+      "fr": "secretaire",
+      "tr": "sokritir(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727727,
+      "fr": "boucher",
+      "tr": "gezar(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727728,
+      "fr": "directeur",
+      "tr": "modir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727729,
+      "fr": "ingénieur",
+      "tr": "mohindiz",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727730,
+      "fr": "paysan",
+      "tr": "fla7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727731,
+      "fr": "journaliste",
+      "tr": "sa7afi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727732,
+      "fr": "juge",
+      "tr": "9adi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727733,
+      "fr": "ambassadeur",
+      "tr": "safir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727734,
+      "fr": "procureur",
+      "tr": "wakil",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727735,
+      "fr": "peintre",
+      "tr": "sebagh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727736,
+      "fr": "dessinateur",
+      "tr": "rssam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727737,
+      "fr": "couturier",
+      "tr": "khiyat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727738,
+      "fr": "plombier",
+      "tr": "plombi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727739,
+      "fr": "employé",
+      "tr": "mowdaf",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727740,
+      "fr": "artisan",
+      "tr": "7rayfi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727741,
+      "fr": "poissonier",
+      "tr": "moul 7out",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727742,
+      "fr": "conducteur taxi",
+      "tr": "moul taxi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727743,
+      "fr": "carreleur",
+      "tr": "jlayji",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727744,
+      "fr": "vendeur poulet",
+      "tr": "moul djaj",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727745,
+      "fr": "marchand de legume",
+      "tr": "khedar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727746,
+      "fr": "étudiant / étudiants",
+      "tr": "tilmid / talamide",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727747,
+      "fr": "les études",
+      "tr": "9raya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727748,
+      "fr": "cartable / cartables",
+      "tr": "chekara /ckayar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727749,
+      "fr": "craie",
+      "tr": "tabachir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727750,
+      "fr": "mathématiques",
+      "tr": "ryadiat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727751,
+      "fr": "cours",
+      "tr": "dars",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727752,
+      "fr": "examen",
+      "tr": "mti7an",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727753,
+      "fr": "science",
+      "tr": "l3ilm",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727754,
+      "fr": "livre / livres",
+      "tr": "kitab / ktouba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727755,
+      "fr": "classe / classes",
+      "tr": "9issem / A9ssem",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727756,
+      "fr": "lycée",
+      "tr": "tanawi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727757,
+      "fr": "université",
+      "tr": "jami3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727758,
+      "fr": "diplome",
+      "tr": "diplome",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727759,
+      "fr": "compter",
+      "tr": "7ssab / 3edd",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698727760,
+      "fr": "crayon / crayons",
+      "tr": "9alam / A9lam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727761,
+      "fr": "stylo",
+      "tr": "stilo",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727762,
+      "fr": "règle",
+      "tr": "misstara",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727763,
+      "fr": "gomme",
+      "tr": "mim7at / gouma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727764,
+      "fr": "vacances",
+      "tr": "3otla",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727765,
+      "fr": "question",
+      "tr": "soual",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727766,
+      "fr": "réponse",
+      "tr": "jawab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727767,
+      "fr": "longueur",
+      "tr": "tola",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727768,
+      "fr": "largeur",
+      "tr": "3ard",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727769,
+      "fr": "ciseaux",
+      "tr": "m9ass",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727770,
+      "fr": "absence",
+      "tr": "lghayb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727771,
+      "fr": "bac",
+      "tr": "lbac",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727772,
+      "fr": "cahier",
+      "tr": "daftr / dfatr",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727773,
+      "fr": "devoirs / exercices",
+      "tr": "tamarin",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727774,
+      "fr": "école primaire",
+      "tr": "ibtida2i",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727775,
+      "fr": "collège",
+      "tr": "i3dadi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727776,
+      "fr": "salé",
+      "tr": "mele7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727777,
+      "fr": "sale",
+      "tr": "mosskh(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727778,
+      "fr": "je ne supporte pas (expression)",
+      "tr": "makan7malch",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727779,
+      "fr": "feuille / feuilles",
+      "tr": "war9a / wara9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727780,
+      "fr": "groupe / groupes",
+      "tr": "fawj / afwaj",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727781,
+      "fr": "les professeurs",
+      "tr": "assasside",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727782,
+      "fr": "crayons de couleurs",
+      "tr": "moulawanat / a9lem moulawana",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727783,
+      "fr": "Arbre",
+      "tr": "chajra",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727784,
+      "fr": "herbes",
+      "tr": "rbi3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727785,
+      "fr": "fleur",
+      "tr": "lward",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727786,
+      "fr": "ciel",
+      "tr": "ssma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727787,
+      "fr": "soleil",
+      "tr": "chamch",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727788,
+      "fr": "vent",
+      "tr": "ri7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727789,
+      "fr": "beau temps",
+      "tr": "lwa9t zwin",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727790,
+      "fr": "pluie",
+      "tr": "chta",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727791,
+      "fr": "le temps",
+      "tr": "ljouw",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727792,
+      "fr": "nuage",
+      "tr": "lghyoum",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727793,
+      "fr": "campagne",
+      "tr": "3robiya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727794,
+      "fr": "montagne",
+      "tr": "jbel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727795,
+      "fr": "fleuve",
+      "tr": "oued",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727796,
+      "fr": "pierres",
+      "tr": "7jar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727797,
+      "fr": "champignons",
+      "tr": "fougi3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727798,
+      "fr": "terre",
+      "tr": "trab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727799,
+      "fr": "sable",
+      "tr": "remla",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727800,
+      "fr": "lune",
+      "tr": "9amar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727801,
+      "fr": "étoile / étoiles",
+      "tr": "nejma / noujoum",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727802,
+      "fr": "vagues",
+      "tr": "mouja",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727803,
+      "fr": "neige",
+      "tr": "telj",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727804,
+      "fr": "cailloux",
+      "tr": "la7jar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727805,
+      "fr": "serviette",
+      "tr": "fota",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727806,
+      "fr": "j'ai chaud",
+      "tr": "fiya sahd",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727807,
+      "fr": "canicule",
+      "tr": "7arara",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727808,
+      "fr": "été",
+      "tr": "sseff",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727809,
+      "fr": "Appartement",
+      "tr": "bartma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727810,
+      "fr": "fauteuil",
+      "tr": "foteuil",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727811,
+      "fr": "miroir",
+      "tr": "mraya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727812,
+      "fr": "cuisine",
+      "tr": "kouzina",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727813,
+      "fr": "salle de bain",
+      "tr": "doch",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727814,
+      "fr": "chambre",
+      "tr": "bit dial n3ass",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727815,
+      "fr": "toilette",
+      "tr": "toilet / lcabina",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727816,
+      "fr": "papier toilette",
+      "tr": "papier hygiénique",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727817,
+      "fr": "armoire(s)",
+      "tr": "mariyo / mariyowat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727818,
+      "fr": "lumière",
+      "tr": "do",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727819,
+      "fr": "lavabo",
+      "tr": "lavabo",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727820,
+      "fr": "lave linge",
+      "tr": "makina dsabone",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727821,
+      "fr": "frigo",
+      "tr": "telaja",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727822,
+      "fr": "robinet",
+      "tr": "robini",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727823,
+      "fr": "balcon",
+      "tr": "lbalco",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727824,
+      "fr": "fenetre",
+      "tr": "charjem",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727825,
+      "fr": "batiment",
+      "tr": "3imara",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727826,
+      "fr": "poubelle",
+      "tr": "taro dzbel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727827,
+      "fr": "oreiller(s)",
+      "tr": "mkhadda / mkhedd",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727828,
+      "fr": "lampe",
+      "tr": "bola",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727829,
+      "fr": "drap(s)",
+      "tr": "izar / izor",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727830,
+      "fr": "rideau(x)",
+      "tr": "khamia / khamiat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727831,
+      "fr": "clé(s)",
+      "tr": "sarout / swert",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727832,
+      "fr": "table(s)",
+      "tr": "tabla / twabel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727833,
+      "fr": "chaise(s)",
+      "tr": "koursi / krasa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727834,
+      "fr": "tiroir",
+      "tr": "manjar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727835,
+      "fr": "escalier",
+      "tr": "droj",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727836,
+      "fr": "femme / pluriel",
+      "tr": "mra / 3yalat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727837,
+      "fr": "homme / pluriel",
+      "tr": "rajel / rjal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727838,
+      "fr": "visage / mon visage",
+      "tr": "ouwjeh / woujhi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727839,
+      "fr": "oreille / pluriel",
+      "tr": "wden / oudnine",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727840,
+      "fr": "bouche",
+      "tr": "fom",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727841,
+      "fr": "lèvre / pluriel",
+      "tr": "chwareb / chwarbek",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727842,
+      "fr": "nez",
+      "tr": "nif",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727843,
+      "fr": "oeil / yeux",
+      "tr": "3ain / 3inine",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727844,
+      "fr": "front",
+      "tr": "jebha",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727845,
+      "fr": "cou",
+      "tr": "3ank",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727846,
+      "fr": "corps",
+      "tr": "lidat / jism",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727847,
+      "fr": "jambe",
+      "tr": "rjel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727848,
+      "fr": "pied / pieds",
+      "tr": "rjeline / rjel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727849,
+      "fr": "bras",
+      "tr": "dre3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727850,
+      "fr": "mains",
+      "tr": "yedd / yeedine",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727851,
+      "fr": "cuisses",
+      "tr": "fkhad",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727852,
+      "fr": "genoux",
+      "tr": "rokba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727853,
+      "fr": "ventre",
+      "tr": "kerch",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727854,
+      "fr": "estomac",
+      "tr": "ma3ida",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727855,
+      "fr": "foie",
+      "tr": "kebda",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727856,
+      "fr": "poumon",
+      "tr": "riya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727857,
+      "fr": "rein",
+      "tr": "klawi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727858,
+      "fr": "os",
+      "tr": "3dam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727859,
+      "fr": "peau",
+      "tr": "jeld",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727860,
+      "fr": "barbe",
+      "tr": "la7ya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727861,
+      "fr": "sourcil / sourcils",
+      "tr": "7ajab / 7ajban",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727862,
+      "fr": "joue",
+      "tr": "7enk",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727863,
+      "fr": "ongle",
+      "tr": "dfar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727864,
+      "fr": "doigt",
+      "tr": "sba3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727865,
+      "fr": "langue",
+      "tr": "lssan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727866,
+      "fr": "dent",
+      "tr": "snane",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727867,
+      "fr": "epaule",
+      "tr": "ktaf",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727868,
+      "fr": "dos",
+      "tr": "dhar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727869,
+      "fr": "cerveau",
+      "tr": "lmokh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727870,
+      "fr": "veine / veines",
+      "tr": "3arq / 3roq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727871,
+      "fr": "roter",
+      "tr": "tgara3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698727872,
+      "fr": "ronfler",
+      "tr": "chkhor",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698727873,
+      "fr": "côte",
+      "tr": "dal3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727874,
+      "fr": "coude",
+      "tr": "marfa9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727875,
+      "fr": "poitrine",
+      "tr": "seder",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727876,
+      "fr": "cils",
+      "tr": "chfar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727877,
+      "fr": "aisselle",
+      "tr": "lbat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727878,
+      "fr": "amygdale",
+      "tr": "7laqem",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727879,
+      "fr": "gorge",
+      "tr": "7elq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727880,
+      "fr": "menton",
+      "tr": "d9an",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727881,
+      "fr": "fruits",
+      "tr": "lfawaki / dissir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727882,
+      "fr": "oignon",
+      "tr": "bessla",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727883,
+      "fr": "tomate",
+      "tr": "matecha",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727884,
+      "fr": "petit poids",
+      "tr": "jelbana",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727885,
+      "fr": "carotte",
+      "tr": "khizo",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727886,
+      "fr": "ail",
+      "tr": "touma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727887,
+      "fr": "poivrons",
+      "tr": "felfla",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727888,
+      "fr": "haricot",
+      "tr": "loubia",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727889,
+      "fr": "pois chiche",
+      "tr": "7amos",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727890,
+      "fr": "maïs",
+      "tr": "dra / lkbal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727891,
+      "fr": "courgette / courge",
+      "tr": "gar3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727892,
+      "fr": "betterave",
+      "tr": "barba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727893,
+      "fr": "pomme",
+      "tr": "tefa7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727894,
+      "fr": "poire",
+      "tr": "bou3wid",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727895,
+      "fr": "figue",
+      "tr": "kermoss",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727896,
+      "fr": "orange",
+      "tr": "litchin / limoun",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727897,
+      "fr": "citron",
+      "tr": "7amed / limoun",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727898,
+      "fr": "melon",
+      "tr": "batekh / swihela",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727899,
+      "fr": "abricot",
+      "tr": "mechmech",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727900,
+      "fr": "peche",
+      "tr": "khokh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727901,
+      "fr": "banane",
+      "tr": "banana",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727902,
+      "fr": "date",
+      "tr": "tmar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727903,
+      "fr": "lentille",
+      "tr": "3dess",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727904,
+      "fr": "amande",
+      "tr": "louz",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727905,
+      "fr": "fraise",
+      "tr": "friz",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727906,
+      "fr": "pruneaux",
+      "tr": "barqoq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727907,
+      "fr": "raisin",
+      "tr": "3neb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727908,
+      "fr": "ouvert",
+      "tr": "me7loul",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727909,
+      "fr": "la peur",
+      "tr": "lkhel3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727910,
+      "fr": "assoiffé(e)",
+      "tr": "3atachan(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727911,
+      "fr": "calme",
+      "tr": "mhadn(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727912,
+      "fr": "cassé(e)",
+      "tr": "meheress(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727913,
+      "fr": "court(e)",
+      "tr": "9ssir(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727914,
+      "fr": "habitué(e)",
+      "tr": "mwoulef / mwoulfa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727915,
+      "fr": "clair (propos clair)",
+      "tr": "Wade7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727916,
+      "fr": "large",
+      "tr": "3rid(a) / wass3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727917,
+      "fr": "léger (rapide)",
+      "tr": "khfif(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727918,
+      "fr": "éducation",
+      "tr": "tarbia",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727919,
+      "fr": "affaires (vêtements)",
+      "tr": "7wayej",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727920,
+      "fr": "misère / galère",
+      "tr": "l3adab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727921,
+      "fr": "dur",
+      "tr": "9asse7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727922,
+      "fr": "difficile / qlq de dur",
+      "tr": "s3ib(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727923,
+      "fr": "vrai / faux",
+      "tr": "bssa7 / machi bssa7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727924,
+      "fr": "facile",
+      "tr": "sahel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727925,
+      "fr": "fermé(e)",
+      "tr": "sed(a) / mssdoud(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727926,
+      "fr": "gentill(e)",
+      "tr": "driyf(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727927,
+      "fr": "gross(e)",
+      "tr": "ghled(a) / batoz(a) / s7i7(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727928,
+      "fr": "apeuré(e)",
+      "tr": "khayfen(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727929,
+      "fr": "lourd(e)",
+      "tr": "t9il(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727930,
+      "fr": "mouillé",
+      "tr": "fazeg",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727931,
+      "fr": "sec(che)",
+      "tr": "nachef(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727932,
+      "fr": "moyen",
+      "tr": "metwesett(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727933,
+      "fr": "sûr et certain(e)",
+      "tr": "met2aked(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727934,
+      "fr": "quelque chose de cher",
+      "tr": "ghali(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727935,
+      "fr": "etroit",
+      "tr": "Mdiyyeq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727936,
+      "fr": "tranchant",
+      "tr": "maDii",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727937,
+      "fr": "Moche",
+      "tr": "khayeb(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727938,
+      "fr": "barbu",
+      "tr": "bou la7ya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727939,
+      "fr": "voilée",
+      "tr": "m7ajba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727940,
+      "fr": "magnifique",
+      "tr": "fen(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727941,
+      "fr": "sublime",
+      "tr": "ghzala",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727942,
+      "fr": "heureux",
+      "tr": "sa3id(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727943,
+      "fr": "âgé(e)",
+      "tr": "charef(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727944,
+      "fr": "feignant(e)",
+      "tr": "ma3gaz(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727945,
+      "fr": "intelligent(e)",
+      "tr": "dki(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727946,
+      "fr": "célèbre",
+      "tr": "msshrou3(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727947,
+      "fr": "dangereux(se)",
+      "tr": "khatir(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727948,
+      "fr": "haut(e) / élevé",
+      "tr": "3ali(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727949,
+      "fr": "envieux(se)",
+      "tr": "me7ssad(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727950,
+      "fr": "jaloux(se)",
+      "tr": "ki / kat ghir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727951,
+      "fr": "étourdi / confus / paumé",
+      "tr": "dayekh(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727952,
+      "fr": "fou",
+      "tr": "7ma9 / hbil(a) / msseti(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727953,
+      "fr": "énervé(e)",
+      "tr": "m3asseb(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727954,
+      "fr": "doué / habile / compétent",
+      "tr": "7adeg(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727955,
+      "fr": "maigre",
+      "tr": "rqiq(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727956,
+      "fr": "mauvais / méchant",
+      "tr": "qbi7(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727957,
+      "fr": "muet(e)",
+      "tr": "zizon(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727958,
+      "fr": "occupé(e)",
+      "tr": "mechghoul(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727959,
+      "fr": "propre",
+      "tr": "nqi(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727960,
+      "fr": "puant(e)",
+      "tr": "khanez(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727961,
+      "fr": "respectable",
+      "tr": "mo7tarrem(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727962,
+      "fr": "silencieux",
+      "tr": "saket(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727963,
+      "fr": "bête / stupide",
+      "tr": "mkelakh(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727964,
+      "fr": "timide",
+      "tr": "7sshman(a) / 7sshoumi(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727965,
+      "fr": "triste",
+      "tr": "7azin(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727966,
+      "fr": "commère",
+      "tr": "bergag(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727967,
+      "fr": "bonne humeur / joyeux",
+      "tr": "nashet(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727968,
+      "fr": "profiteur",
+      "tr": "temma3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727969,
+      "fr": "qlq de classe",
+      "tr": "aniq(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727970,
+      "fr": "tête dure",
+      "tr": "m3aqqed",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727971,
+      "fr": "désordonné",
+      "tr": "mrewwen(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727972,
+      "fr": "réveillé",
+      "tr": "fayeq(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727973,
+      "fr": "endormi",
+      "tr": "na3ess(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727974,
+      "fr": "vieille fille (pas marié)",
+      "tr": "bayra",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727975,
+      "fr": "poli",
+      "tr": "m'adab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727976,
+      "fr": "insolent",
+      "tr": "tssori(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727977,
+      "fr": "chat",
+      "tr": "9eta / mech",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727978,
+      "fr": "lion",
+      "tr": "sba3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727979,
+      "fr": "lapin",
+      "tr": "99niya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727980,
+      "fr": "tortue",
+      "tr": "fkrone",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727981,
+      "fr": "girafe",
+      "tr": "zarafa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727982,
+      "fr": "pigeon",
+      "tr": "7mama",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727983,
+      "fr": "poule",
+      "tr": "djej",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727984,
+      "fr": "coq",
+      "tr": "feroj",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727985,
+      "fr": "mouton",
+      "tr": "7awli",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727986,
+      "fr": "brebis",
+      "tr": "me3zz",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727987,
+      "fr": "oiseau(x)",
+      "tr": "Tiyer / Tiyour",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727988,
+      "fr": "gazelle",
+      "tr": "ghzala",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727989,
+      "fr": "boeuf",
+      "tr": "lbegri",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727990,
+      "fr": "mule",
+      "tr": "bghal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727991,
+      "fr": "éléphant",
+      "tr": "fil",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727992,
+      "fr": "grenouille",
+      "tr": "jrana",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727993,
+      "fr": "papillon",
+      "tr": "faracha",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727994,
+      "fr": "araignée",
+      "tr": "rtila",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727995,
+      "fr": "lezard",
+      "tr": "boboris",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727996,
+      "fr": "singe",
+      "tr": "9ard",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727997,
+      "fr": "chameau",
+      "tr": "jmel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727998,
+      "fr": "souris",
+      "tr": "far",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698727999,
+      "fr": "canard",
+      "tr": "bata",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728000,
+      "fr": "dinde",
+      "tr": "bibi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728001,
+      "fr": "crevette",
+      "tr": "crovette",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728002,
+      "fr": "abeille",
+      "tr": "na7la",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728003,
+      "fr": "serepent",
+      "tr": "7ench",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728004,
+      "fr": "moustique",
+      "tr": "namouss",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728005,
+      "fr": "mouche",
+      "tr": "debbana / dbbana",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728006,
+      "fr": "escargot",
+      "tr": "babouch",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728007,
+      "fr": "Trouver",
+      "tr": "Lqâ",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728008,
+      "fr": "Être en retard",
+      "tr": "t3ettal",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728009,
+      "fr": "Avoir besoin",
+      "tr": "7tej",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728010,
+      "fr": "Faire confiance",
+      "tr": "Taq",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728011,
+      "fr": "Croire",
+      "tr": "Amn",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728012,
+      "fr": "Tenir",
+      "tr": "Shdd",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728013,
+      "fr": "Porter",
+      "tr": "7mel / hazz",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728014,
+      "fr": "Arriver",
+      "tr": "Wsel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728015,
+      "fr": "Suivre",
+      "tr": "Tbe3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728016,
+      "fr": "Perdre",
+      "tr": "Khser",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728017,
+      "fr": "Ouvrir",
+      "tr": "7ell",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728018,
+      "fr": "Tomber",
+      "tr": "tâ7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728019,
+      "fr": "Montrer",
+      "tr": "Werra",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728020,
+      "fr": "Essayer",
+      "tr": "7awel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728021,
+      "fr": "Changer",
+      "tr": "Beddel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728022,
+      "fr": "Expliquer",
+      "tr": "Shre7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728023,
+      "fr": "Vendre",
+      "tr": "Be3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728024,
+      "fr": "Enseigner",
+      "tr": "Qerra",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728025,
+      "fr": "Se réveiller",
+      "tr": "Feq",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728026,
+      "fr": "Se rappeler",
+      "tr": "3qel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728027,
+      "fr": "S'habiller / porter des vêtements",
+      "tr": "Lbes",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728028,
+      "fr": "Nettoyer",
+      "tr": "Neqqa",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728029,
+      "fr": "Réflechir",
+      "tr": "Fekker",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728030,
+      "fr": "Se concentrer",
+      "tr": "Rekkez",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728031,
+      "fr": "Réussir",
+      "tr": "Nje7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728032,
+      "fr": "Préparer",
+      "tr": "Wejjed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728033,
+      "fr": "Inviter",
+      "tr": "3red",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728034,
+      "fr": "Tuer",
+      "tr": "9tl",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728035,
+      "fr": "Vaincre",
+      "tr": "Ghleb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728036,
+      "fr": "Voler",
+      "tr": "Târ",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728037,
+      "fr": "Vomir",
+      "tr": "Tqiyya",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728038,
+      "fr": "Voter",
+      "tr": "Sewwet",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728039,
+      "fr": "Sentir",
+      "tr": "7ss (sensation) / chmm (nez)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728040,
+      "fr": "prévoir / s'attendre à",
+      "tr": "tw9a3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728041,
+      "fr": "Perdre (quelque chose...)",
+      "tr": "weDDr",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728042,
+      "fr": "gaspiller (perdre)",
+      "tr": "Diya3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728043,
+      "fr": "libérer / laisser couler",
+      "tr": "tl9",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728044,
+      "fr": "imaginer",
+      "tr": "tkhayel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728046,
+      "fr": "faire vite",
+      "tr": "zerbi",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728047,
+      "fr": "guérir",
+      "tr": "bra",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728048,
+      "fr": "jeûner",
+      "tr": "ssam (ssom)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728049,
+      "fr": "prendre la tête",
+      "tr": "sada3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728050,
+      "fr": "traduire",
+      "tr": "terjem (l)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728051,
+      "fr": "visiter",
+      "tr": "zar (zor)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728052,
+      "fr": "raser",
+      "tr": "7assen",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728053,
+      "fr": "répéter / recommencer",
+      "tr": "3awed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728054,
+      "fr": "devenir",
+      "tr": "wouli",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728055,
+      "fr": "choisir",
+      "tr": "khtar",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728056,
+      "fr": "tirer bénéfice (profiter)",
+      "tr": "stafed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728057,
+      "fr": "apprendre par cœur",
+      "tr": "7fed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728058,
+      "fr": "essayer un vêtement",
+      "tr": "9iyess",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728059,
+      "fr": "découvrir",
+      "tr": "ktaachef",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728060,
+      "fr": "abîmer",
+      "tr": "tlef",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728061,
+      "fr": "s'adapter",
+      "tr": "twalem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728062,
+      "fr": "tromper quelqu'un",
+      "tr": "khoun",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728063,
+      "fr": "se disputer",
+      "tr": "tkhassem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728064,
+      "fr": "partager",
+      "tr": "chark (m3a)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728065,
+      "fr": "s'enfuir",
+      "tr": "hrb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728066,
+      "fr": "monter dans / monter sur",
+      "tr": "rkeb f / rkeb 3la",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728067,
+      "fr": "arranger",
+      "tr": "Sawb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728068,
+      "fr": "prendre",
+      "tr": "hzz",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728069,
+      "fr": "s'habituer",
+      "tr": "wllf / t3ouwed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728070,
+      "fr": "se balader",
+      "tr": "tsara",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728071,
+      "fr": "louer",
+      "tr": "kraa",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728072,
+      "fr": "se reposer",
+      "tr": "stara7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728073,
+      "fr": "se détendre",
+      "tr": "rta7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728074,
+      "fr": "s'allonger",
+      "tr": "tekka",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728075,
+      "fr": "brûler",
+      "tr": "7raq",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728076,
+      "fr": "défendre",
+      "tr": "daaf3 (3la)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728077,
+      "fr": "effacer",
+      "tr": "msse7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728078,
+      "fr": "enregistrer",
+      "tr": "sejjel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728079,
+      "fr": "réparer",
+      "tr": "Saweb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728080,
+      "fr": "supporter (encourager)",
+      "tr": "chaja3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728081,
+      "fr": "descendre",
+      "tr": "hbet",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728082,
+      "fr": "répondre à",
+      "tr": "rdd (3la)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728083,
+      "fr": "Jeter",
+      "tr": "La7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728084,
+      "fr": "Décider",
+      "tr": "Qerrer",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728085,
+      "fr": "Blesser",
+      "tr": "Jre7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728086,
+      "fr": "Bouger",
+      "tr": "T7errek",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728087,
+      "fr": "Pleurer",
+      "tr": "Bka",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728088,
+      "fr": "Appeler",
+      "tr": "3ayet (L)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728089,
+      "fr": "Courir",
+      "tr": "Jra",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728090,
+      "fr": "Accepter",
+      "tr": "Qbel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728091,
+      "fr": "Regretter",
+      "tr": "Ndem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728092,
+      "fr": "S'éloigner",
+      "tr": "Be33ed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728093,
+      "fr": "Remercier",
+      "tr": "Shker",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728094,
+      "fr": "Résister",
+      "tr": "Qawem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728095,
+      "fr": "Préférer",
+      "tr": "Feddel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728096,
+      "fr": "Insulter",
+      "tr": "Sebb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728097,
+      "fr": "Gagner",
+      "tr": "rbe7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728098,
+      "fr": "Casser",
+      "tr": "Herres",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728099,
+      "fr": "Proposer",
+      "tr": "Qtare7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728100,
+      "fr": "Hésiter",
+      "tr": "Tredded",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728101,
+      "fr": "Conseiller",
+      "tr": "Nse7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728102,
+      "fr": "Fumer",
+      "tr": "kma",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728103,
+      "fr": "Nager",
+      "tr": "3am",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728104,
+      "fr": "Emmener",
+      "tr": "di",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728105,
+      "fr": "Espérer",
+      "tr": "Tmenna (3la)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728107,
+      "fr": "S'occuper",
+      "tr": "tkelf (b)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728108,
+      "fr": "Se battre",
+      "tr": "Dabz",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728109,
+      "fr": "Présenter",
+      "tr": "9addem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728111,
+      "fr": "Crier",
+      "tr": "Ghewwet",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728112,
+      "fr": "Promettre",
+      "tr": "Wa3ed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728113,
+      "fr": "Terminer",
+      "tr": "Kemmel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728114,
+      "fr": "trop fort (son)",
+      "tr": "mjehed",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728115,
+      "fr": "force",
+      "tr": "9owwa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728116,
+      "fr": "vite fais",
+      "tr": "chen ten",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728117,
+      "fr": "bénédiction",
+      "tr": "ni3ma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728118,
+      "fr": "photo",
+      "tr": "tswira",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728119,
+      "fr": "vérité",
+      "tr": "7a9i9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728120,
+      "fr": "enterprise",
+      "tr": "charika",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728121,
+      "fr": "programmation",
+      "tr": "barrmaja",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728122,
+      "fr": "parfois",
+      "tr": "sa3at / b3d lmrat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728123,
+      "fr": "parc",
+      "tr": "7adi9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728124,
+      "fr": "restaurant",
+      "tr": "mat3am",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728125,
+      "fr": "rendez-vous",
+      "tr": "ma3wid",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728126,
+      "fr": "phrase(s)",
+      "tr": "jomla / jomal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728127,
+      "fr": "mot(s)",
+      "tr": "klma / kalimat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728128,
+      "fr": "lequel",
+      "tr": "ashmen",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728129,
+      "fr": "c'est un honneur / plaisir",
+      "tr": "charaf liya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728130,
+      "fr": "vitesse",
+      "tr": "sor3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728131,
+      "fr": "le goût",
+      "tr": "lbenna",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728132,
+      "fr": "repos",
+      "tr": "rra7a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728133,
+      "fr": "avec plaisir",
+      "tr": "3la rass w l3in",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728134,
+      "fr": "je m'en fou",
+      "tr": "bez3at",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728135,
+      "fr": "disponible",
+      "tr": "moujoud(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728136,
+      "fr": "petite ruelle",
+      "tr": "zen9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728137,
+      "fr": "allongé, posé",
+      "tr": "mtky(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728138,
+      "fr": "vent (mistral)",
+      "tr": "gharbi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728139,
+      "fr": "vrai, réel",
+      "tr": "ha9i9i",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728140,
+      "fr": "faible",
+      "tr": "d3if(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728141,
+      "fr": "poids",
+      "tr": "wazen",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728142,
+      "fr": "ça fait longtemps que...",
+      "tr": "hadi moda twila",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728143,
+      "fr": "jamais",
+      "tr": "ge3ma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728144,
+      "fr": "différence",
+      "tr": "far9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728145,
+      "fr": "sceau",
+      "tr": "stola / stal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728146,
+      "fr": "mariage",
+      "tr": "3rs",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728147,
+      "fr": "inondation",
+      "tr": "fayadane",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728148,
+      "fr": "le suivant",
+      "tr": "li tab3o",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728149,
+      "fr": "empoisonné / toxique",
+      "tr": "mesmoum(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728150,
+      "fr": "acide",
+      "tr": "7amed(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728151,
+      "fr": "d'abord",
+      "tr": "b3da",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728152,
+      "fr": "assoiffé",
+      "tr": "3atchan(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728153,
+      "fr": "encore (de nouveau)",
+      "tr": "3aweteni",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728154,
+      "fr": "villes",
+      "tr": "modon",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728155,
+      "fr": "anniversaire",
+      "tr": "3id milad",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728156,
+      "fr": "à condition que",
+      "tr": "bi chart",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728157,
+      "fr": "tristesse",
+      "tr": "7ozn",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728159,
+      "fr": "colère",
+      "tr": "ghabab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728160,
+      "fr": "en colère",
+      "tr": "ghedban(a) / m3assab(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728161,
+      "fr": "une surprise",
+      "tr": "mofaja2a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728162,
+      "fr": "surpris / surprise",
+      "tr": "mtfaje2e / mtfaje2a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728163,
+      "fr": "amour",
+      "tr": "7ob",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728164,
+      "fr": "haine",
+      "tr": "korh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728165,
+      "fr": "espoir",
+      "tr": "amal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728166,
+      "fr": "bonheur",
+      "tr": "s3ada",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728167,
+      "fr": "feu",
+      "tr": "3fya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728168,
+      "fr": "fais attention",
+      "tr": "7di / rad lbal",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728169,
+      "fr": "normal",
+      "tr": "3aadi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728170,
+      "fr": "je suis désespéré / abattu",
+      "tr": "fiya lqnta",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728171,
+      "fr": "c'est évident / c'est clair",
+      "tr": "bayna",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728172,
+      "fr": "discours",
+      "tr": "khitab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728173,
+      "fr": "c'est à dire / ça veut dire",
+      "tr": "y3ni",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728174,
+      "fr": "à la base",
+      "tr": "aslan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728175,
+      "fr": "tu m'a casser la tête",
+      "tr": "sda3tini f rassi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728176,
+      "fr": "enfin / finalement",
+      "tr": "akhiran",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728177,
+      "fr": "pneu(s)",
+      "tr": "rrwayda / rwayd",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728178,
+      "fr": "général (lycée, direction...)",
+      "tr": "l3ama",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728179,
+      "fr": "gamin",
+      "tr": "ba3louk",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728180,
+      "fr": "quelle chaleur",
+      "tr": "3la sahd",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728181,
+      "fr": "de l'europe",
+      "tr": "romi(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728182,
+      "fr": "odeur",
+      "tr": "ri7a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728183,
+      "fr": "regarde (ce que je fais) (familier)",
+      "tr": "drab liya",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728184,
+      "fr": "il me semble",
+      "tr": "ban liya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728185,
+      "fr": "tu aurais du",
+      "tr": "kanti + verbe",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728186,
+      "fr": "rapidement",
+      "tr": "dghya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728187,
+      "fr": "règles",
+      "tr": "9awanin",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728188,
+      "fr": "t'as que ça a faire",
+      "tr": "ma3endekch madir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728189,
+      "fr": "douleur",
+      "tr": "alam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728190,
+      "fr": "j'aimerais bien",
+      "tr": "madabiya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728191,
+      "fr": "déchiré",
+      "tr": "mqt3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728192,
+      "fr": "ceinture(s)",
+      "tr": "SmTa / SmaaTi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728194,
+      "fr": "mensonge",
+      "tr": "kdoub",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728195,
+      "fr": "injustice",
+      "tr": "dolm",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728196,
+      "fr": "en direct",
+      "tr": "mobachar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728197,
+      "fr": "va te faire voir",
+      "tr": "sir tnebeg",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728198,
+      "fr": "allumer / allumé",
+      "tr": "ch3l / chaa3l",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728199,
+      "fr": "éteindre / éteint",
+      "tr": "tfaa / taafi",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728200,
+      "fr": "libre (en liberté)",
+      "tr": "7orr",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728201,
+      "fr": "libre (pas occupé)",
+      "tr": "msaali",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728202,
+      "fr": "transport",
+      "tr": "naql",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728203,
+      "fr": "discret, pudique",
+      "tr": "mastour(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728205,
+      "fr": "gratuit",
+      "tr": "fabor",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728206,
+      "fr": "hypocrisie",
+      "tr": "nifa9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728207,
+      "fr": "les dépenses",
+      "tr": "mSarif",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728208,
+      "fr": "kidnappé",
+      "tr": "mkhtouf",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728209,
+      "fr": "manière(s)",
+      "tr": "tariqa / toroq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728210,
+      "fr": "train de vie",
+      "tr": "ma3icha",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728211,
+      "fr": "niveau",
+      "tr": "mostawa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728213,
+      "fr": "voisin(s)",
+      "tr": "jaar / jiraan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728214,
+      "fr": "le monde (terre)",
+      "tr": "3aalam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728215,
+      "fr": "connu",
+      "tr": "ma3rof",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728216,
+      "fr": "supporteur",
+      "tr": "mochaja3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728217,
+      "fr": "deux jours",
+      "tr": "youmayen",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728218,
+      "fr": "deux mois",
+      "tr": "chhrayn",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728219,
+      "fr": "deux ans",
+      "tr": "3amayan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728220,
+      "fr": "deux cent",
+      "tr": "miatayn",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728221,
+      "fr": "pollution",
+      "tr": "talawout",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728222,
+      "fr": "partage",
+      "tr": "mocharaka",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728223,
+      "fr": "pile(s)",
+      "tr": "7ajra / 7ajrat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728224,
+      "fr": "concours / compétition",
+      "tr": "mossabaqa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728225,
+      "fr": "projet(s)",
+      "tr": "mchro3 / machari3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728226,
+      "fr": "faire le beau pour rien",
+      "tr": "nekhwa 3la lkhwa (orgeuil pour du vide)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728227,
+      "fr": "je peux pas me passer de toi",
+      "tr": "maskhitch bik",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728228,
+      "fr": "Je ne savais pas",
+      "tr": "ma frassich",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728229,
+      "fr": "erreur / faute / se tromper",
+      "tr": "ghalta / ghalat (Nom et verbe)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728230,
+      "fr": "si j'avais / si j'avais eu / j'avais",
+      "tr": "koun 3andi / kan koun 3andi / kan 3andi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728231,
+      "fr": "parapluie",
+      "tr": "mDal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728232,
+      "fr": "couverture",
+      "tr": "maanTa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728233,
+      "fr": "moelleux",
+      "tr": "rTab(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728234,
+      "fr": "confortable",
+      "tr": "mouri7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728235,
+      "fr": "rhume",
+      "tr": "rwaa7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728236,
+      "fr": "pharmacie",
+      "tr": "farmasiya / sidaliya (arabe)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728237,
+      "fr": "bizarre",
+      "tr": "ghrib / 3ajib",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728238,
+      "fr": "port",
+      "tr": "merSaa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728239,
+      "fr": "match",
+      "tr": "mobara",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728240,
+      "fr": "terrain",
+      "tr": "tiraine",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728241,
+      "fr": "équipe",
+      "tr": "far9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728242,
+      "fr": "arbitre",
+      "tr": "7akam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728243,
+      "fr": "exactement (avec précision)",
+      "tr": "beDDebT",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728244,
+      "fr": "effrayé",
+      "tr": "mkhlo3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728245,
+      "fr": "choquer / être choqué",
+      "tr": "Sdem / tSdem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728246,
+      "fr": "je n'ai pas fais exprès",
+      "tr": "maderthach bel3ani",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728247,
+      "fr": "je ne le pensais pas / ce n'était pas mon intention",
+      "tr": "makentch 9assed",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728248,
+      "fr": "je ne voulais pas",
+      "tr": "makentch baghi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728249,
+      "fr": "sujet",
+      "tr": "mawDo3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728250,
+      "fr": "montée / propagation / expansion",
+      "tr": "intichar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728251,
+      "fr": "tonnerre / coup de massue",
+      "tr": "sa3i9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728252,
+      "fr": "décédé",
+      "tr": "miyet(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728253,
+      "fr": "Défunt (respectueux)",
+      "tr": "mar7oum(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728254,
+      "fr": "cimetière",
+      "tr": "me9bara",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728255,
+      "fr": "tombe",
+      "tr": "9bor",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728256,
+      "fr": "enterrement",
+      "tr": "Dafn(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728257,
+      "fr": "les condoléances",
+      "tr": "l3aza2e",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728258,
+      "fr": "lunettes",
+      "tr": "nDaaDr",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728259,
+      "fr": "nouvelles",
+      "tr": "khbar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728260,
+      "fr": "je suis au courant / tu es au courant",
+      "tr": "f khbari / f khbarek",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728261,
+      "fr": "quoi de neuf ?",
+      "tr": "chno f khbarek",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728262,
+      "fr": "tu racontes quoi ?",
+      "tr": "chno kat 3awed(i)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728263,
+      "fr": "je vais me barrer / casser",
+      "tr": "ghadi n9ela3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728264,
+      "fr": "ruelle",
+      "tr": "derb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728265,
+      "fr": "je suis d'accord avec toi",
+      "tr": "kantaf9 m3ak",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728266,
+      "fr": "désordre",
+      "tr": "rwina",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728267,
+      "fr": "scandale",
+      "tr": "fde7a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728268,
+      "fr": "bruit",
+      "tr": "Sde3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728269,
+      "fr": "insultes",
+      "tr": "sebben",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728270,
+      "fr": "bagarre / dispute",
+      "tr": "mdarba / mdabza",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728271,
+      "fr": "différent (de)",
+      "tr": "mkhteelf (3la)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728272,
+      "fr": "c'est pas mon affaire",
+      "tr": "machi choghli",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728273,
+      "fr": "ça dépend",
+      "tr": "3la 7ssb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728274,
+      "fr": "respect",
+      "tr": "7tiraam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728275,
+      "fr": "forêt",
+      "tr": "ghaaba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728277,
+      "fr": "idée",
+      "tr": "fikra",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728278,
+      "fr": "peut être",
+      "tr": "ymken / momkin / wa9ila",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728279,
+      "fr": "préféré",
+      "tr": "mofDal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728280,
+      "fr": "bien sûr",
+      "tr": "ma3loum",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728281,
+      "fr": "seul",
+      "tr": "bo7ed + pronom",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728282,
+      "fr": "tu as raison",
+      "tr": "3andek l7a99",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728283,
+      "fr": "se sentir humilié / véxé",
+      "tr": "te9ma3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728284,
+      "fr": "corriger",
+      "tr": "sa7a7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728285,
+      "fr": "arrêter",
+      "tr": "7bs",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728286,
+      "fr": "s'évanouir",
+      "tr": "skhf",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728287,
+      "fr": "se réconcilier",
+      "tr": "tSaale7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728288,
+      "fr": "déranger",
+      "tr": "brzt",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728289,
+      "fr": "être perdu, désorienté",
+      "tr": "tlef",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728290,
+      "fr": "respirer",
+      "tr": "tneffes",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728291,
+      "fr": "s'accroupir",
+      "tr": "9arad",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728292,
+      "fr": "pincer / piquer",
+      "tr": "9rass",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728293,
+      "fr": "penser (croire)",
+      "tr": "Denn",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728294,
+      "fr": "apprendre (enseigner)",
+      "tr": "3alam",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728295,
+      "fr": "nier",
+      "tr": "nkar",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728296,
+      "fr": "s'approcher",
+      "tr": "9rrb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728297,
+      "fr": "toucher",
+      "tr": "qaas (qis) / mess",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728298,
+      "fr": "détester",
+      "tr": "kra7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728299,
+      "fr": "tricher",
+      "tr": "ghech",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728300,
+      "fr": "séparer",
+      "tr": "ferr9 / qsm",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728301,
+      "fr": "faire le ménage",
+      "tr": "sya9 / ch9a",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728302,
+      "fr": "disparaître",
+      "tr": "ghber",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728303,
+      "fr": "descendre (de la voiture)",
+      "tr": "nzel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728304,
+      "fr": "baisser (réduire, diminuer)",
+      "tr": "nqes",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728305,
+      "fr": "toquer",
+      "tr": "dqq",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728306,
+      "fr": "attaquer",
+      "tr": "hjm 3la",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728307,
+      "fr": "sauter",
+      "tr": "nqqz",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728308,
+      "fr": "mordre",
+      "tr": "3DD",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728309,
+      "fr": "construire",
+      "tr": "bna (bni)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728310,
+      "fr": "abandonner",
+      "tr": "staslm",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728311,
+      "fr": "fixer du regard",
+      "tr": "7anzaz",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728312,
+      "fr": "regarder de travers",
+      "tr": "khanzar",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728313,
+      "fr": "prier pour quelqu'un",
+      "tr": "d3i 3la",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728314,
+      "fr": "prier contre quelqu'un",
+      "tr": "d3i f",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728315,
+      "fr": "secret",
+      "tr": "serr",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728316,
+      "fr": "puit",
+      "tr": "bir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728317,
+      "fr": "couscousier",
+      "tr": "barma",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728318,
+      "fr": "type(s)",
+      "tr": "nou3 / anwa3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728319,
+      "fr": "privé(e)",
+      "tr": "khass(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728320,
+      "fr": "or",
+      "tr": "dheb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728321,
+      "fr": "argent",
+      "tr": "nqra (bijoux) / feDDa (métal)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728322,
+      "fr": "pot",
+      "tr": "gameela",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728323,
+      "fr": "plateau à thé",
+      "tr": "sinaya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728324,
+      "fr": "petit à petit",
+      "tr": "drja drja",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728325,
+      "fr": "vaisselle",
+      "tr": "mwa3en / ma3en",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728326,
+      "fr": "mendiant",
+      "tr": "mzawg",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728327,
+      "fr": "honteux",
+      "tr": "3ib",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728328,
+      "fr": "cortège funéraire",
+      "tr": "gnaza",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728329,
+      "fr": "métier",
+      "tr": "mihena",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728330,
+      "fr": "ça reste entre nous",
+      "tr": "binatna",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728331,
+      "fr": "actions",
+      "tr": "af3al",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728332,
+      "fr": "honnête / raisonnable",
+      "tr": "m3qoul",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728333,
+      "fr": "guerre",
+      "tr": "7arb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728334,
+      "fr": "durée",
+      "tr": "mudda",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728335,
+      "fr": "océan",
+      "tr": "mou7it",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728336,
+      "fr": "profond",
+      "tr": "3miq / ghar9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728337,
+      "fr": "bâton",
+      "tr": "3Sa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728338,
+      "fr": "la pâte",
+      "tr": "3jina",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728339,
+      "fr": "migraine",
+      "tr": "shqiqa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728340,
+      "fr": "je m'en fiche (soft)",
+      "tr": "mamsewaqch / mamsewqach",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728341,
+      "fr": "le jeune / jeuner (participe actif)",
+      "tr": "sayym",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728342,
+      "fr": "rues",
+      "tr": "znaqi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728343,
+      "fr": "pudeur",
+      "tr": "7aya2",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728344,
+      "fr": "demerde toi",
+      "tr": "dabar rassek",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728345,
+      "fr": "relevé la tête",
+      "tr": "arfa3 rassek",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728346,
+      "fr": "ennui",
+      "tr": "malal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728347,
+      "fr": "autorisé / permis",
+      "tr": "mousmouh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728348,
+      "fr": "victime",
+      "tr": "dahiya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728349,
+      "fr": "addition",
+      "tr": "7seb",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728350,
+      "fr": "Petit soleil",
+      "tr": "chmicha",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728351,
+      "fr": "serré",
+      "tr": "mzeyer",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728352,
+      "fr": "pourrir",
+      "tr": "khmech",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728353,
+      "fr": "lever (mettre en hauteur)",
+      "tr": "hzz",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728354,
+      "fr": "virer",
+      "tr": "jra 3la",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728355,
+      "fr": "se compliquer",
+      "tr": "s3ab",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728356,
+      "fr": "cacher",
+      "tr": "khbba (khbbi)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728357,
+      "fr": "retourner, renverser",
+      "tr": "qlb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728358,
+      "fr": "gonfler",
+      "tr": "nefkh",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728359,
+      "fr": "avouer",
+      "tr": "3taref",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728360,
+      "fr": "se passer",
+      "tr": "wqe3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728361,
+      "fr": "participer",
+      "tr": "shaark (f)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728363,
+      "fr": "célébrer / fêter",
+      "tr": "7tafel (b)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728364,
+      "fr": "re(charger)",
+      "tr": "3abba",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728365,
+      "fr": "déménager",
+      "tr": "r7al",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728366,
+      "fr": "éviter",
+      "tr": "tjanneb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728367,
+      "fr": "prêter",
+      "tr": "sellef",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728368,
+      "fr": "mélanger",
+      "tr": "khllt",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728369,
+      "fr": "tomber enceinte",
+      "tr": "7ml",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728370,
+      "fr": "(se) contrôler",
+      "tr": "(t)7km",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728371,
+      "fr": "s'ennuyer, se lasser",
+      "tr": "mll (à conjugué au passé comme bghit, 3rft..)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728372,
+      "fr": "empêcher, interdire",
+      "tr": "mne3 (3liya)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728373,
+      "fr": "réviser",
+      "tr": "raje3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728374,
+      "fr": "mesurer",
+      "tr": "3abr",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728375,
+      "fr": "décéder",
+      "tr": "twefa",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728376,
+      "fr": "refuser",
+      "tr": "rfed",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728377,
+      "fr": "reculer",
+      "tr": "rje3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728378,
+      "fr": "permettre",
+      "tr": "sme7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728379,
+      "fr": "détruire",
+      "tr": "hddem",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728380,
+      "fr": "(se) calmer",
+      "tr": "(t)hddn",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728381,
+      "fr": "appeler (au téléphone)",
+      "tr": "ttaSel b / douwer b",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1776698728382,
+      "fr": "matière (scolaire)",
+      "tr": "madda",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728383,
+      "fr": "responsable",
+      "tr": "mas2oul / mkllf",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728384,
+      "fr": "plante(s)",
+      "tr": "nabata(t)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728385,
+      "fr": "couleur(s)",
+      "tr": "loun / alwan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728386,
+      "fr": "jumeaux",
+      "tr": "twam",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728387,
+      "fr": "planète",
+      "tr": "kawkab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728388,
+      "fr": "nombre",
+      "tr": "3adad",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728389,
+      "fr": "chiffre",
+      "tr": "ra9em",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728390,
+      "fr": "l'être humain",
+      "tr": "insan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728391,
+      "fr": "capitale",
+      "tr": "3aSima",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728392,
+      "fr": "définition",
+      "tr": "ta3rif",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728393,
+      "fr": "comptage / statistique",
+      "tr": "al i7sa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728394,
+      "fr": "probabilité",
+      "tr": "al i7timal",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728395,
+      "fr": "terre (planète, sol)",
+      "tr": "ard",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728396,
+      "fr": "ligne",
+      "tr": "khat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728397,
+      "fr": "prêt",
+      "tr": "wajed",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728398,
+      "fr": "position / situation",
+      "tr": "mawqef",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728399,
+      "fr": "motivé",
+      "tr": "m7affaz",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728400,
+      "fr": "chose(s)",
+      "tr": "l2amr / l2omor",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728401,
+      "fr": "opinion",
+      "tr": "ra2yi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728402,
+      "fr": "récemment",
+      "tr": "mo2akharan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728403,
+      "fr": "même",
+      "tr": "nefs",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728405,
+      "fr": "successful",
+      "tr": "nqie7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728406,
+      "fr": "créateur de contenu",
+      "tr": "sani3 mou7tawa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728407,
+      "fr": "caché",
+      "tr": "mkhbih",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728408,
+      "fr": "hypocrite",
+      "tr": "mounafi9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728409,
+      "fr": "boucan",
+      "tr": "dajij",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728410,
+      "fr": "riduicule, honteux",
+      "tr": "khzi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728411,
+      "fr": "fontaine",
+      "tr": "nafora",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728412,
+      "fr": "clou",
+      "tr": "msmar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728413,
+      "fr": "prix, récompense",
+      "tr": "ja2iza",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728414,
+      "fr": "rapide",
+      "tr": "sri3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728415,
+      "fr": "but",
+      "tr": "hadaf",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728416,
+      "fr": "histoire (dans l'histoire de...)",
+      "tr": "tarikh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728417,
+      "fr": "histoire (récit)",
+      "tr": "qiSSa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728418,
+      "fr": "entraîneur",
+      "tr": "muDarrib",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728419,
+      "fr": "armée",
+      "tr": "jaysh",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728420,
+      "fr": "club",
+      "tr": "nadi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728421,
+      "fr": "présentateur / commentateur",
+      "tr": "mo3lliq",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728422,
+      "fr": "chèvre",
+      "tr": "me3za",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728423,
+      "fr": "cadenas",
+      "tr": "qfl",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728424,
+      "fr": "distance",
+      "tr": "massafa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728425,
+      "fr": "la dote",
+      "tr": "sda9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728426,
+      "fr": "viande séchée",
+      "tr": "guedid",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728427,
+      "fr": "aventure",
+      "tr": "moghamara",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728428,
+      "fr": "traditionnel",
+      "tr": "taqlidi(ya)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728429,
+      "fr": "tribunal",
+      "tr": "makhama",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728430,
+      "fr": "légende",
+      "tr": "ostora",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728431,
+      "fr": "curieux",
+      "tr": "fdoli",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728432,
+      "fr": "interdit",
+      "tr": "mamno3(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728433,
+      "fr": "public",
+      "tr": "jmhoor",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728434,
+      "fr": "goût",
+      "tr": "mada9",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728435,
+      "fr": "logique (nom/adjectif)",
+      "tr": "mentiq / mentiqi(ya)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728436,
+      "fr": "la cause",
+      "tr": "sbab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728437,
+      "fr": "attaquant",
+      "tr": "mohjm",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728438,
+      "fr": "choix",
+      "tr": "khtyar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728439,
+      "fr": "à cause de",
+      "tr": "la7qach",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728440,
+      "fr": "impossible",
+      "tr": "mo7alch",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728441,
+      "fr": "pauvre",
+      "tr": "faqir",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728442,
+      "fr": "enceinte",
+      "tr": "7amla",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728443,
+      "fr": "économie",
+      "tr": "qtiSSad(iya)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728444,
+      "fr": "poche",
+      "tr": "jib",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728445,
+      "fr": "fait rien de sa vie",
+      "tr": "kssoul",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728446,
+      "fr": "fête",
+      "tr": "7fla",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728447,
+      "fr": "qu'est ce que ça veut dire",
+      "tr": "chno kat3anni",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728448,
+      "fr": "révision",
+      "tr": "moraaja3a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728449,
+      "fr": "cabinet médical",
+      "tr": "3iyada",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728450,
+      "fr": "cancer",
+      "tr": "saraTan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728451,
+      "fr": "four",
+      "tr": "fran",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728452,
+      "fr": "arrogance",
+      "tr": "3ya9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728453,
+      "fr": "école",
+      "tr": "skwila",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728454,
+      "fr": "boîte de conserve",
+      "tr": "7ok",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728455,
+      "fr": "les courses",
+      "tr": "tqdiya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728456,
+      "fr": "si seulement / si jamais",
+      "tr": "loukan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728457,
+      "fr": "même si",
+      "tr": "walaw / wakha / htta",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728458,
+      "fr": "fauché",
+      "tr": "7azqa 3la",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728459,
+      "fr": "bague",
+      "tr": "khatm",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728460,
+      "fr": "nu",
+      "tr": "3ryan",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728461,
+      "fr": "rouge à lèvre",
+      "tr": "3kar",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1776698728462,
+      "fr": "individu",
+      "tr": "shakhs",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653034,
+      "fr": "sucette",
+      "tr": "kojak",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653035,
+      "fr": "diarrhée",
+      "tr": "shel",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653036,
+      "fr": "symptômes",
+      "tr": "a3rad",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653037,
+      "fr": "toux",
+      "tr": "ko7ba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653038,
+      "fr": "câlin",
+      "tr": "ta3ni9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653039,
+      "fr": "racisme",
+      "tr": "3onsori(ya)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653040,
+      "fr": "ambition",
+      "tr": "tomo7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653041,
+      "fr": "occasion, événement",
+      "tr": "mounassaba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653042,
+      "fr": "humble",
+      "tr": "metwaDe3",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653043,
+      "fr": "voix",
+      "tr": "Saout / aSwaat",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653044,
+      "fr": "choqué",
+      "tr": "msdom",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653045,
+      "fr": "carte géographique",
+      "tr": "khariTa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653046,
+      "fr": "disparu",
+      "tr": "moukhatfi",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653047,
+      "fr": "allergie",
+      "tr": "7assasiya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653048,
+      "fr": "culture",
+      "tr": "ta9afa",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653049,
+      "fr": "relation / lien",
+      "tr": "3ala9a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653050,
+      "fr": "commun",
+      "tr": "mouchtarak",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653051,
+      "fr": "sentiments",
+      "tr": "a7assis / macha3er",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653052,
+      "fr": "conseil",
+      "tr": "naSi7a",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653053,
+      "fr": "circonstances",
+      "tr": "dorof",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653054,
+      "fr": "impôt",
+      "tr": "Dariba",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653055,
+      "fr": "criminel",
+      "tr": "moujrim",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653056,
+      "fr": "alternative",
+      "tr": "badil",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653057,
+      "fr": "expert",
+      "tr": "m3allm",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653058,
+      "fr": "debloqué",
+      "tr": "mssre7",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653059,
+      "fr": "période / moment",
+      "tr": "w9ita",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653060,
+      "fr": "sensible",
+      "tr": "7assass",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653061,
+      "fr": "viol",
+      "tr": "ikhtissab",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653062,
+      "fr": "dépenses / charges",
+      "tr": "mSarif",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653063,
+      "fr": "condition(s)",
+      "tr": "chart / choroT",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653064,
+      "fr": "sens (de la phrase)",
+      "tr": "ma3na",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653065,
+      "fr": "pousse toi",
+      "tr": "dareg 3liya zlaftek (cache ta tête)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653066,
+      "fr": "ça pique / ça gratte",
+      "tr": "hurriga",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653067,
+      "fr": "contre le mauvais oeil",
+      "tr": "khamsa w khmis (cinq et jeudi)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653068,
+      "fr": "tu as tout gaché / t'as fais de la merde",
+      "tr": "ka7altiha (tu l'as rendu noire)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653069,
+      "fr": "Tu es foutu / t'es dans la merde",
+      "tr": "mchiti fiha",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653070,
+      "fr": "ressaisis-toi",
+      "tr": "jme3 rassek",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653071,
+      "fr": "tu es cuit / c'est trop tard",
+      "tr": "hzzek lma (l'eau t'as soulevé)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653072,
+      "fr": "on a signé l'acte de mariage",
+      "tr": "derbna lkaghet",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653073,
+      "fr": "dans les règles de l'art",
+      "tr": "3la 7a9o w tri9o",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653074,
+      "fr": "que désirez-vous ?",
+      "tr": "ach 7eb lkhater (que souhaite le moral)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653075,
+      "fr": "je suis déçu",
+      "tr": "b9a fiya l7al (le temps est resté sur moi)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653076,
+      "fr": "ils m'ont rendu fou",
+      "tr": "daro liya l9o9 frassi (ils m'ont mit un artichaut sur la tête)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653077,
+      "fr": "je vais te rendre fier / je ne te décevrais pas",
+      "tr": "ghan 7amar lik wajhek (je vais faire rougir ton visage)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653078,
+      "fr": "bien fait pour toi",
+      "tr": "3abrat 3lik (elle a mesuré sur toi)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653079,
+      "fr": "Tu peux toujours courir / compte là-dessus (ironique)",
+      "tr": "3awel 3la bekri",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653080,
+      "fr": "ce n'est rien (répondre à des condoléances ou malheurs)",
+      "tr": "mamcha m3ak bass",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653081,
+      "fr": "aide moi financièrement (pourboire, geste...)",
+      "tr": "dawar m3aya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653082,
+      "fr": "je ne dirais rien (motus bouche cousus)",
+      "tr": "serrek f bir (ton secret est dans un puits)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653083,
+      "fr": "il parle / agit en douce",
+      "tr": "kydarb lhoss",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653084,
+      "fr": "tu m'as ruiné / t'as causé ma perte",
+      "tr": "khrejti 3liya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653085,
+      "fr": "félicitations pour la naissance",
+      "tr": "mbark ms3oud (zziyada)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653086,
+      "fr": "oser",
+      "tr": "z3em",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653087,
+      "fr": "ignorer",
+      "tr": "jahel",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653088,
+      "fr": "inventer",
+      "tr": "khtara3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653089,
+      "fr": "pétrir",
+      "tr": "3jen",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653090,
+      "fr": "manger avant l'aube (ramadan)",
+      "tr": "tse7r",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653091,
+      "fr": "(se) rassembler",
+      "tr": "(t)chbeh",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653092,
+      "fr": "serrer",
+      "tr": "zeyer",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653093,
+      "fr": "compléter",
+      "tr": "atim",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653094,
+      "fr": "essorer / presser",
+      "tr": "3esser",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653095,
+      "fr": "tousser",
+      "tr": "k7eb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653096,
+      "fr": "souffrir",
+      "tr": "t3eddb",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653097,
+      "fr": "se suicider",
+      "tr": "nta7er",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653098,
+      "fr": "divorcer",
+      "tr": "Tllq",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653099,
+      "fr": "exagérer",
+      "tr": "zid fih",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653100,
+      "fr": "éclater / exploser",
+      "tr": "tfarga3",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653101,
+      "fr": "consoler",
+      "tr": "wassa (wassi)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653102,
+      "fr": "attirer / séduire",
+      "tr": "tiye7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653103,
+      "fr": "blâmer",
+      "tr": "lam (loum)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653104,
+      "fr": "mériter",
+      "tr": "sta7q",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653105,
+      "fr": "présenter ses condoléances",
+      "tr": "3azzi",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653106,
+      "fr": "hériter",
+      "tr": "wret",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653107,
+      "fr": "débloquer",
+      "tr": "tsere7",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653108,
+      "fr": "revenir / couter",
+      "tr": "t9am (3la)",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653109,
+      "fr": "entre toi et moi",
+      "tr": "bini w binak (h) binik (f)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653110,
+      "fr": "comme tu veux",
+      "tr": "li bal lik",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653111,
+      "fr": "tu m'as fais peur",
+      "tr": "khle3tini",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653112,
+      "fr": "définitivement / d'un coup",
+      "tr": "fi khatr(a) / f mrra",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653113,
+      "fr": "à la lettre",
+      "tr": "bel7erf",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653114,
+      "fr": "j'ai la solution",
+      "tr": "3endi l7al",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653115,
+      "fr": "réfléchi / fais marcher ta tête",
+      "tr": "khedem 3a9lek",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653116,
+      "fr": "elle compte pour moi",
+      "tr": "kathemni",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653117,
+      "fr": "n'est ce pas",
+      "tr": "kayna wla makaynach",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653118,
+      "fr": "il me fait de la plaine",
+      "tr": "b9a fiya",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653119,
+      "fr": "j'ai besoin d'aide",
+      "tr": "bghit lmusa3ada",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653120,
+      "fr": "lâche moi / lâchez moi",
+      "tr": "tla9 menni / tla9oni",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653121,
+      "fr": "et alors ?",
+      "tr": "w men be3d ?",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653122,
+      "fr": "dire n'importe quoi / des bétises",
+      "tr": "khllbq",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653123,
+      "fr": "parler sérieusement",
+      "tr": "hdr men niti",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653124,
+      "fr": "on ne va pas s'en sortir",
+      "tr": "ma ghadish nseklo",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653125,
+      "fr": "tu es sérieux ?",
+      "tr": "wesh menitik",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653128,
+      "fr": "contrarié",
+      "tr": "m9ella9(a)",
+      "score": 0,
+      "categories": [
+        "vocab"
+      ]
+    },
+    {
+      "id": 1782570653126,
+      "fr": "tu me fatigues",
+      "tr": "sakhaftini",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    },
+    {
+      "id": 1782570653127,
+      "fr": "tu m'embrouilles la tête",
+      "tr": "dowekhtini",
+      "score": 0,
+      "categories": [
+        "verbs"
+      ]
+    }
+  ],
+  "settings": {
+    "daily": 20
+  }
+}
